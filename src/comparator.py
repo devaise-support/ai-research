@@ -111,7 +111,9 @@ def _extract_keywords(articles: list[dict]) -> Counter:
             if tag and tag not in ("mock", "test") and len(tag) > 1:
                 counter[tag] += 1
         # new_termsもカウント対象
-        for term in article.get("new_terms", []):
+        for item in article.get("new_terms") or []:
+            # new_terms は [{term, level, definition}]（旧データは文字列）
+            term = (item.get("term", "") if isinstance(item, dict) else str(item)).strip()
             if term and len(term) > 1:
                 counter[term] += 1
     return counter

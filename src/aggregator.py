@@ -73,7 +73,9 @@ def _collect_terms(articles: list[dict]) -> list[str]:
     seen: set[str] = set()
     result = []
     for a in articles:
-        for term in a.get("new_terms", []):
+        for item in a.get("new_terms") or []:
+            # new_terms は [{term, level, definition}]（旧データは文字列）
+            term = (item.get("term", "") if isinstance(item, dict) else str(item)).strip()
             if term and term not in seen:
                 seen.add(term)
                 result.append(term)

@@ -156,7 +156,12 @@ def main() -> int:
     logger.info("=" * 60)
     weekly_count = sum(1 for a in articles if a.is_weekly_candidate)
     content_count = sum(1 for a in articles if a.is_content_candidate)
-    new_terms = list(dict.fromkeys(t for a in articles for t in a.new_terms))
+    # new_terms は [{term, level, definition}]（旧データは文字列）なので term の文字列で重複除去する
+    term_strs = (
+        (t.get("term", "") if isinstance(t, dict) else str(t)).strip()
+        for a in articles for t in a.new_terms
+    )
+    new_terms = list(dict.fromkeys(s for s in term_strs if s))
     logger.info(f"[完了] 処理完了: {len(articles)}件収集・スコアリング")
     logger.info(f"   週次候補: {weekly_count}件 / コンテンツ候補: {content_count}件")
     if new_terms:
