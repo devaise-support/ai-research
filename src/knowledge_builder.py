@@ -156,19 +156,20 @@ _KNOWLEDGE_SYSTEM_PROMPT = (
 
 
 def _generate_summary(prompt: str, max_tokens: int = 500) -> str | None:
-    """Claude（claude-sonnet-4-5）→ Gemini（gemini-2.0-flash）の順でサマリー生成"""
+    """Claude（claude_api.CLAUDE_MODEL）→ Gemini（gemini-2.0-flash）の順でサマリー生成"""
     if os.environ.get("CLAUDE_API_KEY"):
         try:
             import anthropic
+            from claude_api import create_text
             client = anthropic.Anthropic(api_key=os.environ["CLAUDE_API_KEY"])
-            resp = client.messages.create(
-                model="claude-sonnet-4-5",
-                max_tokens=max_tokens,
+            text = create_text(
+                client,
                 system=_KNOWLEDGE_SYSTEM_PROMPT,
-                messages=[{"role": "user", "content": prompt}],
+                user=prompt,
+                max_tokens=max_tokens,
             )
             time.sleep(0.5)
-            return resp.content[0].text
+            return text
         except Exception as e:
             logger.warning(f"Claude API エラー: {e} → Geminiにフォールバック")
 

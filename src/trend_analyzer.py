@@ -149,15 +149,16 @@ def _generate_trend_comment(prompt: str) -> str | None:
     if os.environ.get("CLAUDE_API_KEY"):
         try:
             import anthropic
+            from claude_api import create_text
             client = anthropic.Anthropic(api_key=os.environ["CLAUDE_API_KEY"])
-            resp = client.messages.create(
-                model="claude-sonnet-4-5",
-                max_tokens=300,
+            text = create_text(
+                client,
                 system="あなたは生成AIトレンドアナリストです。キーワードの急上昇・衰退について簡潔にコメントしてください。",
-                messages=[{"role": "user", "content": prompt}],
+                user=prompt,
+                max_tokens=300,
             )
             time.sleep(0.5)
-            return resp.content[0].text
+            return text
         except Exception as e:
             logger.warning(f"Claude API エラー: {e}")
 

@@ -104,8 +104,8 @@ GitHubリポジトリの `Settings > Secrets and variables > Actions` で以下�
 | 用途 | モデル | 月コスト目安 |
 |------|--------|------------|
 | スコアリング（月900記事） | claude-haiku-4-5 | $1.5〜2 |
-| 週次・月次まとめ生成 | claude-sonnet-4-5 | $1〜2 |
-| コンテンツ生成 | claude-sonnet-4-5 | $2〜3 |
+| 週次・月次まとめ生成 | claude-sonnet-5-5 | $1〜2 |
+| コンテンツ生成 | claude-sonnet-5-5 | $2〜3 |
 | **合計** | | **$5〜8/月** |
 
 ## LINE Messaging API セットアップ（Phase5）

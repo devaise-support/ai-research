@@ -130,7 +130,7 @@ _SUMMARY_SYSTEM_PROMPT = (
 
 def _generate_ai_summary(prompt: str) -> str | None:
     """
-    Claude（claude-sonnet-4-5）または Gemini（gemini-2.0-flash）でサマリーを生成する。
+    Claude（claude_api.CLAUDE_MODEL）または Gemini（gemini-2.0-flash）でサマリーを生成する。
     Claude失敗時は Gemini に自動フォールバック。キー未設定時は None。
 
     Phase 6: システムプロンプト追加・Claude失敗→Gemini透過フォールバック
@@ -138,15 +138,16 @@ def _generate_ai_summary(prompt: str) -> str | None:
     if os.environ.get("CLAUDE_API_KEY"):
         try:
             import anthropic
+            from claude_api import CLAUDE_MODEL, create_text
             client = anthropic.Anthropic(api_key=os.environ["CLAUDE_API_KEY"])
-            response = client.messages.create(
-                model="claude-sonnet-4-5",
-                max_tokens=600,
+            text = create_text(
+                client,
                 system=_SUMMARY_SYSTEM_PROMPT,
-                messages=[{"role": "user", "content": prompt}],
+                user=prompt,
+                max_tokens=600,
             )
-            logger.info("AIサマリー生成: claude-sonnet-4-5")
-            return response.content[0].text
+            logger.info(f"AIサマリー生成: {CLAUDE_MODEL}")
+            return text
         except Exception as e:
             logger.warning(f"Claude API サマリー生成エラー: {e} → Geminiにフォールバック")
 

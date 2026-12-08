@@ -10,7 +10,7 @@ content_generator.py - コンテンツ生成モジュール
     - X（Twitter）投稿文: content/x_posts/YYYY-MM-DD-{id}.txt
 
   - APIキー未設定時はテンプレートベースの静的コンテンツを生成
-  - CLAUDE_API_KEY → claude-sonnet-4-5 優先
+  - CLAUDE_API_KEY → Claude（claude_api.CLAUDE_MODEL）優先
   - GEMINI_API_KEY → gemini-2.0-flash フォールバック
 
 単一責任: コンテンツ生成のみ。収集・スコアリングは別モジュールが担当。
@@ -107,9 +107,10 @@ class ContentAIClient:
         if self.claude_key:
             try:
                 import anthropic
+                from claude_api import CLAUDE_MODEL
                 self._claude_client = anthropic.Anthropic(api_key=self.claude_key)
                 self._mode = "claude"
-                logger.info("コンテンツ生成: Claude API（claude-sonnet-4-5）を使用")
+                logger.info(f"コンテンツ生成: Claude API（{CLAUDE_MODEL}）を使用")
             except Exception as e:
                 logger.warning(f"Claude APIの初期化失敗: {e}")
 
@@ -136,14 +137,15 @@ class ContentAIClient:
 
     def _call_claude(self, system_prompt: str, user_prompt: str) -> str:
         try:
-            response = self._claude_client.messages.create(
-                model="claude-sonnet-4-5",
-                max_tokens=2048,
+            from claude_api import create_text
+            text = create_text(
+                self._claude_client,
                 system=system_prompt,
-                messages=[{"role": "user", "content": user_prompt}],
+                user=user_prompt,
+                max_tokens=2048,
             )
             time.sleep(0.5)
-            return response.content[0].text
+            return text
         except Exception as e:
             logger.warning(f"Claude API呼び出し失敗: {e}")
             return ""
