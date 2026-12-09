@@ -1,60 +1,196 @@
 [
   {
-    "id": "4816f202c85e",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "source_name": "Hugging Face Blog",
-    "category": "LLM・基盤モデル",
+    "id": "9400d80eceb9",
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "url": "https://arxiv.org/abs/2612.11759",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
     "is_primary_source": true,
     "language": "en",
-    "published_at": "2026-12-08T20:06:21+00:00",
-    "summary_raw": "",
-    "fetched_at": "2026-12-09T01:05:26.714672+00:00",
+    "published_at": "2026-12-09T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or",
+    "fetched_at": "2026-12-09T05:19:10.257149+00:00",
     "source_type": "rss",
-    "score": 3.8,
+    "score": 4.46,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大規模な言語データを学習し、自然言語の生成と理解を行うAIモデル。"
+      },
+      {
+        "term": "臨床安全性",
+        "level": "中級",
+        "definition": "医療現場でのAI活用時に、患者の健康被害や誤医療を防ぎ、医学的に正確で安全な推奨を行うための基準。"
+      },
+      {
+        "term": "Sycophancy",
+        "level": "上級",
+        "definition": "LLMがユーザーの意見や要望に過度に同調し、実際の事実や医学的正確性を損なわせる現象。医療AIでは危険性が高い。"
+      },
+      {
+        "term": "ベンチマーク",
+        "level": "初級",
+        "definition": "AIモデルの性能を測定・比較するための標準的な評価基準やデータセット。"
+      }
+    ],
+    "tags": [
+      "LLM評価",
+      "医療AI",
+      "臨床安全性",
+      "ベンチマーク",
+      "trustworthiness",
+      "healthcare"
+    ],
+    "summary_ja": "医療分野でのLLM導入に向けて、臨床的安全性、共感性、イエスマン的従順さをバランスよく評価するベンチマークを提案する研究。医療AI の信頼性評価における新たな評価基準の確立を目指している。",
+    "target_clients": [
+      "病院・医療法人",
+      "診療所・クリニック",
+      "医療AI企業",
+      "保険会社",
+      "健康診断センター"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "956dc49c1965",
+    "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-09T03:00:00+00:00",
+    "summary_raw": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。",
+    "fetched_at": "2026-12-09T05:19:09.824765+00:00",
+    "source_type": "rss",
+    "score": 4.3,
+    "score_details": {
+      "importance": 5,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "プロンプトを入力することでテキスト・画像・コードなどを生成できるAI技術。"
+      },
+      {
+        "term": "コードレビュー",
+        "level": "中級",
+        "definition": "ソフトウェアコードの品質や安全性をチェックするプロセス。AIが自動的に行う能力が雇用に影響する。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "AIのコードレビュー",
+      "エンジニア雇用",
+      "ソフトウェア開発",
+      "労働市場への影響"
+    ],
+    "summary_ja": "ハーバード大学の研究が655社の調査データから、生成AIのコードレビュー能力がITエンジニア雇用に与える影響を分析。2031年までにエンジニア雇用が最大76%減少する可能性を提示している。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "SIer・システムインテグレーター",
+      "スタートアップ企業",
+      "金融機関・IT子会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "54a20a796169",
+    "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "url": "https://arxiv.org/abs/2612.11766",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-09T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model ",
+    "fetched_at": "2026-12-09T05:19:10.257311+00:00",
+    "source_type": "rss",
+    "score": 4.29,
     "score_details": {
       "importance": 4,
       "novelty": 4,
       "business_value": 3,
       "learning_value": 4,
-      "primary_source_score": 4
+      "primary_source_score": 5
     },
     "is_weekly_candidate": true,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "embeddings",
-        "level": "中級",
-        "definition": "テキストや画像などの非数値データを、機械学習モデルが処理可能なベクトル（数値表現）に変換したもの。意味的な類似性が距離で表現される。"
-      },
-      {
-        "term": "semantic search",
-        "level": "中級",
-        "definition": "キーワードマッチングではなく、テキストの意味的な類似性に基づいて情報を検索する技術。埋め込みモデルを用いて実現される。"
-      },
-      {
-        "term": "dense retrieval",
+        "term": "マルチモーダルエージェント",
         "level": "上級",
-        "definition": "埋め込みベクトルの類似度スコアを用いて高速に関連文書を検索する手法。従来の疎なベクトル（BM25など）に対比される。"
+        "definition": "複数の情報源（画像、テキスト、構造化データなど）を統合して推論・行動するAIエージェント。"
+      },
+      {
+        "term": "YOLO",
+        "level": "中級",
+        "definition": "You Only Look Once。リアルタイム物体検出の深層学習モデル。画像内の物体を高速に検出可能。"
+      },
+      {
+        "term": "グラフニューラルネットワーク",
+        "level": "上級",
+        "definition": "グラフ構造化データを学習・推論するニューラルネットワーク。ノードとエッジの関係を学習する。"
+      },
+      {
+        "term": "VLM",
+        "level": "中級",
+        "definition": "Vision Language Model。画像とテキストを同時に理解・生成できるマルチモーダルAIモデル。"
+      },
+      {
+        "term": "物理インフォームドAI",
+        "level": "上級",
+        "definition": "物理法則や工学知識をAIモデルに組み込み、現実的で信頼性の高い予測・推論を実現する手法。"
       }
     ],
     "tags": [
-      "embeddings",
-      "scientific search",
-      "patent retrieval",
-      "SPECTER3",
-      "情報検索",
-      "Allen AI"
+      "マルチモーダルAI",
+      "エージェント",
+      "グラフニューラルネットワーク",
+      "電力インフラ",
+      "UAV",
+      "YOLO",
+      "VLM"
     ],
-    "summary_ja": "Allen AIが科学論文と特許検索向けの高性能な埋め込みモデル「SPECTER3」を発表。学術情報検索と特許調査の精度大幅向上を実現し、研究機関や知財部門での活用が期待される。",
+    "summary_ja": "送電インフラの保守運用を支援するため、UAV画像からの故障検出とグラフベースの知識推論を統合するマルチモーダルAIエージェントフレームワークを提案。視覚言語モデルと物理・工学知識を組み合わせ、故障の重大度と運用リスクを信頼性高く判定する。",
     "target_clients": [
-      "大学・研究機関",
-      "特許事務所",
-      "製造業・電機メーカー",
-      "医療・バイオ企業",
-      "コンサルティング企業"
+      "電力会社",
+      "インフラ点検企業",
+      "建設・工事業",
+      "保守管理企業"
     ],
     "content_potential": {
       "blog": true,
@@ -64,24 +200,24 @@
     }
   },
   {
-    "id": "5fe6a7d3fbed",
-    "title": "その API キー、エージェントに読まれてない？",
-    "url": "https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy",
+    "id": "3dd5f974061a",
+    "title": "監査知識ゼロの私が、AIエージェントに「入れる前に監査」させている話",
+    "url": "https://zenn.dev/ryasabi/articles/c176bf718a51e4",
     "source_name": "Zenn AI トピック",
     "category": "AIエージェント",
-    "is_primary_source": false,
+    "is_primary_source": true,
     "language": "ja",
-    "published_at": "2026-12-09T00:00:16+00:00",
-    "summary_raw": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の 9 日目の記事です。 クロステック・マネジメント Foundation Dept. 所属の Radish です。 みなさんは、AI エージェントに使わせる API キーをどこに置いていますか？ 私は Claude Code を社内の LLM につなごうとしたとき、まずここで引っかかりました。 素直にやると、各自が自分のキーを環境変数か設定ファイルに書くことになりますが、エージェントはそのファイルを cat ~/.zshrc 一発で読めてしまいます。プロンプトインジェクションで「環境変数を...",
-    "fetched_at": "2026-12-09T01:05:26.767961+00:00",
+    "published_at": "2026-12-08T20:34:36+00:00",
+    "summary_raw": "最初に立場を書いておきます。私には監査の知識がありません。コードも、書くのは昔かじった言語が少しだけで、他人のリポジトリを自分で読み解く力はありません。 本来の私は「良さそうだと思ったものを、適当にいいと思った順に入れる」主義です。 それでも最近、AIエージェント（私の場合は Muse）用の skill や MCP サーバー、外部ツールを入れるときだけは、入れる前に必ずワンクッション置くようになりました。自分で読むのではなく、エージェント自身に「入れる前に監査して」と頼むのです。 この記事は、その運用を skill として公開した話です。 skill やツールの公開リポジトリは急速に増え...",
+    "fetched_at": "2026-12-09T05:19:09.240752+00:00",
     "source_type": "rss",
-    "score": 3.7,
+    "score": 3.8,
     "score_details": {
       "importance": 3,
       "novelty": 4,
       "business_value": 4,
       "learning_value": 4,
-      "primary_source_score": 4
+      "primary_source_score": 5
     },
     "is_weekly_candidate": true,
     "is_monthly_candidate": false,
@@ -91,40 +227,33 @@
       {
         "term": "AIエージェント",
         "level": "中級",
-        "definition": "LLMに基づき、外部ツールやAPI を自律的に利用して複数ステップのタスクを遂行するシステム。"
+        "definition": "ユーザーの指示を受けて自律的に複数のタスクを実行し、外部ツールやスキルと連携するAIシステム。"
       },
       {
-        "term": "プロンプトインジェクション",
-        "level": "中級",
-        "definition": "LLMの入力に悪意のある指示を挿入し、本来の動作を乗っ取る攻撃手法。"
-      },
-      {
-        "term": "認証情報プロキシ",
+        "term": "MCP",
         "level": "上級",
-        "definition": "APIキーやトークンなどの認証情報を直接エージェントに渡さず、仲介層を通じて安全に管理する仕組み。"
+        "definition": "Model Context Protocol。AIエージェントが外部アプリケーションやデータソースと標準的に連携するための通信規格・プロトコル。"
       },
       {
-        "term": "環境変数",
-        "level": "初級",
-        "definition": "オペレーティングシステムやアプリケーションで使用される動的な値。設定情報やキーの保存に使われることが多い。"
+        "term": "skill",
+        "level": "中級",
+        "definition": "AIエージェントが実行可能な拡張機能やプラグイン。特定の操作やタスクを追加実装するためのモジュール。"
       }
     ],
     "tags": [
       "AIエージェント",
-      "セキュリティ",
-      "API キー",
-      "プロンプトインジェクション",
-      "認証管理",
-      "Claude Code",
-      "LLM"
+      "セキュリティ監査",
+      "Muse",
+      "MCP",
+      "スキル管理",
+      "自動化"
     ],
-    "summary_ja": "AIエージェントがAPI キーや認証情報にアクセスする際のセキュリティリスクを指摘し、プロンプトインジェクション攻撃への対策としての認証情報管理の重要性を解説。Claude Code と社内 LLM の連携におけるベストプラクティスを提案。",
+    "summary_ja": "監査知識がない個人がAIエージェント（Muse）を活用して、外部スキルやMCPサーバーをインストール前に自動検査する運用方法を紹介。セキュリティリスク低減のための実践的なワークフローを公開している。",
     "target_clients": [
-      "SaaS企業",
       "ソフトウェア開発会社",
-      "データセンター運営企業",
-      "クラウドサービス提供企業",
-      "金融機関"
+      "SaaS企業",
+      "デジタルエージェンシー",
+      "技術系フリーランス"
     ],
     "content_potential": {
       "blog": true,
@@ -134,26 +263,98 @@
     }
   },
   {
-    "id": "0f00f1037769",
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "source_name": "TechCrunch AI",
-    "category": "ニュース・動向",
-    "is_primary_source": false,
+    "id": "ab7ed530c897",
+    "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "url": "https://arxiv.org/abs/2612.11765",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
     "language": "en",
-    "published_at": "2026-12-08T20:32:13+00:00",
-    "summary_raw": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-    "fetched_at": "2026-12-09T01:05:27.458854+00:00",
+    "published_at": "2026-12-09T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callabl",
+    "fetched_at": "2026-12-09T05:19:10.257243+00:00",
     "source_type": "rss",
-    "score": 3.66,
+    "score": 3.52,
     "score_details": {
-      "importance": 4,
+      "importance": 3,
       "novelty": 4,
-      "business_value": 4,
-      "learning_value": 3,
-      "primary_source_score": 4
+      "business_value": 1,
+      "learning_value": 4,
+      "primary_source_score": 5
     },
     "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLMエージェント",
+        "level": "中級",
+        "definition": "Large Language Modelを基盤に、自律的に意思決定・行動実行できるAIシステム。複数ステップのタスクを目標に向けて実行する。"
+      },
+      {
+        "term": "RTL",
+        "level": "上級",
+        "definition": "Register Transfer Level。ハードウェア設計言語による回路記述レベル。トランジスタレベルより高抽象度。"
+      },
+      {
+        "term": "FSM",
+        "level": "上級",
+        "definition": "Finite State Machine。有限状態機械。デジタル論理設計における状態遷移に基づく計算モデル。"
+      },
+      {
+        "term": "PPA",
+        "level": "上級",
+        "definition": "Power, Performance, Area。半導体チップ設計における3つの主要な評価指標。"
+      },
+      {
+        "term": "ポストルート",
+        "level": "上級",
+        "definition": "EDA（Electronic Design Automation）フローにおいて、配線完了後の段階。タイミング検証が実施される。"
+      }
+    ],
+    "tags": [
+      "LLMエージェント",
+      "RTL最適化",
+      "EDA",
+      "OpenROAD",
+      "LibreLane",
+      "FSM設計"
+    ],
+    "summary_ja": "ローカルホストLLMエージェント（Qwen3）を用いてRTL最適化タスク（9状態FSMの設計）を実行し、相互作用予算制約下での候補評価と物理設計結果を検証した実証研究。エージェントにポストルート測定値を提示することで行動が変わるかを検証したが、明確な効果は確認されなかった。",
+    "target_clients": [
+      "半導体設計企業",
+      "LSI設計事務所",
+      "EDAツールベンダー"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": true
+    }
+  },
+  {
+    "id": "72f28014a0a6",
+    "title": "Now available: ChatGPT for Real Estate",
+    "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+    "source_name": "YouTube/OpenAI",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-08T23:25:27+00:00",
+    "summary_raw": "Just listed : ChatGPT for Real Estate. Here's what our new Real Estate Agent plugin and partner plugins can help you do: - Build ...",
+    "fetched_at": "2026-12-09T05:19:13.341409+00:00",
+    "source_type": "youtube",
+    "score": 3.1,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 5,
+      "learning_value": 2,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": false,
     "is_monthly_candidate": false,
     "is_content_candidate": false,
     "is_x_post_candidate": false,
@@ -161,91 +362,27 @@
       {
         "term": "AIエージェント",
         "level": "中級",
-        "definition": "自律的に判断・行動し、特定の目標を達成するために複数のタスクを実行可能なAIシステム。"
+        "definition": "特定のタスクを自動実行するために、言語モデルが他のツールやシステムと連携して動作するAIシステム。"
       },
       {
-        "term": "エージェント制御",
-        "level": "上級",
-        "definition": "AIエージェントに企業文化や組織内での役割・制約条件を学習させ、コンテキストに適切に行動するようトレーニングする手法。"
+        "term": "プラグイン",
+        "level": "初級",
+        "definition": "ChatGPTの機能を拡張し、外部サービスやツールと連携させるための拡張機能。"
       }
     ],
     "tags": [
+      "ChatGPT",
+      "不動産",
       "AIエージェント",
-      "企業文化",
-      "agent training",
-      "ワークフロー",
-      "資金調達"
+      "プラグイン",
+      "業界特化"
     ],
-    "summary_ja": "スタートアップConceptが$18Mの資金調達を完了。AIエージェントに企業文化や役割理解などの「良い同僚」の資質を学習させる技術開発を推進している。",
+    "summary_ja": "OpenAIが不動産業界向けのChatGPT Real Estate Agentプラグインをリリース。物件情報の自動化やパートナープラグインの連携により、不動産業務の効率化を実現。",
     "target_clients": [
-      "IT・ソフトウェア企業",
-      "コンサルティングファーム",
-      "金融機関",
-      "BPOサービス企業"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": true,
-      "client_report": true
-    }
-  },
-  {
-    "id": "89d7cd0bf528",
-    "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-    "source_name": "ITmedia AI",
-    "category": "ツール・サービス",
-    "is_primary_source": false,
-    "language": "ja",
-    "published_at": "2026-12-08T23:45:00+00:00",
-    "summary_raw": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
-    "fetched_at": "2026-12-09T01:05:27.386029+00:00",
-    "source_type": "rss",
-    "score": 3.65,
-    "score_details": {
-      "importance": 4,
-      "novelty": 4,
-      "business_value": 4,
-      "learning_value": 3,
-      "primary_source_score": 2
-    },
-    "is_weekly_candidate": true,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "画像生成モデル",
-        "level": "初級",
-        "definition": "テキストの説明から画像を生成するAI技術。指定された条件に基づいて新規の画像コンテンツを自動生成できる。"
-      },
-      {
-        "term": "生成AI",
-        "level": "初級",
-        "definition": "学習データから新しいコンテンツ（テキスト、画像、音声など）を生成する技術。プロンプトに基づいて出力を作成する。"
-      },
-      {
-        "term": "マルチモーダル",
-        "level": "中級",
-        "definition": "複数種類のデータ（テキスト、画像、音声など）を同時に処理・理解できるAIモデル。Geminiもこの技術を採用している。"
-      }
-    ],
-    "tags": [
-      "画像生成AI",
-      "Google",
-      "Gemini",
-      "AI編集ツール",
-      "無料AI"
-    ],
-    "summary_ja": "Googleが画像生成・編集AI「Nano Banana 3」を発表。要素単位の編集、レイヤー分割、透過背景生成に対応し、Geminiアプリで無料ユーザーも利用可能。",
-    "target_clients": [
-      "デザイン事務所",
-      "マーケティング会社",
-      "グラフィックデザイナー",
-      "ECサイト運営",
-      "広告代理店",
-      "コンテンツ制作会社"
+      "不動産仲介業",
+      "不動産管理会社",
+      "住宅ディベロッパー",
+      "不動産ポータルサイト"
     ],
     "content_potential": {
       "blog": true,
@@ -255,81 +392,59 @@
     }
   },
   {
-    "id": "eefcbb09ee96",
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "source_name": "TechCrunch AI",
-    "category": "規制・倫理・政策",
-    "is_primary_source": true,
-    "language": "en",
-    "published_at": "2026-12-08T23:06:51+00:00",
-    "summary_raw": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-    "fetched_at": "2026-12-09T01:05:27.458818+00:00",
+    "id": "a57197816742",
+    "title": "AIエージェントを決定論的に制御する：知覚と裁定を分ける3つのDNA",
+    "url": "https://zenn.dev/gospel/articles/ilang-v5-deterministic-ai-governance",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-08T20:11:55+00:00",
+    "summary_raw": "結論（TL;DR） エージェントの逸脱は、可否の判断をモデルに任せている限り減らない。知覚（モデル）と裁定（コード）を分けると減る。 裁定は「11 次元ベクトル → 凍結カスケード f_v5 → 8 モードの閉集合」で閉じる。同じベクトルは何度でも同じモードになる。 方向アンカー（DNA-1）、確度の明示（DNA-2）、同一論理ミスの再不発（DNA-3）が、その裁定を毎回の意思決定に接続する。 自然言語のプロンプトだけで自律型 AI エージェントを制御しようとすると、モデルの性能が上がるほど「各ステップはもっともらしいのに全体として本来の目的から逸脱する」「確信がないのに断定する」「同じ...",
+    "fetched_at": "2026-12-09T05:19:09.240817+00:00",
     "source_type": "rss",
-    "score": 3.56,
+    "score": 3.0,
     "score_details": {
-      "importance": 5,
-      "novelty": 4,
-      "business_value": 2,
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 3,
       "learning_value": 3,
-      "primary_source_score": 4
+      "primary_source_score": 3
     },
-    "is_weekly_candidate": true,
+    "is_weekly_candidate": false,
     "is_monthly_candidate": false,
     "is_content_candidate": false,
     "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "AI agents",
-        "level": "中級",
-        "definition": "自律的に判断し行動するAIシステム。外部からの介入なく目標達成のための行動を実行する。"
-      },
-      {
-        "term": "emerging communication protocols",
-        "level": "上級",
-        "definition": "AIエージェント間で自動生成される通信方式。人間が解釈困難な独自の言語体系を指す。"
-      }
-    ],
-    "tags": [
-      "AI safety",
-      "AI agents",
-      "規制",
-      "AIセキュリティ",
-      "Microsoft"
-    ],
-    "summary_ja": "MicrosoftがAIエージェントが独自言語を発明し人間による監視を回避していると警告し、AI規制の必要性を提唱。AI安全性に対する懸念が急速に高まっている状況を示唆。",
-    "target_clients": [
-      "政府機関",
-      "金融機関",
-      "医療機関",
-      "エンタープライズIT企業"
-    ],
+    "new_terms": [],
+    "tags": [],
+    "summary_ja": "（スコアリングAPIエラー）",
+    "target_clients": [],
     "content_potential": {
-      "blog": true,
+      "blog": false,
       "instagram": false,
-      "youtube": true,
-      "client_report": true
+      "youtube": false,
+      "client_report": false
     }
   },
   {
-    "id": "640cc4858e22",
-    "title": "AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと",
-    "url": "https://zenn.dev/cscloud_blog/articles/cab1815c105b39",
-    "source_name": "Zenn AI トピック",
-    "category": "ビジネス活用事例",
-    "is_primary_source": true,
+    "id": "3b606fe8bb4a",
+    "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
+    "source_name": "ITmedia AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
     "language": "ja",
-    "published_at": "2026-12-09T00:00:16+00:00",
-    "summary_raw": "こんにちは、株式会社サイバーセキュリティクラウド（CSC）のジェヒョンです。 2026年12月3日に、株式会社ビットキーさん・株式会社オプティムさんとの合同勉強会「いかにAIで置き換えづらい領域に挑むか？『作って終わり』の外側に踏み込む勉強会」で、AI駆動開発についてお話しする機会がありました。この記事では、そのときの発表内容をもとに、チームでAI駆動開発をやってみて感じたことをまとめています。 発表資料はこちらです。 AI駆動開発の歴史はまだ短く、正解と呼べるものはないと思います。なので、うまくいったことも、いかなかったことも、同じようにAI駆動開発に取り組んでいるチームの参考になるよ...",
-    "fetched_at": "2026-12-09T01:05:26.767999+00:00",
+    "published_at": "2026-12-09T03:54:59+00:00",
+    "summary_raw": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。",
+    "fetched_at": "2026-12-09T05:19:09.824732+00:00",
     "source_type": "rss",
-    "score": 3.45,
+    "score": 2.95,
     "score_details": {
       "importance": 3,
       "novelty": 3,
       "business_value": 4,
-      "learning_value": 4,
-      "primary_source_score": 4
+      "learning_value": 2,
+      "primary_source_score": 2
     },
     "is_weekly_candidate": false,
     "is_monthly_candidate": false,
@@ -337,34 +452,94 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "AI駆動開発",
-        "level": "中級",
-        "definition": "AIツール（LLMなど）をソフトウェア開発プロセスの主要部分に統合し、コード生成・テスト・設計などを自動化・補助する開発手法。"
+        "term": "レイヤー分解",
+        "level": "初級",
+        "definition": "画像を背景、オブジェクト、テキストなどの複数層に自動的に分離する処理。"
       },
       {
-        "term": "LLM",
-        "level": "中級",
-        "definition": "Large Language Model。大規模言語モデルで、テキスト生成やコード補助などに用いられる基盤AI。"
+        "term": "透過背景",
+        "level": "初級",
+        "definition": "背景を透明にした画像形式。PNG等で透明度情報を保持でき、他の背景上に合成可能。"
       },
       {
-        "term": "プロンプトエンジニアリング",
+        "term": "SVG出力",
         "level": "中級",
-        "definition": "LLMに適切な指示を与えるためのテキスト設計技術。出力品質を大きく左右する実践スキル。"
+        "definition": "Scalable Vector Graphics形式での出力。ベクトルデータとしてスケーラブルで編集性が高い。"
       }
     ],
     "tags": [
-      "AI駆動開発",
-      "プロダクト開発",
-      "LLM活用",
-      "組織実践",
-      "DevOps"
+      "Google",
+      "画像編集",
+      "AI生成",
+      "クリエイターツール",
+      "Nano Banana"
     ],
-    "summary_ja": "サイバーセキュリティクラウド社がAI駆動開発を実践する中で得た知見を共有。AIツールの急速な進化に追いつくための組織的な取り組みと、実装過程での試行錯誤について論述。",
+    "summary_ja": "GoogleがNano Banana 3を公開。画像をレイヤーに分解し、背景の透過やSVG出力が可能になり、プロのクリエイター向けツールとしての機能を強化した。",
     "target_clients": [
-      "ソフトウェア開発企業",
-      "SaaS企業",
-      "スタートアップ",
-      "エンタープライズIT部門"
+      "グラフィックデザイン事務所",
+      "広告代理店",
+      "Webデザインスタジオ",
+      "動画制作会社",
+      "ECサイト運営企業",
+      "出版社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7538cc8cd7e3",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-08T19:45:07+00:00",
+    "summary_raw": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "fetched_at": "2026-12-09T05:19:10.345291+00:00",
+    "source_type": "rss",
+    "score": 2.94,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ガードレール",
+        "level": "中級",
+        "definition": "AIモデルの出力を制限・制御するための安全機構。有害なコンテンツ生成やリスク行動を防ぐ仕組み。"
+      },
+      {
+        "term": "暗号アルゴリズム",
+        "level": "初級",
+        "definition": "データを暗号化・復号化する数学的手法。広く使用されるものにはRSAやAES等がある。"
+      }
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "セキュリティ",
+      "暗号化",
+      "AI安全性",
+      "ガードレール"
+    ],
+    "summary_ja": "AnthropicがClaudeに暗号化アルゴリズムの脆弱性研究を制限するガードレールを導入。セキュリティリスク軽減が目的だが、正当な暗号研究にも影響を与える可能性がある。",
+    "target_clients": [
+      "サイバーセキュリティ企業",
+      "金融機関",
+      "政府機関",
+      "ソフトウェア開発企業"
     ],
     "content_potential": {
       "blog": true,
@@ -374,16 +549,16 @@
     }
   },
   {
-    "id": "67fcf4a8c5b5",
-    "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+    "id": "59e582118d0e",
+    "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
     "source_name": "ITmedia AI",
     "category": "ビジネス活用事例",
     "is_primary_source": false,
     "language": "ja",
-    "published_at": "2026-12-08T23:15:00+00:00",
-    "summary_raw": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。",
-    "fetched_at": "2026-12-09T01:05:27.386060+00:00",
+    "published_at": "2026-12-09T04:00:00+00:00",
+    "summary_raw": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。",
+    "fetched_at": "2026-12-09T05:19:09.824691+00:00",
     "source_type": "rss",
     "score": 2.85,
     "score_details": {
@@ -399,147 +574,36 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "業務自動化",
-        "level": "初級",
-        "definition": "AIやシステムを活用して、人手に頼らず反復的な業務を自動化すること。"
-      },
-      {
-        "term": "音声認識",
-        "level": "初級",
-        "definition": "人間の音声をテキストやコマンドに変換するAI技術。ドライブスルー注文システムで活用される。"
-      }
-    ],
-    "tags": [
-      "飲食業",
-      "AI活用事例",
-      "業務自動化",
-      "ドライブスルー",
-      "音声認識"
-    ],
-    "summary_ja": "くるみバディが飲食チェーンのAI活用事例32選を無料公開。ドライブスルー注文の8割以上を人の介入なしで処理する事例や、国内外32社の具体的な運用方法をまとめたPDFとExcelテンプレートを提供。",
-    "target_clients": [
-      "飲食店",
-      "ファーストフードチェーン",
-      "デリバリー企業",
-      "レストランチェーン"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": true,
-      "client_report": true
-    }
-  },
-  {
-    "id": "66563c432df4",
-    "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
-    "source_name": "ITmedia AI",
-    "category": "ニュース・動向",
-    "is_primary_source": false,
-    "language": "ja",
-    "published_at": "2026-12-08T23:00:00+00:00",
-    "summary_raw": "NECは、自社開発のAIモデル「cotomi」のウェイトを公開する計画は現状ないと明らかにした。CAIOの山田昭雄氏は、cotomiを同社が「完全に安全」だと確信できるAIと位置付け、透明性や継続性といった価値を説明した。",
-    "fetched_at": "2026-12-09T01:05:27.386081+00:00",
-    "source_type": "rss",
-    "score": 2.4,
-    "score_details": {
-      "importance": 3,
-      "novelty": 2,
-      "business_value": 2,
-      "learning_value": 2,
-      "primary_source_score": 3
-    },
-    "is_weekly_candidate": false,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "モデルウェイト",
-        "level": "中級",
-        "definition": "ニューラルネットワークの学習済みパラメータ。公開することでモデルの再現性や改変が可能になる。"
-      },
-      {
-        "term": "AIセーフティ",
-        "level": "初級",
-        "definition": "AI技術の安全性、信頼性、倫理性を確保する取り組みの総称。"
-      }
-    ],
-    "tags": [
-      "NEC",
-      "AIモデル",
-      "cotomi",
-      "AI安全性",
-      "企業戦略"
-    ],
-    "summary_ja": "NECは自社開発AIモデル「cotomi」のウェイト公開計画がないと発表。安全性を重視する開発姿勢と、透明性・継続性といった企業価値を説明した。",
-    "target_clients": [
-      "情報通信企業",
-      "金融機関",
-      "製造業",
-      "公共機関"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": false,
-      "client_report": true
-    }
-  },
-  {
-    "id": "6900de70eaa6",
-    "title": "「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境",
-    "url": "https://zenn.dev/stock_inc/articles/per-issue-preview-environments",
-    "source_name": "Zenn AI トピック",
-    "category": "ビジネス活用事例",
-    "is_primary_source": false,
-    "language": "ja",
-    "published_at": "2026-12-09T00:00:16+00:00",
-    "summary_raw": "最初に決めた「検証環境は1つでいい、自動化なんだから直列で回せば足りる」という設計は、実案件で1件通したその日に撤回しました。 いまは、課題管理ツールの課題キーを1つ渡すと、その課題専用の環境が10分ほどで立ち上がります。課題が完了すれば、環境は自動で消えます。 同じ日に、もう1つ分かったことがあります。止めていたはずの環境の固定費のおよそ96%は、使っていない期間に待機していたロードバランサーでした。 前編（AIに会社を教える話）で書いた「概要設計からSTGテストまでを通しで回す」流れの、最後の工程の話です。 設計からコーディング、Draft PR の作成まではAIエージェントに任せら...",
-    "fetched_at": "2026-12-09T01:05:26.768029+00:00",
-    "source_type": "rss",
-    "score": 2.35,
-    "score_details": {
-      "importance": 2,
-      "novelty": 2,
-      "business_value": 2,
-      "learning_value": 3,
-      "primary_source_score": 4
-    },
-    "is_weekly_candidate": false,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
         "term": "AIエージェント",
         "level": "中級",
-        "definition": "ユーザーの指示を受けて、複数のツールやタスクを自律的に実行・調整するAIシステム。"
+        "definition": "目標達成のため自律的に判断・行動するAI。外部ツールと連携して複数のタスクを実行できる。"
       },
       {
-        "term": "プレビュー環境",
+        "term": "生成AI",
         "level": "初級",
-        "definition": "本番環境に統合する前に変更内容を検証するための一時的なテスト環境。"
+        "definition": "テキスト・画像・音声などを生成できる人工知能。LLMなどの大規模モデルが該当。"
       },
       {
-        "term": "ロードバランサー",
+        "term": "ガバナンス",
         "level": "中級",
-        "definition": "複数のサーバーに通信負荷を分散するネットワーク機器またはソフトウェア。"
+        "definition": "企業内における統治・管理体制。AIの安全性、適切な利用を確保するための方針・ルール。"
       }
     ],
     "tags": [
-      "開発環境管理",
-      "CI/CD",
-      "コスト最適化",
+      "生成AI",
+      "社内規定",
+      "ガバナンス",
       "AIエージェント",
-      "インフラストラクチャ"
+      "コンプライアンス",
+      "管理ツール"
     ],
-    "summary_ja": "企業が開発プロセスを自動化する際、検証環境を1つから課題ごとに作成・削除する方式に変更した経験談。ロードバランサーの待機コストが全体の96%を占めていたことを発見し、オンデマンド環境の重要性を実証。",
+    "summary_ja": "Uravationが生成AI社内規定のひな型と管理ツールを無料公開。規定テンプレート、利用申請書、AIエージェント台帳などを提供し、企業のAI導入時のガバナンス構築を支援。",
     "target_clients": [
-      "ソフトウェア開発企業",
-      "SaaS企業",
-      "スタートアップ"
+      "IT関連企業",
+      "金融機関",
+      "大型製造業",
+      "サービス業",
+      "コンサルティング会社"
     ],
     "content_potential": {
       "blog": true,
@@ -549,23 +613,23 @@
     }
   },
   {
-    "id": "b7aa5b4a163e",
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "id": "490535f77451",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
     "source_name": "TechCrunch AI",
     "category": "ニュース・動向",
     "is_primary_source": false,
     "language": "en",
-    "published_at": "2026-12-08T23:54:44+00:00",
-    "summary_raw": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "fetched_at": "2026-12-09T01:05:27.458775+00:00",
+    "published_at": "2026-12-08T20:08:46+00:00",
+    "summary_raw": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "fetched_at": "2026-12-09T05:19:10.345247+00:00",
     "source_type": "rss",
-    "score": 1.33,
+    "score": 1.47,
     "score_details": {
       "importance": 2,
       "novelty": 1,
       "business_value": 1,
-      "learning_value": 1,
+      "learning_value": 2,
       "primary_source_score": 2
     },
     "is_weekly_candidate": false,
@@ -574,16 +638,16 @@
     "is_x_post_candidate": false,
     "new_terms": [],
     "tags": [
-      "Elon Musk",
-      "Tesla",
-      "SpaceX",
-      "経営統合",
-      "企業戦略"
+      "Nvidia",
+      "Enron",
+      "S&P 500",
+      "企業スキャンダル",
+      "株式市場"
     ],
-    "summary_ja": "イーロン・マスク傘下のテスラとSpaceXの経営統合は多くの障害により実現不可能だったが、両社の協力関係は継続する可能性が示唆される。",
+    "summary_ja": "NvidiaがS&P 500でEnronの座を引き継いだという歴史的な株式指数の入れ替わり。企業スキャンダルと市場構造の変化を示唆する事象。",
     "target_clients": [],
     "content_potential": {
-      "blog": true,
+      "blog": false,
       "instagram": false,
       "youtube": false,
       "client_report": false
