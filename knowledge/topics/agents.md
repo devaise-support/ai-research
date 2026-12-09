@@ -1,15 +1,20 @@
 # AIエージェント
 
-> 最終更新: 2026-12-06 02:54 UTC | 累計記事数: 133件
+> 最終更新: 2026-12-09 01:08 UTC | 累計記事数: 137件
 
 ## 概要
 
-*AIエージェントに関する情報を自動収集・整理しています。*
-*（APIキー設定でAI生成サマリーが有効になります）*
+AIエージェント（人の指示を受けて自律的に作業を進めるAI）の分野では、カスタマーサービス領域での実用化が加速しています。Parloaのように、顧客が「話したい」と感じる自然な音声対話を実現するエージェントを企業向けに提供する動きが目立ち、音声AIが問い合わせ対応の新たな主戦場になりつつあります。
+
+開発・品質保証の現場でも変化が進んでいます。QA（品質保証）は、テストコードを「書いて回す」作業から、AIが「生成・解釈・判断する」役割へ移行しつつあり、仕様に基づく検証と、AIによる探索的なテストを組み合わせる二刀流のアプローチが注目されています。Claude Codeのようなコーディング支援エージェントの普及も、この流れを後押ししています。
+
+一方で、エージェントがAPIキー（システムへの入館証のような認証情報）などの機密情報を意図せず読み取るリスクが指摘されており、権限管理やセキュリティ設計が導入時の重要課題となっています。また、Conceptが約1,800万ドルを調達するなど、AIエージェントと人が「協働」するための仕組みづくりにも資金が集まっており、OpenAIも自社の研究加速にAIを活用していると発信しています。
+
+総じて、AIエージェントは「試す段階」から「業務に組み込む段階」へ入りつつあり、成果を出すには活用領域の見極めと
 
 ## 主要キーワード
 
-`音声AI` / `カスタマーサービス` / `AIエージェント` / `OpenAI` / `企業向けSaaS` / `音声対話` / `QA自動化` / `Claude Code` / `MCP` / `テスト自動化`
+`AIエージェント` / `Claude Code` / `音声AI` / `カスタマーサービス` / `OpenAI` / `企業向けSaaS` / `音声対話` / `QA自動化` / `MCP` / `テスト自動化`
 
 ## 最新ニュース TOP5
 
@@ -27,18 +32,22 @@ QAエンジニアの業務がAI時代に転換。従来の手動テストケー�
 
 `QA自動化` `Claude Code` `MCP` `テスト自動化`
 
-### 3. [Research acceleration: The view inside OpenAI](https://openai.com/index/research-acceleration-view-inside-openai)
+### 3. [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
+**3.7 ★★★☆☆** | Zenn AI トピック | 2026-12-09
+
+AIエージェントがAPI キーや認証情報にアクセスする際のセキュリティリスクを指摘し、プロンプトインジェクション攻撃への対策としての認証情報管理の重要性を解説。Claude Code と社内 LLM の連携におけるベストプラクティスを提案。
+
+`AIエージェント` `セキュリティ` `API キー` `プロンプトインジェクション`
+
+### 4. [Concept raises $18M to teach AI agents how to be good c](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+**3.7 ★★★☆☆** | TechCrunch AI | 2026-12-08
+
+スタートアップConceptが$18Mの資金調達を完了。AIエージェントに企業文化や役割理解などの「良い同僚」の資質を学習させる技術開発を推進している。
+
+`AIエージェント` `企業文化` `agent training` `ワークフロー`
+
+### 5. [Research acceleration: The view inside OpenAI](https://openai.com/index/research-acceleration-view-inside-openai)
 **3.6 ★★★☆☆** | OpenAI Blog | 2026-09-06
-
-（スコアリングAPIエラー）
-
-### 4. [How GPT-5.6 Sol helps run quantum computing experiments](https://openai.com/index/codex-quantum-computing-experiments)
-**3.6 ★★★☆☆** | OpenAI Blog | 2026-09-08
-
-（スコアリングAPIエラー）
-
-### 5. [Reimagining advertising with AI](https://openai.com/index/reimagining-advertising-with-ai)
-**3.6 ★★★☆☆** | OpenAI Blog | 2026-09-16
 
 （スコアリングAPIエラー）
 
@@ -47,6 +56,7 @@ QAエンジニアの業務がAI時代に転換。従来の手動テストケー�
 
 | 月 | 件数 |
 |-----|------|
+| 2026-12 | 4件 |
 | 2026-10 | 40件 |
 | 2026-09 | 67件 |
 | 2026-08 | 21件 |
