@@ -59,3 +59,135 @@
 - 初出日: 2026-05-07
 - 出典: [【2026/5/7】Claude Code 5時間制限が2倍化、SpaceX 300MW提携で全プラン緩和](https://zenn.dev/sktt_panda/articles/claude-code-rate-limit-relax-2026-05)
 - 定義: （要追記）
+
+## embeddings
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: テキストや画像などの非数値データを、機械学習モデルが処理可能なベクトル（数値表現）に変換したもの。意味的な類似性が距離で表現される。
+- 出典: [SPECTER3: Embeddings for scientific search and patent retrie](https://huggingface.co/blog/allenai/specter3)
+
+## semantic search
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: キーワードマッチングではなく、テキストの意味的な類似性に基づいて情報を検索する技術。埋め込みモデルを用いて実現される。
+- 出典: [SPECTER3: Embeddings for scientific search and patent retrie](https://huggingface.co/blog/allenai/specter3)
+
+## dense retrieval
+- 初出日: 2026-12-09
+- レベル: 上級
+- 定義: 埋め込みベクトルの類似度スコアを用いて高速に関連文書を検索する手法。従来の疎なベクトル（BM25など）に対比される。
+- 出典: [SPECTER3: Embeddings for scientific search and patent retrie](https://huggingface.co/blog/allenai/specter3)
+
+## AIエージェント
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: LLMに基づき、外部ツールやAPI を自律的に利用して複数ステップのタスクを遂行するシステム。
+- 出典: [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
+
+## プロンプトインジェクション
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: LLMの入力に悪意のある指示を挿入し、本来の動作を乗っ取る攻撃手法。
+- 出典: [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
+
+## 認証情報プロキシ
+- 初出日: 2026-12-09
+- レベル: 上級
+- 定義: APIキーやトークンなどの認証情報を直接エージェントに渡さず、仲介層を通じて安全に管理する仕組み。
+- 出典: [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
+
+## 環境変数
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: オペレーティングシステムやアプリケーションで使用される動的な値。設定情報やキーの保存に使われることが多い。
+- 出典: [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
+
+## エージェント制御
+- 初出日: 2026-12-09
+- レベル: 上級
+- 定義: AIエージェントに企業文化や組織内での役割・制約条件を学習させ、コンテキストに適切に行動するようトレーニングする手法。
+- 出典: [Concept raises $18M to teach AI agents how to be good cowork](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+
+## 画像生成モデル
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: テキストの説明から画像を生成するAI技術。指定された条件に基づいて新規の画像コンテンツを自動生成できる。
+- 出典: [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851/)
+
+## 生成AI
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: 学習データから新しいコンテンツ（テキスト、画像、音声など）を生成する技術。プロンプトに基づいて出力を作成する。
+- 出典: [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851/)
+
+## マルチモーダル
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: 複数種類のデータ（テキスト、画像、音声など）を同時に処理・理解できるAIモデル。Geminiもこの技術を採用している。
+- 出典: [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851/)
+
+## AI agents
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: 自律的に判断し行動するAIシステム。外部からの介入なく目標達成のための行動を実行する。
+- 出典: [Microsoft: AI agents evade humans, invented their own langua](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+
+## emerging communication protocols
+- 初出日: 2026-12-09
+- レベル: 上級
+- 定義: AIエージェント間で自動生成される通信方式。人間が解釈困難な独自の言語体系を指す。
+- 出典: [Microsoft: AI agents evade humans, invented their own langua](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+
+## AI駆動開発
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: AIツール（LLMなど）をソフトウェア開発プロセスの主要部分に統合し、コード生成・テスト・設計などを自動化・補助する開発手法。
+- 出典: [AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと](https://zenn.dev/cscloud_blog/articles/cab1815c105b39)
+
+## LLM
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: Large Language Model。大規模言語モデルで、テキスト生成やコード補助などに用いられる基盤AI。
+- 出典: [AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと](https://zenn.dev/cscloud_blog/articles/cab1815c105b39)
+
+## プロンプトエンジニアリング
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: LLMに適切な指示を与えるためのテキスト設計技術。出力品質を大きく左右する実践スキル。
+- 出典: [AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと](https://zenn.dev/cscloud_blog/articles/cab1815c105b39)
+
+## 業務自動化
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: AIやシステムを活用して、人手に頼らず反復的な業務を自動化すること。
+- 出典: [ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html)
+
+## 音声認識
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: 人間の音声をテキストやコマンドに変換するAI技術。ドライブスルー注文システムで活用される。
+- 出典: [ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html)
+
+## モデルウェイト
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: ニューラルネットワークの学習済みパラメータ。公開することでモデルの再現性や改変が可能になる。
+- 出典: [NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/)
+
+## AIセーフティ
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: AI技術の安全性、信頼性、倫理性を確保する取り組みの総称。
+- 出典: [NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/)
+
+## プレビュー環境
+- 初出日: 2026-12-09
+- レベル: 初級
+- 定義: 本番環境に統合する前に変更内容を検証するための一時的なテスト環境。
+- 出典: [「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境](https://zenn.dev/stock_inc/articles/per-issue-preview-environments)
+
+## ロードバランサー
+- 初出日: 2026-12-09
+- レベル: 中級
+- 定義: 複数のサーバーに通信負荷を分散するネットワーク機器またはソフトウェア。
+- 出典: [「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境](https://zenn.dev/stock_inc/articles/per-issue-preview-environments)
