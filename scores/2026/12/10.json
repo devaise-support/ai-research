@@ -1,0 +1,595 @@
+[
+  {
+    "id": "c2d67b1201ed",
+    "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+    "source_name": "ITmedia AI",
+    "category": "日本国内AI動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-10T08:15:00+00:00",
+    "summary_raw": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？",
+    "fetched_at": "2026-12-10T09:12:02.265614+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "初級",
+        "definition": "物理世界で機械を制御・行動させるAI技術。ロボット制御やセンサー統合を含む実世界でのAI応用。"
+      },
+      {
+        "term": "GENIAC",
+        "level": "中級",
+        "definition": "経済産業省が推進するAI開発プロジェクト。国内企業による基盤AI技術開発を支援する官民連携イニシアチブ。"
+      }
+    ],
+    "tags": [
+      "フィジカルAI",
+      "経産省",
+      "AI戦略",
+      "GENIAC",
+      "ノエトラ",
+      "日本国内AI政策"
+    ],
+    "summary_ja": "経産省がフィジカルAIを産業戦略の最優先課題と位置づけ、GENIACやノエトラなど複数の国家プロジェクトを推進している。産官学が連携した総力戦体制でAI開発を加速させている。",
+    "target_clients": [
+      "製造業",
+      "ロボティクス企業",
+      "建設業",
+      "物流企業",
+      "自動化関連企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "28093f77227e",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "source_name": "Hugging Face Blog",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-09T19:14:53+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-10T09:12:01.686617+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Small Language Models",
+        "level": "中級",
+        "definition": "パラメータ数が少なく、低リソース環境で動作する言語モデル。モバイルやエッジデバイスでの実行を想定。"
+      },
+      {
+        "term": "エッジコンピューティング",
+        "level": "中級",
+        "definition": "データ処理をクラウドではなく、デバイス本体またはネットワークの端で実行する計算方式。"
+      },
+      {
+        "term": "NVIDIA GPU",
+        "level": "初級",
+        "definition": "NVIDIA社が製造するグラフィックス処理ユニット。AI・機械学習の高速計算に使用。"
+      }
+    ],
+    "tags": [
+      "Small Language Models",
+      "エッジAI",
+      "NVIDIA GPU",
+      "ハッカソン",
+      "実装ガイド"
+    ],
+    "summary_ja": "Lenovo ThinkStation PGXハードウェア上でNVIDIA GB10 GPUを活用し、24時間でスモールLanguage Modelを用いて実装できるプロジェクトをハッカソン形式で紹介。エッジコンピューティング環境でのAI活用の実践例。",
+    "target_clients": [
+      "IT企業",
+      "スタートアップ",
+      "組み込みシステム企業",
+      "エッジAI開発事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "5bbdcb7ea144",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-09T22:26:39+00:00",
+    "summary_raw": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "fetched_at": "2026-12-10T09:12:02.619697+00:00",
+    "source_type": "rss",
+    "score": 3.23,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・行動し、特定のタスクを実行するAIシステム。ユーザーの指示に基づいて外部ツールやAPIと連携して動作する。"
+      },
+      {
+        "term": "ボット検証",
+        "level": "初級",
+        "definition": "オンラインで活動するボット（自動プログラム）が正当なものか悪質なものか（スパムやなりすまし）かを区別するプロセス。"
+      },
+      {
+        "term": "trust infrastructure",
+        "level": "中級",
+        "definition": "デジタルエコシステムで信頼を確保するための技術基盤。検証・認証・評判スコアなどを統合したシステム。"
+      }
+    ],
+    "tags": [
+      "AI agents",
+      "bot detection",
+      "trust infrastructure",
+      "startup",
+      "エージェント認証",
+      "スタートアップ"
+    ],
+    "summary_ja": "X(Twitter)の元プロダクト責任者が立ち上げた「Foil」は、AIエージェントの普及に伴い、企業が良質なボットと悪質なボットを区別するための信頼インフラを提供するスタートアップ。デジタルライフへのエージェント統合が進む中で、ボット検証・認証技術の需要に応える。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "プラットフォーム企業",
+      "金融機関",
+      "eコマース企業",
+      "SNS・マーケティング企業",
+      "セキュリティ企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "fef03f7f785d",
+    "title": "Copilot Fusionに実タスクを1つ投げてみた —— 完了・単価・手戻り・時間で測る",
+    "url": "https://zenn.dev/7thcode/articles/8bf52fbf654897",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-10T08:37:50+00:00",
+    "summary_raw": "GitHubのマルチモデルルーター「Copilot Fusion」に、自分のプロジェクトの実タスクを1つ投げてみた。 題材は、自作の現像ツール x3tif にある TIFF 比較ツール tiffcmp のバグ修正。Codex のレビューで指摘されていた測定誤り2件で、成功条件がはっきりしているタスクである。 ベンチマークの点数ではなく、次の4つで測った。 完了したか 完了1件あたりの単価 手戻り回数 所要時間 tiffcmp は、SIGMA Photo Pro の出力と自作ツールの出力を画素単位で比べるための「物差し」である。この物差し自体に、次の2つの誤りが入っていた。 帯域別 RMS...",
+    "fetched_at": "2026-12-10T09:12:01.767449+00:00",
+    "source_type": "rss",
+    "score": 3.05,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Copilot Fusion",
+        "level": "中級",
+        "definition": "GitHubが提供するマルチモデルルーターで、複数のAIモデルを組み合わせてコード生成や開発支援を行うツール。"
+      },
+      {
+        "term": "マルチモデルルーター",
+        "level": "上級",
+        "definition": "複数の異なるAIモデルを状況に応じて最適に選択・統合して使用するシステム。"
+      },
+      {
+        "term": "バグ修正",
+        "level": "初級",
+        "definition": "ソフトウェアのエラーや問題を発見して解決するプロセス。"
+      }
+    ],
+    "tags": [
+      "Copilot Fusion",
+      "AI支援開発",
+      "バグ修正",
+      "実タスク評価",
+      "ベンチマーク",
+      "GitHub",
+      "生産性"
+    ],
+    "summary_ja": "GitHub Copilot Fusionを使ってオープンソースプロジェクトのバグ修正タスクを実行し、完了率・単価・手戻り・時間の4指標で評価した実験レポート。TIFFファイル比較ツールの測定誤りを修正対象として、AI支援ツールの実務的な効果測定を行った。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "SIer",
+      "スタートアップ企業",
+      "個人開発者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2667c8d21463",
+    "title": "v0.21 までのアップデートと連載の目次 | Spec-Driven Presentation Maker (SDPM) 実践 #0",
+    "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-00",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-10T08:47:46+00:00",
+    "summary_raw": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソースのサンプル実装です。仕様駆動アプローチの詳細はAWS Blogをご覧ください。 この連載の第 0 回では、v0.4.0 から v0.21.1 までのアップデートと、連載 17 本の目次を紹介します。 この記事は連載「Spec-Driven Presentation Maker (SDPM) 実践」の #0 です。すぐ下に 12 月 26 日までの全 ...",
+    "fetched_at": "2026-12-10T09:12:01.767402+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "仕様駆動アプローチ",
+        "level": "中級",
+        "definition": "要件定義を先に行い、その仕様に基づいてシステムやコンテンツを構築する開発方法論。"
+      },
+      {
+        "term": "オープンソース",
+        "level": "初級",
+        "definition": "ソースコードが公開され、自由に使用・改変・配布できるソフトウェア。"
+      },
+      {
+        "term": "サンプル実装",
+        "level": "初級",
+        "definition": "特定の概念や技術を実装例として示すための参考コード。"
+      }
+    ],
+    "tags": [
+      "SDPM",
+      "仕様駆動",
+      "プレゼンテーション自動生成",
+      "オープンソース",
+      "AWS",
+      "AIツール"
+    ],
+    "summary_ja": "Spec-Driven Presentation Maker (SDPM)はAWSが公開するオープンソースのAIプレゼンテーション制作ツール。仕様駆動アプローチでスライド構築をAIに委ねるサンプル実装で、v0.4.0からv0.21.1までのアップデート内容と連載17本の目次を紹介する。",
+    "target_clients": [
+      "コンサルティング会社",
+      "デザイン事務所",
+      "マーケティング代理店",
+      "教育機関",
+      "企業研修部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "407675651f30",
+    "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-10T04:00:00+00:00",
+    "summary_raw": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。",
+    "fetched_at": "2026-12-10T09:12:02.265675+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断し行動を実行するAIシステム。ユーザーの指示を受けて複数のツールやシステムと連携しながら業務を遂行する。"
+      },
+      {
+        "term": "RPA",
+        "level": "中級",
+        "definition": "Robotic Process Automation。ソフトウェアロボットが定型業務を自動実行する技術。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "導入事例",
+      "業務自動化",
+      "BPO",
+      "RPA"
+    ],
+    "summary_ja": "アイスマイリーが全国62事例のAIエージェント導入・実証事例をExcelリストで無料提供開始。企業の利用用途とサービス名を整理し、AIエージェント活用の実態を可視化。",
+    "target_clients": [
+      "コンタクトセンター",
+      "金融機関",
+      "小売業",
+      "製造業",
+      "医療機関",
+      "人事部門",
+      "カスタマーサポート",
+      "事務代行"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "157522e8de9b",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-10T00:38:14+00:00",
+    "summary_raw": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "fetched_at": "2026-12-10T09:12:02.619670+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 4,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "10-Q",
+        "level": "初級",
+        "definition": "米国上場企業がSECに提出する四半期報告書。経営状況、財務情報、リスク要因などを開示する法定文書。"
+      }
+    ],
+    "tags": [
+      "Nvidia",
+      "SEC報告書",
+      "リスク開示",
+      "AI業界",
+      "企業決算",
+      "規制対応"
+    ],
+    "summary_ja": "NvidiaがSEC提出の10-Qで、輸出規制対応からChina事業、neocloud関連まで複数の経営課題について警告および認識を示した。企業リスク要因の公式開示により、投資家や業界関係者の判断材料となる。",
+    "target_clients": [
+      "AI企業",
+      "投資ファンド",
+      "テック関連企業",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "aca9324069f9",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-10T02:00:00+00:00",
+    "summary_raw": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "fetched_at": "2026-12-10T09:12:02.619632+00:00",
+    "source_type": "rss",
+    "score": 2.56,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI wearables",
+        "level": "初級",
+        "definition": "AI機能を搭載したウェアラブルデバイス。スマートウォッチやイヤフォンなどの身につけるデバイスにAI機能を統合したもの。"
+      },
+      {
+        "term": "AI-native",
+        "level": "中級",
+        "definition": "AI技術を企業の基本設計・プロセスに組み込み、全社的にAIを中核として運用している企業形態。"
+      }
+    ],
+    "tags": [
+      "AI wearables",
+      "Nothing",
+      "Carl Pei",
+      "スマートデバイス",
+      "ウェアラブルAI"
+    ],
+    "summary_ja": "NothingのCEO Carl Peiが、同社がAIウェアラブル分野での競争力強化に向け、AI導入を加速させる意向を表明。現在AI-native企業ではないものの、市場での地位確立を目指している。",
+    "target_clients": [
+      "スマートデバイスメーカー",
+      "ウェアラブルテック企業",
+      "消費者電子機器企業",
+      "IoTスタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f26a1b134d0e",
+    "title": "アプリのリリースフローを改善した話",
+    "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-10T08:32:38+00:00",
+    "summary_raw": "MIXI DEVELOPERS Advent Calendar 2026の10日目の記事です。 「家族アルバム みてね」（以下 みてね）でモバイルアプリエンジニアをしている hicka04 です。 みてねでは、基本的に(※)2週間に1回のペースでアプリのリリースを行っております。(※連休や祝日等による例外あり) AIによってたくさんの機能を追加/改善できるようになった今、「最大で2週間待たないとユーザーに機能を届けることができない」というボトルネックになっていました。 しかし、そのままリリース間隔を狭めてしまうとリリース作業が負荷になってしまうことがわかりました。 本記事では、リリース間...",
+    "fetched_at": "2026-12-10T09:12:01.767482+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "CI/CD",
+        "level": "中級",
+        "definition": "Continuous Integration/Continuous Deployment。コードの統合と本番環境への自動デプロイメントを継続的に行う開発手法。"
+      }
+    ],
+    "tags": [
+      "CI/CD",
+      "DevOps",
+      "モバイルアプリ開発",
+      "リリース自動化",
+      "開発効率"
+    ],
+    "summary_ja": "モバイルアプリ開発企業MIXIが、2週間ごとのリリースサイクルのボトルネックを解消するため、リリースフローを改善した実例。AIによる機能追加の加速に対応するため、リリース作業の自動化・効率化を実施。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "モバイルアプリ開発企業",
+      "SaaS企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "0f0c1eeba812",
+    "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-10T04:33:20+00:00",
+    "summary_raw": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。",
+    "fetched_at": "2026-12-10T09:12:02.265649+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に行動・判断し、外部ツールやAPI呼び出しを実行できるAIシステム。"
+      },
+      {
+        "term": "API",
+        "level": "初級",
+        "definition": "Application Programming Interface。ソフトウェア間でデータやサービスをやり取りするための仕組み。"
+      }
+    ],
+    "tags": [
+      "Google AI Ultra",
+      "AIエージェント",
+      "Hermes Agent",
+      "OpenClaw",
+      "API連携"
+    ],
+    "summary_ja": "GoogleがAI Ultraの利用枠をサードパーティAIエージェント（Hermes Agent、OpenClawなど）に開放し、2027年1月9日までの試験提供を開始。個人ユーザーが高度なAI機能をより多くのエージェントで活用可能に。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "AI研究機関",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]

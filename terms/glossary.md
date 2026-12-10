@@ -329,3 +329,117 @@
 - レベル: 中級
 - 定義: 企業内における統治・管理体制。AIの安全性、適切な利用を確保するための方針・ルール。
 - 出典: [すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html)
+
+## フィジカルAI
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: 物理世界で機械を制御・行動させるAI技術。ロボット制御やセンサー統合を含む実世界でのAI応用。
+- 出典: [経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？](https://www.itmedia.co.jp/business/articles/2612/10/news088.html)
+
+## GENIAC
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: 経済産業省が推進するAI開発プロジェクト。国内企業による基盤AI技術開発を支援する官民連携イニシアチブ。
+- 出典: [経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？](https://www.itmedia.co.jp/business/articles/2612/10/news088.html)
+
+## Small Language Models
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: パラメータ数が少なく、低リソース環境で動作する言語モデル。モバイルやエッジデバイスでの実行を想定。
+- 出典: [What You Can Build in 24 Hours with Small Language Models on](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+
+## エッジコンピューティング
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: データ処理をクラウドではなく、デバイス本体またはネットワークの端で実行する計算方式。
+- 出典: [What You Can Build in 24 Hours with Small Language Models on](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+
+## NVIDIA GPU
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: NVIDIA社が製造するグラフィックス処理ユニット。AI・機械学習の高速計算に使用。
+- 出典: [What You Can Build in 24 Hours with Small Language Models on](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+
+## ボット検証
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: オンラインで活動するボット（自動プログラム）が正当なものか悪質なものか（スパムやなりすまし）かを区別するプロセス。
+- 出典: [Former product chief at X launches trust infrastructure star](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+
+## trust infrastructure
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: デジタルエコシステムで信頼を確保するための技術基盤。検証・認証・評判スコアなどを統合したシステム。
+- 出典: [Former product chief at X launches trust infrastructure star](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+
+## Copilot Fusion
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: GitHubが提供するマルチモデルルーターで、複数のAIモデルを組み合わせてコード生成や開発支援を行うツール。
+- 出典: [Copilot Fusionに実タスクを1つ投げてみた —— 完了・単価・手戻り・時間で測る](https://zenn.dev/7thcode/articles/8bf52fbf654897)
+
+## マルチモデルルーター
+- 初出日: 2026-12-10
+- レベル: 上級
+- 定義: 複数の異なるAIモデルを状況に応じて最適に選択・統合して使用するシステム。
+- 出典: [Copilot Fusionに実タスクを1つ投げてみた —— 完了・単価・手戻り・時間で測る](https://zenn.dev/7thcode/articles/8bf52fbf654897)
+
+## バグ修正
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: ソフトウェアのエラーや問題を発見して解決するプロセス。
+- 出典: [Copilot Fusionに実タスクを1つ投げてみた —— 完了・単価・手戻り・時間で測る](https://zenn.dev/7thcode/articles/8bf52fbf654897)
+
+## 仕様駆動アプローチ
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: 要件定義を先に行い、その仕様に基づいてシステムやコンテンツを構築する開発方法論。
+- 出典: [v0.21 までのアップデートと連載の目次 | Spec-Driven Presentation Maker (SDPM](https://zenn.dev/aws_japan/articles/sdpm-practice-00)
+
+## オープンソース
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: ソースコードが公開され、自由に使用・改変・配布できるソフトウェア。
+- 出典: [v0.21 までのアップデートと連載の目次 | Spec-Driven Presentation Maker (SDPM](https://zenn.dev/aws_japan/articles/sdpm-practice-00)
+
+## サンプル実装
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: 特定の概念や技術を実装例として示すための参考コード。
+- 出典: [v0.21 までのアップデートと連載の目次 | Spec-Driven Presentation Maker (SDPM](https://zenn.dev/aws_japan/articles/sdpm-practice-00)
+
+## RPA
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: Robotic Process Automation。ソフトウェアロボットが定型業務を自動実行する技術。
+- 出典: [「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html)
+
+## 10-Q
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: 米国上場企業がSECに提出する四半期報告書。経営状況、財務情報、リスク要因などを開示する法定文書。
+- 出典: [Nvidia just issued a slew of new warnings about problems wit](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+
+## AI wearables
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: AI機能を搭載したウェアラブルデバイス。スマートウォッチやイヤフォンなどの身につけるデバイスにAI機能を統合したもの。
+- 出典: [Nothing plans to be more than a challenger in AI wearables, ](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+
+## AI-native
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: AI技術を企業の基本設計・プロセスに組み込み、全社的にAIを中核として運用している企業形態。
+- 出典: [Nothing plans to be more than a challenger in AI wearables, ](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+
+## CI/CD
+- 初出日: 2026-12-10
+- レベル: 中級
+- 定義: Continuous Integration/Continuous Deployment。コードの統合と本番環境への自動デプロイメントを継続的に行う開発手法。
+- 出典: [アプリのリリースフローを改善した話](https://zenn.dev/mitene/articles/mitene-release-flow-2026)
+
+## API
+- 初出日: 2026-12-10
+- レベル: 初級
+- 定義: Application Programming Interface。ソフトウェア間でデータやサービスをやり取りするための仕組み。
+- 出典: [Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日ま](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/)
