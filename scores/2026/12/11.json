@@ -1,0 +1,595 @@
+[
+  {
+    "id": "0198cb09b769",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose execu",
+    "fetched_at": "2026-12-11T10:46:39.536597+00:00",
+    "source_type": "rss",
+    "score": 4.51,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 2,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "マルチモーダル",
+        "level": "初級",
+        "definition": "複数の異なるデータ形式（画像、テキスト、音声など）を同時に扱うAIモデル。"
+      },
+      {
+        "term": "潜在表現",
+        "level": "中級",
+        "definition": "高次元データを低次元空間に圧縮した中間表現。VAEやディープラーニングで使用される。"
+      },
+      {
+        "term": "セマンティック・ギャップ",
+        "level": "中級",
+        "definition": "異なるデータモダリティ間の意味的な距離や整列の難しさ。"
+      },
+      {
+        "term": "コード表現",
+        "level": "上級",
+        "definition": "視覚・音声データをプログラミング言語やテキスト形式で表現し、統一的に処理する手法。"
+      }
+    ],
+    "tags": [
+      "Qwen",
+      "マルチモーダル",
+      "コード生成",
+      "vision-language-audio",
+      "統一表現"
+    ],
+    "summary_ja": "Qwen-SVGは、コード表現を通じて視覚・言語・音声の統一的な生成を実現するマルチモーダルAIモデル。従来の潜在表現ではなく、テキストベースの統一フォーマットで異なるモダリティ間のセマンティックギャップを橋渡しする革新的アプローチ。",
+    "target_clients": [
+      "AI研究機関",
+      "映像制作会社",
+      "ゲーム開発会社",
+      "メディア企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d694c57577fc",
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "url": "https://arxiv.org/abs/2612.15599",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although the",
+    "fetched_at": "2026-12-11T10:46:39.536482+00:00",
+    "source_type": "rss",
+    "score": 4.46,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、音声などを生成できるAIシステム。ChatGPTなどの大規模言語モデルが代表例。"
+      },
+      {
+        "term": "バイアス",
+        "level": "中級",
+        "definition": "AI システムが特定の属性や集団に対して不公平な判定を行う傾向。性別・人種差別的な偏りなどを指す。"
+      },
+      {
+        "term": "監査研究(Audit Studies)",
+        "level": "上級",
+        "definition": "AI システムの差別的行動を検出するために、属性を変化させた同一条件下でのテストを反復実施する手法。"
+      },
+      {
+        "term": "研究者の自由度(Researcher Degrees of Freedom)",
+        "level": "上級",
+        "definition": "評価実験の設計過程で研究者が行える多数の選択肢。この柔軟性が異なる結論を導く可能性を高める問題。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "バイアス評価",
+      "履歴書スクリーニング",
+      "監査研究",
+      "方法論",
+      "公平性",
+      "AIガバナンス"
+    ],
+    "summary_ja": "生成AIの履歴書スクリーニング評価に関する40論文を分析し、評価設計の微小な違いが性差別・人種差別バイアスの検出結果に大きく影響することを実証。AIシステムの公平性評価における方法論的課題を指摘している。",
+    "target_clients": [
+      "人材採用支援企業",
+      "HRテック企業",
+      "コンサルティング企業",
+      "企業のDEI部門",
+      "法務部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "26e0fb1bc850",
+    "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+    "url": "https://arxiv.org/abs/2612.15625",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses mu",
+    "fetched_at": "2026-12-11T10:46:39.536547+00:00",
+    "source_type": "rss",
+    "score": 3.74,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "化学本体",
+        "level": "初級",
+        "definition": "化学知識を体系的に整理・分類したデータベースやオントロジー。ChEBIは生物に関連する化学物質を対象とした代表例。"
+      },
+      {
+        "term": "形式論理",
+        "level": "中級",
+        "definition": "数学的記号を使用して知識を厳密に表現する論理体系。ルールベースの推論と説明可能性を提供する。"
+      },
+      {
+        "term": "オントロジー",
+        "level": "中級",
+        "definition": "特定領域の概念、プロパティ、関係を機械可読な形式で体系化したもの。知識表現とセマンティック検索に利用される。"
+      }
+    ],
+    "tags": [
+      "化学本体",
+      "自然言語処理",
+      "形式論理",
+      "化学分類",
+      "LLM応用",
+      "ChEBI"
+    ],
+    "summary_ja": "ChEBI化学本体の自然言語定義を形式論理に自動変換するChEBI2Logicパイプラインを提案。化学物質分類の説明可能性とスケーラビリティを向上させ、新規分子の自動分類を実現する研究。",
+    "target_clients": [
+      "医薬品開発企業",
+      "化学メーカー",
+      "研究機関",
+      "バイオテック企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": true
+    }
+  },
+  {
+    "id": "5283a4fa61c0",
+    "title": "Claude Meetings を使ってみたら、心強い味方が増えた",
+    "url": "https://zenn.dev/deepgroove_blog/articles/d70c2d7f154603",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-11T00:00:12+00:00",
+    "summary_raw": "この記事は「Deep Groove Product & Tech アドベントカレンダー 2026」の 11 日目の記事です。 Deep Groove 製品開発支援部門の矢野です。11 月にベータ版が出た Claude Meetings を使ってみたので、実際にやってみたことを紹介します。 使い始めたきっかけは、朝会で上司からもらった作業の指示を、自分の秘書 bot にも渡したかったことでした。 私は、1 日目の記事で紹介された社内の大会「A1グランプリ」をきっかけに、Slack で動く自分専用の秘書 bot を作っています。私の作業一覧を管理してくれていて、Slack で届いた指示は拾っ...",
+    "fetched_at": "2026-12-11T10:46:38.783507+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Meetings",
+        "level": "中級",
+        "definition": "AnthropicのClaudeがビデオ会議に参加し、会議内容を認識・分析できるベータ機能。会議内容の自動要約や情報抽出が可能。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "特定のタスクを自動的に実行するAIシステム。ここではSlakで動作する秘書botのような自律型アシスタント。"
+      },
+      {
+        "term": "API連携",
+        "level": "初級",
+        "definition": "複数のアプリケーション・サービス間でデータやコマンドを交換するための接続方式。"
+      }
+    ],
+    "tags": [
+      "Claude Meetings",
+      "Slack連携",
+      "AI秘書bot",
+      "生産性向上",
+      "ビジネス実装"
+    ],
+    "summary_ja": "Claude Meetingsのベータ版を使用した実装レポート。会議内容をSlack秘書botに自動連携させるユースケースを紹介し、実務における生産性向上の具体例を示している。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "コンサルティング会社",
+      "プロダクト企業",
+      "オンライン会議が多い業種全般"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a06e194ef5da",
+    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+    "source_name": "ITmedia AI",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-11T09:00:00+00:00",
+    "summary_raw": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+    "fetched_at": "2026-12-11T10:46:39.376095+00:00",
+    "source_type": "rss",
+    "score": 3.4,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目的を達成するために自律的に判断・行動し、外部ツールやシステムと連携するAIシステム。従来のチャットボットより高度な意思決定能力を持つ。"
+      },
+      {
+        "term": "Gemini 4 Neon",
+        "level": "中級",
+        "definition": "GoogleのGeminiシリーズの最新版。高速処理と低遅延を特徴とし、エンタープライズ用途での実運用に最適化されたモデル。"
+      },
+      {
+        "term": "Microsoft Entra ID",
+        "level": "上級",
+        "definition": "Microsoft Azureのクラウドベース認証・認可サービス。AIエージェントがエンタープライズディレクトリと連携し、ユーザー管理やアクセス制御を実現する。"
+      }
+    ],
+    "tags": [
+      "Gemini",
+      "AIエージェント",
+      "Google Cloud",
+      "エンタープライズAI",
+      "ワークフロー自動化"
+    ],
+    "summary_ja": "GoogleがGeminiエージェントをグローバル提供開始。Gemini 4 Neonへの最適化やガバナンス機能強化により、企業のAI導入が加速。日本を含む各地でエンタープライズ向けAIエージェントが実運用フェーズへ。",
+    "target_clients": [
+      "情報通信業",
+      "金融業",
+      "製造業",
+      "サービス業",
+      "コンサルティング",
+      "人事・総務部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f3be1ec2453d",
+    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+    "source_name": "ITmedia AI",
+    "category": "日本国内AI動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-11T07:00:03+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-11T10:46:39.376115+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ソブリンAI",
+        "level": "中級",
+        "definition": "特定国家が自国内でAI技術の開発・制御・運用を行い、政治的経済的独立性を保つAI戦略。"
+      },
+      {
+        "term": "国産AI",
+        "level": "初級",
+        "definition": "国内企業や研究機関が開発した日本独自のAIモデルおよび関連技術。"
+      }
+    ],
+    "tags": [
+      "国産AI",
+      "ソブリンAI",
+      "セキュリティ",
+      "日本企業",
+      "産業応用",
+      "日立"
+    ],
+    "summary_ja": "日立とSakana AIが国産AI開発で協業し、セキュリティとソブリンAI領域での産業適用を推進。日本企業のAI主権確保と競争力強化を目指す戦略的パートナーシップ。",
+    "target_clients": [
+      "製造業",
+      "金融機関",
+      "通信企業",
+      "公共機関",
+      "エネルギー企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f6c98e739f1e",
+    "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+    "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-11T00:00:11+00:00",
+    "summary_raw": "あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議です。 打ち合わせの前 前：過去の議事録を遡って「前回どこまで決まったか」を探していた 今：その業務の「決まったこと／まだ決まっていないこと」の一覧を開き、今日何を決めるかから考える 問い合わせに...",
+    "fetched_at": "2026-12-11T10:46:38.783549+00:00",
+    "source_type": "rss",
+    "score": 3.05,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Code",
+        "level": "中級",
+        "definition": "AnthropicのClaude AIが備えるコード生成・実行機能。複数のファイルを操作し、プロジェクトの知識管理・分析に活用できる。"
+      },
+      {
+        "term": "プロンプト",
+        "level": "中級",
+        "definition": "AIに与える指示文。ここではプロジェクト知識を体系的に検索・整理するための入力。"
+      }
+    ],
+    "tags": [
+      "Claude",
+      "プロジェクト管理",
+      "業務知識管理",
+      "AI活用",
+      "生産性向上",
+      "自治体システム"
+    ],
+    "summary_ja": "自治体向けシステム導入プロジェクトのリーダーが、Claude Codeを活用して業務知識を体系的に記録・管理し、探索時間を削減して意思決定時間を増やした実践事例。打ち合わせ前の準備から問い合わせ対応まで、具体的な運用方法を紹介。",
+    "target_clients": [
+      "IT企業",
+      "コンサルティング会社",
+      "自治体職員",
+      "プロジェクト管理会社",
+      "建設業",
+      "ソフトウェア開発会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "614cdcfa2c6d",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T07:41:20+00:00",
+    "summary_raw": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "fetched_at": "2026-12-11T10:46:39.568701+00:00",
+    "source_type": "rss",
+    "score": 2.75,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示に基づいて自律的に行動や判断を行うAIシステム。複数のツールやAPI連携を通じてタスクを実行する。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "Instinct",
+      "WhatsApp",
+      "モバイルアプリ",
+      "スタートアップ"
+    ],
+    "summary_ja": "AIエージェント企業Instinctが、WhatsAppからの削除に先立ち独自アプリをリリース。Twin等の競合企業も同様の対応を迫られている。プラットフォーム依存からの脱却の流れが加速。",
+    "target_clients": [
+      "SaaS企業",
+      "スタートアップ",
+      "デジタルマーケティング企業",
+      "カスタマーサポート企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7df510a1c9fe",
+    "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-11T10:05:53+00:00",
+    "summary_raw": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+    "fetched_at": "2026-12-11T10:46:39.376059+00:00",
+    "source_type": "rss",
+    "score": 1.9,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキストや画像などの新しいコンテンツを自動生成するAI技術の総称。"
+      },
+      {
+        "term": "画像生成モデル",
+        "level": "中級",
+        "definition": "テキストプロンプトから画像を生成する深層学習モデル。Diffusion Model等の手法が使われる。"
+      }
+    ],
+    "tags": [
+      "AI画像生成",
+      "生成AI",
+      "FANZA",
+      "成人向けコンテンツ",
+      "EC"
+    ],
+    "summary_ja": "成人向けECサイト「FANZA」がAI画像生成サービス「スタジオβ」の提供を開始。ユーザーは画風や色調を変更可能なAI生成画像の作成・投稿ができる。",
+    "target_clients": [
+      "成人向けコンテンツプロバイダー",
+      "デジタルクリエイター"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "011107cbb7b9",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-11T00:55:42+00:00",
+    "summary_raw": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "fetched_at": "2026-12-11T10:46:39.568738+00:00",
+    "source_type": "rss",
+    "score": 1.61,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [
+      "Nvidia",
+      "株価",
+      "Jensen Huang",
+      "市場動向",
+      "テック企業"
+    ],
+    "summary_ja": "11月23日のJensen Huang氏による発表後、Nvidiaの株価は短期的な上昇分をほぼ全て失った。市場の期待と現実のギャップが浮き彫りになった。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]

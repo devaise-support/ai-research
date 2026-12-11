@@ -443,3 +443,105 @@
 - レベル: 初級
 - 定義: Application Programming Interface。ソフトウェア間でデータやサービスをやり取りするための仕組み。
 - 出典: [Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日ま](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/)
+
+## 潜在表現
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: 高次元データを低次元空間に圧縮した中間表現。VAEやディープラーニングで使用される。
+- 出典: [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure ](https://arxiv.org/abs/2612.15631)
+
+## セマンティック・ギャップ
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: 異なるデータモダリティ間の意味的な距離や整列の難しさ。
+- 出典: [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure ](https://arxiv.org/abs/2612.15631)
+
+## コード表現
+- 初出日: 2026-12-11
+- レベル: 上級
+- 定義: 視覚・音声データをプログラミング言語やテキスト形式で表現し、統一的に処理する手法。
+- 出典: [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure ](https://arxiv.org/abs/2612.15631)
+
+## バイアス
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: AI システムが特定の属性や集団に対して不公平な判定を行う傾向。性別・人種差別的な偏りなどを指す。
+- 出典: [Are Evaluation Outcomes Artifacts of Design Choices? Lessons](https://arxiv.org/abs/2612.15599)
+
+## 監査研究(Audit Studies)
+- 初出日: 2026-12-11
+- レベル: 上級
+- 定義: AI システムの差別的行動を検出するために、属性を変化させた同一条件下でのテストを反復実施する手法。
+- 出典: [Are Evaluation Outcomes Artifacts of Design Choices? Lessons](https://arxiv.org/abs/2612.15599)
+
+## 研究者の自由度(Researcher Degrees of Freedom)
+- 初出日: 2026-12-11
+- レベル: 上級
+- 定義: 評価実験の設計過程で研究者が行える多数の選択肢。この柔軟性が異なる結論を導く可能性を高める問題。
+- 出典: [Are Evaluation Outcomes Artifacts of Design Choices? Lessons](https://arxiv.org/abs/2612.15599)
+
+## 化学本体
+- 初出日: 2026-12-11
+- レベル: 初級
+- 定義: 化学知識を体系的に整理・分類したデータベースやオントロジー。ChEBIは生物に関連する化学物質を対象とした代表例。
+- 出典: [ChEBI2Logic: Natural Language to Logic Translation for Chemi](https://arxiv.org/abs/2612.15625)
+
+## 形式論理
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: 数学的記号を使用して知識を厳密に表現する論理体系。ルールベースの推論と説明可能性を提供する。
+- 出典: [ChEBI2Logic: Natural Language to Logic Translation for Chemi](https://arxiv.org/abs/2612.15625)
+
+## オントロジー
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: 特定領域の概念、プロパティ、関係を機械可読な形式で体系化したもの。知識表現とセマンティック検索に利用される。
+- 出典: [ChEBI2Logic: Natural Language to Logic Translation for Chemi](https://arxiv.org/abs/2612.15625)
+
+## Claude Meetings
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: AnthropicのClaudeがビデオ会議に参加し、会議内容を認識・分析できるベータ機能。会議内容の自動要約や情報抽出が可能。
+- 出典: [Claude Meetings を使ってみたら、心強い味方が増えた](https://zenn.dev/deepgroove_blog/articles/d70c2d7f154603)
+
+## API連携
+- 初出日: 2026-12-11
+- レベル: 初級
+- 定義: 複数のアプリケーション・サービス間でデータやコマンドを交換するための接続方式。
+- 出典: [Claude Meetings を使ってみたら、心強い味方が増えた](https://zenn.dev/deepgroove_blog/articles/d70c2d7f154603)
+
+## Gemini 4 Neon
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: GoogleのGeminiシリーズの最新版。高速処理と低遅延を特徴とし、エンタープライズ用途での実運用に最適化されたモデル。
+- 出典: [もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html)
+
+## Microsoft Entra ID
+- 初出日: 2026-12-11
+- レベル: 上級
+- 定義: Microsoft Azureのクラウドベース認証・認可サービス。AIエージェントがエンタープライズディレクトリと連携し、ユーザー管理やアクセス制御を実現する。
+- 出典: [もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html)
+
+## ソブリンAI
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: 特定国家が自国内でAI技術の開発・制御・運用を行い、政治的経済的独立性を保つAI戦略。
+- 出典: [日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/)
+
+## 国産AI
+- 初出日: 2026-12-11
+- レベル: 初級
+- 定義: 国内企業や研究機関が開発した日本独自のAIモデルおよび関連技術。
+- 出典: [日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/)
+
+## Claude Code
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: AnthropicのClaude AIが備えるコード生成・実行機能。複数のファイルを操作し、プロジェクトの知識管理・分析に活用できる。
+- 出典: [Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている](https://zenn.dev/wisevine/articles/637e3bc236fcb5)
+
+## プロンプト
+- 初出日: 2026-12-11
+- レベル: 中級
+- 定義: AIに与える指示文。ここではプロジェクト知識を体系的に検索・整理するための入力。
+- 出典: [Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている](https://zenn.dev/wisevine/articles/637e3bc236fcb5)
