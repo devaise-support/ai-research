@@ -1,0 +1,588 @@
+[
+  {
+    "id": "c530ccf18939",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source_name": "OpenAI Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "summary_raw": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "fetched_at": "2026-12-12T10:52:45.790744+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 5,
+      "novelty": 5,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大量のテキストデータを学習し、自然言語の生成・理解・推論を行うAIモデル。"
+      },
+      {
+        "term": "フラッグシップモデル",
+        "level": "初級",
+        "definition": "企業の最高級の代表的製品。ここではOpenAIの最先端の言語モデル。"
+      }
+    ],
+    "tags": [
+      "GPT-6.3",
+      "Astra",
+      "OpenAI",
+      "LLM",
+      "フラッグシップモデル",
+      "言語モデル"
+    ],
+    "summary_ja": "OpenAIが最新フラッグシップモデル「GPT-6.3 Astra」を発表。複雑なタスク処理に特化した次世代言語モデル。",
+    "target_clients": [
+      "コンサルティング業",
+      "法律事務所",
+      "医療機関",
+      "金融機関",
+      "研究機関",
+      "製造業",
+      "情報システム開発会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "34c9d7b5e73b",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source_name": "Google DeepMind Blog",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-11T14:59:34+00:00",
+    "summary_raw": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "fetched_at": "2026-12-12T10:52:45.981041+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 5,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "グリッド最適化",
+        "level": "中級",
+        "definition": "機械学習を用いて電力網（グリッド）の効率性と安定性を最大化するプロセス。リアルタイムでの負荷分散と混雑緩和を実現する。"
+      },
+      {
+        "term": "PST",
+        "level": "中級",
+        "definition": "Phase Shift Transformer。電力系統の位相角を制御して電力フローを調整する電力機器。"
+      },
+      {
+        "term": "強化学習",
+        "level": "中級",
+        "definition": "エージェントが環境との相互作用を通じて最適な行動方針を学習するAI手法。電力系統制御に適用される。"
+      }
+    ],
+    "tags": [
+      "電力網",
+      "グリッド最適化",
+      "DeepMind",
+      "機械学習",
+      "インフラ",
+      "エネルギー効率"
+    ],
+    "summary_ja": "Google DeepMindが開発したCANOS-PSTとCANOS-Switchは、ミリ秒単位で電力網の混雑を緩和するAIシステム。グリッドオペレータが安定的かつ効率的に電力供給を管理するための革新的なソリューション。",
+    "target_clients": [
+      "電力会社",
+      "送配電事業者",
+      "新電力企業",
+      "スマートグリッド関連企業",
+      "エネルギー管理システム提供企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a5d4ce750aa2",
+    "title": "Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt実装率を自動実測した",
+    "url": "https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-12T01:58:09+00:00",
+    "summary_raw": "ChatGPT Search、Google AI Overviews、Gemini、Perplexityなどの生成AI検索が法人取引の比較検討や中途採用の事前調査へ定着しつつあります。一方で、「日本の中堅法人の公式Webサイトは、AIクローラーが読み取れる構造化データや /llms.txt をどの程度実装しているのか」を全国規模で実測した公開データはほとんど存在しませんでした。 そこで株式会社Alpha（大阪・梅田）では2026年12月12日、経済産業省「Gビズインフォ（gBizINFO）」の公開APIとPythonスクリプトを組み合わせ、全国47都道府県・有効実測10,010社（総スキ...",
+    "fetched_at": "2026-12-12T10:52:46.319215+00:00",
+    "source_type": "rss",
+    "score": 4.4,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "JSON-LD",
+        "level": "中級",
+        "definition": "JSON Linked Data。構造化データをJSON形式で記述するフォーマット。検索エンジンやAIクローラーがWebページの意味を正確に理解するために使用される。"
+      },
+      {
+        "term": "llms.txt",
+        "level": "上級",
+        "definition": "LLMs（Large Language Models）が Webサイトの情報を効率的に読み取るための標準ファイル。生成AI検索エンジンが企業情報を正確に取得するための記述規格。"
+      },
+      {
+        "term": "AIクローラー",
+        "level": "中級",
+        "definition": "生成AI検索エンジンが Web ページを巡回して情報を収集・解析するプログラム。Google AI Overviews や ChatGPT Search などが情報源として利用する。"
+      },
+      {
+        "term": "構造化データ",
+        "level": "中級",
+        "definition": "機械が理解しやすい形式で整理されたデータ。JSON-LD や Schema.org などの形式で表現され、検索エンジンが情報を正確に認識するために重要。"
+      }
+    ],
+    "tags": [
+      "gBizINFO API",
+      "JSON-LD",
+      "llms.txt",
+      "Python",
+      "構造化データ",
+      "生成AI",
+      "日本企業"
+    ],
+    "summary_ja": "経済産業省gBizINFO APIとPythonを活用し、全国47都道府県の法人10,010社を対象にJSON-LDとllms.txt実装率を自動実測した調査。生成AI検索エンジンの普及に伴い、日本企業のAI対応状況を初めて全国規模で可視化。",
+    "target_clients": [
+      "法人サービス企業",
+      "Web制作会社",
+      "マーケティング代理店",
+      "人事採用企業",
+      "BtoB営業企業",
+      "経営コンサルティング"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7c8bec45bc77",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "source_name": "ITmedia AI",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-12T00:26:31+00:00",
+    "summary_raw": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+    "fetched_at": "2026-12-12T10:52:46.953698+00:00",
+    "source_type": "rss",
+    "score": 4.1,
+    "score_details": {
+      "importance": 5,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "マルチモーダル",
+        "level": "中級",
+        "definition": "テキスト、画像、動画、音声など複数の種類のデータを同時に処理・理解できるAIモデルの特性。"
+      },
+      {
+        "term": "Persistent mode",
+        "level": "上級",
+        "definition": "1日以上継続的に自律稼働できるAIエージェントモード。外部入力を待たずに長期間の作業遂行が可能。"
+      },
+      {
+        "term": "API",
+        "level": "初級",
+        "definition": "Application Programming Interface。外部アプリケーションがAIサービスと連携するための標準的な通信規格。"
+      }
+    ],
+    "tags": [
+      "GPT-6.3 Astra",
+      "マルチモーダルAI",
+      "動画理解",
+      "音声理解",
+      "Persistent mode",
+      "API価格"
+    ],
+    "summary_ja": "OpenAIが最新モデル「GPT-6.3 Astra」をリリース。動画・音声の直接理解対応とPersistent modeで1日以上の自律稼働を実現。同料金で前世代の約3倍利用可能。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "マーケティングエージェンシー",
+      "デザイン事務所",
+      "コンサルティング企業",
+      "動画制作会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "c32e4aea081d",
+    "title": "AI駆動開発におけるPRレビューついて考えていること",
+    "url": "https://zenn.dev/hajimari/articles/cee245d2da2966",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-12T02:05:05+00:00",
+    "summary_raw": "株式会社Hajimariで内製CRMシステムの開発をしています。 本記事では、AI駆動開発におけるレビューと品質保証について、自分なりの考えをまとめます。 Xや様々な技術記事で「AIが生成したコードをどこまで人間が見るべきか」という議論をよく目にします。社内でもよく話されているホットなテーマです。 個人的には、PRレビューに期待していることを分解して考えるべきだと思っており、「レビューを見る or 見ない」という二項対立にしてしまうのは勿体無いと感じています。 （個人的にはこういった0 or 100の議論を、ちょうどいい重心に持っていくためにどう考えていけば良いかを考えるのが好きです） ...",
+    "fetched_at": "2026-12-12T10:52:46.319148+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI駆動開発",
+        "level": "中級",
+        "definition": "AIツール（LLMやコード生成AIなど）を活用して開発プロセスを加速・自動化する開発手法。"
+      },
+      {
+        "term": "PRレビュー",
+        "level": "初級",
+        "definition": "Pull Request。コード変更を本流へマージする前に、チームメンバーが品質・仕様・セキュリティなどを確認するプロセス。"
+      }
+    ],
+    "tags": [
+      "AI駆動開発",
+      "コードレビュー",
+      "品質保証",
+      "PR",
+      "AI生成コード"
+    ],
+    "summary_ja": "AI生成コードのPRレビューにおいて、見る/見ないの二項対立ではなく、レビューの目的を分解して最適なアプローチを検討すべきという考察。株式会社Hajimariの内製CRM開発における実践知。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "SaaS企業",
+      "スタートアップ",
+      "システムインテグレーター"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "bb31237652c0",
+    "title": "AIに経験者のようなテスト実行をしてもらうために、試行錯誤したはなし",
+    "url": "https://zenn.dev/counterworks/articles/d19cfdaa2cc60b",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-12T02:00:05+00:00",
+    "summary_raw": "※この記事は「COUNTER WORKS Advent Calendar 2026」の12日目の記事です。 こんにちは。株式会社カウンターワークスでQAエンジニアをしているyuasa3です。 去年のAdvent Calendarで「来年は技術寄りの発信もできるよう頑張ります」と意気込み、今回はその約束を回収すべく、QAチームでAIにテスト実行を任せてみた話を書きます！（ちゃんと覚えていました。） AIに「テストして」と任せるだけでは、経験者のようなテスト実行にはならないだろう、という仮説から始めた 経験者のテスト実行に近づけるために、AIが参照するものを日本語でわかりやすく整えるなど、い...",
+    "fetched_at": "2026-12-12T10:52:46.319188+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "LLMから期待する出力を得るための入力指示（プロンプト）を工夫・最適化する技術。"
+      },
+      {
+        "term": "コンテキスト",
+        "level": "中級",
+        "definition": "LLMに提供される背景情報や文脈で、AIが判断や回答を行う際の参考となる情報全体。"
+      }
+    ],
+    "tags": [
+      "QA",
+      "テスト自動化",
+      "プロンプトエンジニアリング",
+      "LLM活用",
+      "ソフトウェア開発"
+    ],
+    "summary_ja": "QAエンジニアがAIにテスト実行を効果的に行わせるための試行錯誤を共有。経験者レベルのテスト実行を実現するため、プロンプト設計やコンテキスト整備など実践的な工夫について記載。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "SaaS企業",
+      "受託開発会社",
+      "QA専門サービス企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "6913132630c2",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source_name": "TechCrunch AI",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-12T00:11:21+00:00",
+    "summary_raw": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "fetched_at": "2026-12-12T10:52:47.244196+00:00",
+    "source_type": "rss",
+    "score": 3.23,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "自律ロボット",
+        "level": "初級",
+        "definition": "人間の操作を必要とせず、AI・センサーを用いて自動で動作するロボット。"
+      },
+      {
+        "term": "ラストマイル配送",
+        "level": "中級",
+        "definition": "配送センターから最終目的地（顧客宅）への最後の配送区間。物流コスト削減の課題として注目されている。"
+      }
+    ],
+    "tags": [
+      "配送ロボット",
+      "自律型ロボット",
+      "ラストマイル配送",
+      "ハードウェア",
+      "スタートアップ"
+    ],
+    "summary_ja": "Zooxの共同創業者Tim Kentley-Klayが設立したHyprlabsが、形状変化型の配送ロボットを開発。配送料無料のビジネスモデルを実現する目標を掲げている。",
+    "target_clients": [
+      "配送・物流業",
+      "eコマース企業",
+      "フードデリバリー",
+      "小売業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "c8b7b30617cf",
+    "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-11T07:00:00+00:00",
+    "summary_raw": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
+    "fetched_at": "2026-12-12T10:52:46.953753+00:00",
+    "source_type": "rss",
+    "score": 2.8,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "脆弱性診断",
+        "level": "中級",
+        "definition": "ソフトウェアやシステムのセキュリティ上の欠陥を発見・評価するプロセス。AIにより自動化・高速化が可能。"
+      },
+      {
+        "term": "インシデント対応",
+        "level": "中級",
+        "definition": "セキュリティ事故や障害が発生した際に、その検出、調査、復旧、事後対応を行う一連の対応業務。"
+      }
+    ],
+    "tags": [
+      "セキュリティ",
+      "AI活用",
+      "脆弱性診断",
+      "TOPAN",
+      "BtoB"
+    ],
+    "summary_ja": "TOPPANがAIを活用したセキュリティ対策ソリューションを提供開始。開発から運用、インシデント対応まで5段階のメニューを展開し、2030年度に10億円の売上を目指す。",
+    "target_clients": [
+      "情報通信業",
+      "製造業",
+      "金融機関",
+      "大型SIer",
+      "データセンター運営"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "b827c50a7456",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-11T16:10:27+00:00",
+    "summary_raw": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "fetched_at": "2026-12-12T10:52:47.244256+00:00",
+    "source_type": "rss",
+    "score": 2.18,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "HPU",
+        "level": "中級",
+        "definition": "Heat Pump Unit。熱を移動させて冷却・加熱を行う装置。データセンターの効率的な冷却に用いられる。"
+      }
+    ],
+    "tags": [
+      "data center cooling",
+      "heat pump",
+      "エネルギー効率",
+      "インフラ技術",
+      "資金調達"
+    ],
+    "summary_ja": "SpaceXの技術にインスピレーションを受けたKarmanという熱ポンプスタートアップが3億2000万ドルの資金調達に成功。同社のHPUは10メガワットの熱を移動でき、従来の冷却機5台を置き換えながら10%少ない電力で稼働できるとしている。",
+    "target_clients": [
+      "データセンター事業者",
+      "クラウド基盤企業",
+      "AI学習施設運営企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a2eb26cd40fb",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-11T20:57:05+00:00",
+    "summary_raw": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "fetched_at": "2026-12-12T10:52:47.244232+00:00",
+    "source_type": "rss",
+    "score": 1.66,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 1,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "データセンター",
+        "level": "初級",
+        "definition": "大規模なコンピュータサーバーを集約して運用し、オンライン処理・データ保管・クラウドサービス提供などを行う施設。"
+      }
+    ],
+    "tags": [
+      "SpaceX",
+      "データセンター",
+      "騒音問題",
+      "インフラ"
+    ],
+    "summary_ja": "SpaceXのColossusデータセンターが騒音公害訴訟の対象となっており、64フィートの壁を建設して改善しようとしている。これが訴訟を解決できるかは不確実な状況。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]

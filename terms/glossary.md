@@ -545,3 +545,105 @@
 - レベル: 中級
 - 定義: AIに与える指示文。ここではプロジェクト知識を体系的に検索・整理するための入力。
 - 出典: [Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている](https://zenn.dev/wisevine/articles/637e3bc236fcb5)
+
+## フラッグシップモデル
+- 初出日: 2026-12-12
+- レベル: 初級
+- 定義: 企業の最高級の代表的製品。ここではOpenAIの最先端の言語モデル。
+- 出典: [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
+
+## グリッド最適化
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: 機械学習を用いて電力網（グリッド）の効率性と安定性を最大化するプロセス。リアルタイムでの負荷分散と混雑緩和を実現する。
+- 出典: [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
+
+## PST
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: Phase Shift Transformer。電力系統の位相角を制御して電力フローを調整する電力機器。
+- 出典: [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
+
+## 強化学習
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: エージェントが環境との相互作用を通じて最適な行動方針を学習するAI手法。電力系統制御に適用される。
+- 出典: [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
+
+## JSON-LD
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: JSON Linked Data。構造化データをJSON形式で記述するフォーマット。検索エンジンやAIクローラーがWebページの意味を正確に理解するために使用される。
+- 出典: [Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt](https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86)
+
+## llms.txt
+- 初出日: 2026-12-12
+- レベル: 上級
+- 定義: LLMs（Large Language Models）が Webサイトの情報を効率的に読み取るための標準ファイル。生成AI検索エンジンが企業情報を正確に取得するための記述規格。
+- 出典: [Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt](https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86)
+
+## AIクローラー
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: 生成AI検索エンジンが Web ページを巡回して情報を収集・解析するプログラム。Google AI Overviews や ChatGPT Search などが情報源として利用する。
+- 出典: [Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt](https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86)
+
+## 構造化データ
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: 機械が理解しやすい形式で整理されたデータ。JSON-LD や Schema.org などの形式で表現され、検索エンジンが情報を正確に認識するために重要。
+- 出典: [Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt](https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86)
+
+## Persistent mode
+- 初出日: 2026-12-12
+- レベル: 上級
+- 定義: 1日以上継続的に自律稼働できるAIエージェントモード。外部入力を待たずに長期間の作業遂行が可能。
+- 出典: [OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える](https://www.itmedia.co.jp/news/article/2612/12/2000003979/)
+
+## PRレビュー
+- 初出日: 2026-12-12
+- レベル: 初級
+- 定義: Pull Request。コード変更を本流へマージする前に、チームメンバーが品質・仕様・セキュリティなどを確認するプロセス。
+- 出典: [AI駆動開発におけるPRレビューついて考えていること](https://zenn.dev/hajimari/articles/cee245d2da2966)
+
+## コンテキスト
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: LLMに提供される背景情報や文脈で、AIが判断や回答を行う際の参考となる情報全体。
+- 出典: [AIに経験者のようなテスト実行をしてもらうために、試行錯誤したはなし](https://zenn.dev/counterworks/articles/d19cfdaa2cc60b)
+
+## 自律ロボット
+- 初出日: 2026-12-12
+- レベル: 初級
+- 定義: 人間の操作を必要とせず、AI・センサーを用いて自動で動作するロボット。
+- 出典: [Zoox co-founder’s newest project is a shape-shifting deliver](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+
+## ラストマイル配送
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: 配送センターから最終目的地（顧客宅）への最後の配送区間。物流コスト削減の課題として注目されている。
+- 出典: [Zoox co-founder’s newest project is a shape-shifting deliver](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+
+## 脆弱性診断
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: ソフトウェアやシステムのセキュリティ上の欠陥を発見・評価するプロセス。AIにより自動化・高速化が可能。
+- 出典: [TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す](https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html)
+
+## インシデント対応
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: セキュリティ事故や障害が発生した際に、その検出、調査、復旧、事後対応を行う一連の対応業務。
+- 出典: [TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す](https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html)
+
+## HPU
+- 初出日: 2026-12-12
+- レベル: 中級
+- 定義: Heat Pump Unit。熱を移動させて冷却・加熱を行う装置。データセンターの効率的な冷却に用いられる。
+- 出典: [SpaceX-inspired heat pump startup raises $320M to cool data ](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+
+## データセンター
+- 初出日: 2026-12-12
+- レベル: 初級
+- 定義: 大規模なコンピュータサーバーを集約して運用し、オンライン処理・データ保管・クラウドサービス提供などを行う施設。
+- 出典: [SpaceX is building a 64-foot wall around its data center. Wi](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
