@@ -647,3 +647,75 @@
 - レベル: 初級
 - 定義: 大規模なコンピュータサーバーを集約して運用し、オンライン処理・データ保管・クラウドサービス提供などを行う施設。
 - 出典: [SpaceX is building a 64-foot wall around its data center. Wi](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+
+## RSI（再帰的自己改善）
+- 初出日: 2026-12-13
+- レベル: 上級
+- 定義: Recursive Self-Improvement。AIが自ら後継AIを開発・改善することで指数関数的に能力が向上するプロセス。
+- 出典: [Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開](https://www.itmedia.co.jp/news/article/2612/13/2000003981/)
+
+## 事前学習
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: Pre-training。大規模言語モデルが大量のテキストデータを学習する初期段階。
+- 出典: [Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開](https://www.itmedia.co.jp/news/article/2612/13/2000003981/)
+
+## AIリスク評価
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: AI技術の開発・運用に伴う潜在的リスク（安全性、セキュリティ、倫理的課題など）を系統的に評価するプロセス。
+- 出典: [Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開](https://www.itmedia.co.jp/news/article/2612/13/2000003981/)
+
+## 労働市場変革
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: AI導入により雇用形態・職種・賃金構造など労働市場全体に起きる構造的な変化。
+- 出典: [AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査](https://www.itmedia.co.jp/news/article/2612/11/2000003900/)
+
+## オープンモデル
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: ソースコードと学習済み重みが公開されているAIモデル。誰もが自由に利用・改変・再配布できる。
+- 出典: [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
+
+## 音声AI
+- 初出日: 2026-12-13
+- レベル: 初級
+- 定義: 音声認識・音声生成・音声変換などの音声処理を行うAI技術の総称。
+- 出典: [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
+
+## ベータ開発
+- 初出日: 2026-12-13
+- レベル: 初級
+- 定義: 製品リリース前の試験段階での開発。限定ユーザーによるテストを経て本番リリースに向かう。
+- 出典: [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
+
+## 制約条件
+- 初出日: 2026-12-13
+- レベル: 初級
+- 定義: AIが従うべき制限や条件。倫理的制約、法的制約、技術的制約などを含む。
+- 出典: [AIに5,000円渡して「稼いでこい」と言ってみる実験を始めた](https://zenn.dev/agent_safety_jp/articles/e27770575bce44)
+
+## frontier AI
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: 最先端のAI開発領域を指す。性能の限界を押し広げる大規模言語モデルやマルチモーダルAIなど、最新技術の開発競争が行われるセクター。
+- 出典: [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+## AI safety
+- 初出日: 2026-12-13
+- レベル: 初級
+- 定義: AI技術が安全に機能し、社会に悪影響を与えないようにするための研究・実装のこと。
+- 出典: [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+## データラベリング
+- 初出日: 2026-12-13
+- レベル: 初級
+- 定義: 機械学習モデルの学習用データに正解ラベルを付与する作業。AIモデルの精度向上に不可欠なプロセス。
+- 出典: [Google may have paused its work with data labeling startup M](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+
+## AWS Certified AI Business Strategist
+- 初出日: 2026-12-13
+- レベル: 中級
+- 定義: AWSが提供するAIビジネス戦略に関する認定資格。企業のAI導入における経営・戦略的視点の知識を検証する。
+- 出典: [【AIB-C01】社内のAI活用推進資料を読んだら「これ進○ゼミでやったやつだ！」となった](https://zenn.dev/yoss_k3/articles/829b25c1127aeb)

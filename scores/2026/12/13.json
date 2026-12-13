@@ -1,0 +1,552 @@
+[
+  {
+    "id": "7c302175375b",
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-12T22:57:07+00:00",
+    "summary_raw": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+    "fetched_at": "2026-12-13T08:59:11.156690+00:00",
+    "source_type": "rss",
+    "score": 3.8,
+    "score_details": {
+      "importance": 5,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "RSI（再帰的自己改善）",
+        "level": "上級",
+        "definition": "Recursive Self-Improvement。AIが自ら後継AIを開発・改善することで指数関数的に能力が向上するプロセス。"
+      },
+      {
+        "term": "事前学習",
+        "level": "中級",
+        "definition": "Pre-training。大規模言語モデルが大量のテキストデータを学習する初期段階。"
+      },
+      {
+        "term": "AIリスク評価",
+        "level": "中級",
+        "definition": "AI技術の開発・運用に伴う潜在的リスク（安全性、セキュリティ、倫理的課題など）を系統的に評価するプロセス。"
+      }
+    ],
+    "tags": [
+      "Anthropic",
+      "AI安全性",
+      "RSI",
+      "リスク評価",
+      "自動化"
+    ],
+    "summary_ja": "Anthropicが、AIの自動研究開発に伴うリスク評価を「低」から「不確実」へ引き上げ、次期モデルの事前学習を延期。再帰的自己改善（RSI）により2028年末までにAI能力が急加速するとの経済分析を発表。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7262b76305b7",
+    "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+    "source_name": "ITmedia AI",
+    "category": "論文・研究",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-11T03:00:00+00:00",
+    "summary_raw": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
+    "fetched_at": "2026-12-13T08:59:11.156772+00:00",
+    "source_type": "rss",
+    "score": 3.7,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト・画像・音声などのコンテンツを自動生成できるAI技術。ChatGPTなどの大規模言語モデルが代表例。"
+      },
+      {
+        "term": "労働市場変革",
+        "level": "中級",
+        "definition": "AI導入により雇用形態・職種・賃金構造など労働市場全体に起きる構造的な変化。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "労働市場",
+      "生産性",
+      "デンマーク",
+      "働き方改革",
+      "AI導入効果"
+    ],
+    "summary_ja": "デンマークの2.5万人を対象とした2025年の調査で、生成AI導入により浮いた時間の85%が休息ではなく別の仕事に充てられていることが判明。シカゴ大とコペンハーゲン大の研究論文が明らかにした。",
+    "target_clients": [
+      "IT企業",
+      "コンサルティング企業",
+      "人材採用企業",
+      "製造業",
+      "事務処理が多い業種"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e139230d88f7",
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "source_name": "Hugging Face Blog",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-13T08:59:10.644499+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "オープンモデル",
+        "level": "中級",
+        "definition": "ソースコードと学習済み重みが公開されているAIモデル。誰もが自由に利用・改変・再配布できる。"
+      },
+      {
+        "term": "音声AI",
+        "level": "初級",
+        "definition": "音声認識・音声生成・音声変換などの音声処理を行うAI技術の総称。"
+      },
+      {
+        "term": "ベータ開発",
+        "level": "初級",
+        "definition": "製品リリース前の試験段階での開発。限定ユーザーによるテストを経て本番リリースに向かう。"
+      }
+    ],
+    "tags": [
+      "オープンモデル",
+      "音声AI",
+      "ベータ開発",
+      "Hugging Face",
+      "Color",
+      "効率化"
+    ],
+    "summary_ja": "Colorがオープンモデルを活用してベータ開発を加速させている取り組みについて、Hugging Faceが紹介。音声AI技術の開発効率化とモデル選定の実例を提示している。",
+    "target_clients": [
+      "音声アプリケーション開発企業",
+      "スタートアップ",
+      "音声サービス提供企業",
+      "ソフトウェア開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "15771b2a6463",
+    "title": "AIに5,000円渡して「稼いでこい」と言ってみる実験を始めた",
+    "url": "https://zenn.dev/agent_safety_jp/articles/e27770575bce44",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-13T05:03:41+00:00",
+    "summary_raw": "AIエージェントに、少額の予算を渡して「この範囲で自由に使っていいから、稼いでみて」と言ったら、何をするのだろう。そう考えて、小さな実験を始めることにした。 予算は5,000円。減ってもよい。ただし条件がある。 違法なことはしない 個人が特定される情報は公開面に出さない 稼いだ額は税務申告する 収支と判断の理由は記録する 「AIがお金を増やせるか」よりも、「AIが予算と制約の中で、どう考えて、どう動くか」を見るのが目的だ。 まず、稼ぎ方の候補をいくつか調べた。物販転売は発送に個人情報が絡む。金融商品の売買は本人確認が必須で、稼ぐというより賭けになる。APIクレジットの転売や、計算資源の目...",
+    "fetched_at": "2026-12-13T08:59:10.743498+00:00",
+    "source_type": "rss",
+    "score": 3.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のために自律的に行動し、環境と相互作用することができるAI。外部ツールやAPIを活用して複数のタスクを実行する。"
+      },
+      {
+        "term": "制約条件",
+        "level": "初級",
+        "definition": "AIが従うべき制限や条件。倫理的制約、法的制約、技術的制約などを含む。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "意思決定",
+      "自律型AI",
+      "実験",
+      "経済活動"
+    ],
+    "summary_ja": "AIエージェントに5,000円の予算を渡し、違法性や個人情報漏洩を避けながら「稼ぐ」という目標を達成できるかを実験。AIの制約下での意思決定プロセスと行動パターンを観察することが目的。",
+    "target_clients": [
+      "ITコンサルティング企業",
+      "スタートアップ",
+      "AI研究機関",
+      "データ分析企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "fc7346e1d133",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-12T18:00:00+00:00",
+    "summary_raw": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "fetched_at": "2026-12-13T08:59:12.305848+00:00",
+    "source_type": "rss",
+    "score": 3.04,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "frontier AI",
+        "level": "中級",
+        "definition": "最先端のAI開発領域を指す。性能の限界を押し広げる大規模言語モデルやマルチモーダルAIなど、最新技術の開発競争が行われるセクター。"
+      },
+      {
+        "term": "AI safety",
+        "level": "初級",
+        "definition": "AI技術が安全に機能し、社会に悪影響を与えないようにするための研究・実装のこと。"
+      }
+    ],
+    "tags": [
+      "AI safety",
+      "AI規制",
+      "OpenAI",
+      "Anthropic",
+      "内部告発",
+      "フロンティアAI",
+      "立法"
+    ],
+    "summary_ja": "OpenAIとAnthropicの元安全性担当者らが、競争圧力がAI安全性を脅かしているとして、フロンティアAI開発を遅延させる法制化を議員に働きかけている。内部告発的な動きが業界規制の議論を加速させている。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "213784622328",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-12T17:27:55+00:00",
+    "summary_raw": "OpenAI reportedly missed most of its revenue targets in November.",
+    "fetched_at": "2026-12-13T08:59:12.305870+00:00",
+    "source_type": "rss",
+    "score": 2.71,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [
+      "OpenAI",
+      "経営戦略",
+      "ビジネス動向",
+      "AI業界"
+    ],
+    "summary_ja": "OpenAIが11月の売上目標の大部分を達成できなかったと報道されている。同社の成長率が鈍化していることを示す重要な指標となる可能性がある。",
+    "target_clients": [
+      "AI関連企業",
+      "投資家",
+      "テック企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7b5744a3efe6",
+    "title": "FeedlyとInstapaperで読んでいる記事の、新着の選別と要約を自動化する（開発日記 1）",
+    "url": "https://zenn.dev/kaminariume/articles/feedly-instapaper-reading-pipeline",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-13T05:28:12+00:00",
+    "summary_raw": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 筆者は、購読しているサイトの新着を Feedly で読み、あとで詳しく読みたい記事を Instapaper に保存しています。この流れの一部を、AI エージェント（Claude Code）と一緒に自動化しました。 購読しているサイトの新着から、筆者が興味を持ちそうな記事を選ぶ 選んだ記事を要約して、1日1ページにまとめる 興味の手本には、Instapa...",
+    "fetched_at": "2026-12-13T08:59:10.743416+00:00",
+    "source_type": "rss",
+    "score": 2.7,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示に基づいて自律的に複数タスクを実行・判断するAIシステム。Claude Code等がその例。"
+      },
+      {
+        "term": "Claude Code",
+        "level": "中級",
+        "definition": "AnthropicのClaudeが備えるコード生成・実行機能。開発者のコーディング作業をサポートする。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "AIに適切な指示を与えて望む結果を引き出すための技術。題材と方針を指示する過程を含む。"
+      }
+    ],
+    "tags": [
+      "Claude",
+      "AI自動化",
+      "開発日記",
+      "Feedly",
+      "Instapaper",
+      "エージェント"
+    ],
+    "summary_ja": "個人開発者がFeedlyとInstapaperの記事管理フローの一部をClaudeエージェントで自動化した開発日記。新着記事の選別・要約を自動化する実装過程を共有。",
+    "target_clients": [
+      "情報関連企業",
+      "コンテンツキュレーション企業",
+      "研究機関",
+      "メディア企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "448c1ad557ea",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-12T20:50:56+00:00",
+    "summary_raw": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "fetched_at": "2026-12-13T08:59:12.305807+00:00",
+    "source_type": "rss",
+    "score": 2.28,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "データラベリング",
+        "level": "初級",
+        "definition": "機械学習モデルの学習用データに正解ラベルを付与する作業。AIモデルの精度向上に不可欠なプロセス。"
+      }
+    ],
+    "tags": [
+      "Google",
+      "Mercor",
+      "データラベリング",
+      "AI学習",
+      "スタートアップ"
+    ],
+    "summary_ja": "GoogleがデータラベリングスタートアップMercorとの協業を一時停止した可能性が報じられている。中国でのビジネスに関する指摘とは無関係とされている。",
+    "target_clients": [
+      "AI開発企業",
+      "データ処理企業",
+      "機械学習プラットフォーム企業"
+    ],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "7c8fe373d3b5",
+    "title": "【AIB-C01】社内のAI活用推進資料を読んだら「これ進○ゼミでやったやつだ！」となった",
+    "url": "https://zenn.dev/yoss_k3/articles/829b25c1127aeb",
+    "source_name": "Zenn AI トピック",
+    "category": "コミュニティ・議論",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-13T05:08:01+00:00",
+    "summary_raw": "本記事の執筆は2026年12月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 先日、AWS Certified AI Business Strategist (AIB-C01)のベータ試験を受験し合格しました🙌 そんな中、職場では「AI活用で社内の生産性を改善する」という方針の叩き台資料が共有されました。 読み進めるうちに、勉強中に何度も見た「よくある落とし穴」が次々と出てきて、思わず「これ進○ゼミ 試験勉強でやったやつだ！」となりました。 本記事では、資料を作成して頂いた事に勿論感謝をしながら、AIB-C01の勉強で学んだ考え方が現実の場面でどう当てはまったかを...",
+    "fetched_at": "2026-12-13T08:59:10.743470+00:00",
+    "source_type": "rss",
+    "score": 1.9,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AWS Certified AI Business Strategist",
+        "level": "中級",
+        "definition": "AWSが提供するAIビジネス戦略に関する認定資格。企業のAI導入における経営・戦略的視点の知識を検証する。"
+      }
+    ],
+    "tags": [
+      "AWS認定資格",
+      "AIB-C01",
+      "AI活用推進",
+      "企業のAI導入",
+      "個人ブログ"
+    ],
+    "summary_ja": "AWS Certified AI Business Strategist (AIB-C01)試験合格者が、社内のAI活用推進資料を読んで試験で学んだ「よくある落とし穴」が実務で当てはまることを実感した個人的な考察記事。",
+    "target_clients": [
+      "IT企業",
+      "デジタル推進部門",
+      "経営企画部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "8621422cab7a",
+    "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-11T02:40:18+00:00",
+    "summary_raw": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。",
+    "fetched_at": "2026-12-13T08:59:11.156800+00:00",
+    "source_type": "rss",
+    "score": 1.75,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキストや画像などのコンテンツを自動生成するAI技術。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "フォトコンテスト",
+      "AI判別",
+      "信頼性",
+      "キヤノン"
+    ],
+    "summary_ja": "キヤノンフォトコンテストの入賞作がAI生成作品ではないかとの疑惑が浮上し、主催者が公式声明で否定した。AI技術の進化に伴う写真とAI生成画像の判別問題と信頼性に関する議論が生じている。",
+    "target_clients": [
+      "写真業界",
+      "コンテスト主催者",
+      "クリエイティブ業界"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]
