@@ -1,46 +1,42 @@
 # 画像・動画生成
 
-> 最終更新: 2026-12-09 01:08 UTC | 累計記事数: 4件
+> 最終更新: 2026-12-13 09:23 UTC | 累計記事数: 4件
 
 ## 概要
 
-**【画像・動画生成】最新動向まとめ**
+画像・動画生成分野では、「動画の長尺化」と「商用サービスへの実装」が同時に進んでいます。Googleは動画生成AI「Gemini Omni 1.1 Flash」を公開し、直前10秒分の映像の文脈を参照しながら最長40秒まで動画を延長できるようになりました。数秒程度が主流だった生成動画が、広告やSNS向けの実用的な尺に近づいています。
 
-Googleが画像・動画生成の両面で攻勢を強めています。画像生成AI「Nano Banana 3」は無料ユーザーにも開放され、高品質な画像生成が誰でも手軽に使える環境が広がりつつあります。動画生成では「Gemini Omni 1.1 Flash」が公開され、直前の約10秒分の内容（文脈）を参照しながら最長40秒まで映像を延長できるため、従来の短尺クリップから、より物語性のある長めの映像制作へと用途が拡大しています。
+開発者向けの動きも活発で、GitHubでは動画生成を自動化する「agent skill」(AIエージェントに特定の作業を任せるための部品)の「video-shotcraft」が話題になっており、実際にレンダリング(映像の書き出し)を試す事例も出ています。また、画像生成AI「Stable Diffusion」を手がけるStability AIが資金調達に関する動きを見せており、画像生成の基盤を担う企業への投資が続いていることがうかがえます。ただし、この記事は詳細が確認できていないため、内容の確認が必要です。
 
-また、GitHubでは動画生成を自動化する「agent skill」（AIエージェントに特定の作業をさせる拡張機能）の「video-shotcraft」が話題を集めており、開発者コミュニティ側でも動画制作の効率化を狙う動きが活発です。一方、Stable Diffusionで知られるStability AIが資金調達に動いたとの報道もあり、大手の無料開放に対して専業各社がどう差別化・収益化を図るかが今後の焦点となりそうです。
-
-ビジネス面では、無料で使える高性能ツールが増えることで、広告・資料作成・SNS運用などの制作コストを下げる好機となる一方、商用利用の条件や著作権リスクの確認が引き続き重要です。
-
-※Stability AIの記事は内容が一部しか確認できていないため、資金調達の詳細は原文での確認をお
+さらにFANZAが、画風や色調を調整できる成人向けAI画像生成サービスを開始し、EC・コンテンツ配信事業者が生成AIを自社サービスに組み込む流れが明確になりました。一方で、成人向け領域では著作権や倫理面の運用ルールが問われやすく、他業種の企業にとっても、生成AI導入時の権利処理やガバナンス(管理体制)の参考事例となりそ
 
 ## 主要キーワード
 
-`画像生成AI` / `Google` / `Gemini` / `AI編集ツール` / `無料AI`
+`AI画像生成` / `生成AI` / `FANZA` / `成人向けコンテンツ` / `EC`
 
 ## 最新ニュース TOP5
 
-### 1. [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851/)
-**3.6 ★★★☆☆** | ITmedia AI | 2026-12-08
-
-Googleが画像生成・編集AI「Nano Banana 3」を発表。要素単位の編集、レイヤー分割、透過背景生成に対応し、Geminiアプリで無料ユーザーも利用可能。
-
-`画像生成AI` `Google` `Gemini` `AI編集ツール`
-
-### 2. [Google、動画生成AI「Gemini Omni 1.1 Flash」公開　10秒分の文脈を参照して最長40](https://www.itmedia.co.jp/aiplus/article/2608/28/2000000878/)
+### 1. [Google、動画生成AI「Gemini Omni 1.1 Flash」公開　10秒分の文脈を参照して最長40](https://www.itmedia.co.jp/aiplus/article/2608/28/2000000878/)
 **3.0 ★★★☆☆** | ITmedia AI | 2026-08-28
 
 （スコアリングAPIエラー）
 
-### 3. [GitHubトレンドの動画生成agent skill「video-shotcraft」を実際にレンダリングして](https://zenn.dev/matsushima_a/articles/day-012-video-shotcraft-ink-press-render)
+### 2. [GitHubトレンドの動画生成agent skill「video-shotcraft」を実際にレンダリングして](https://zenn.dev/matsushima_a/articles/day-012-video-shotcraft-ink-press-render)
 **3.0 ★★★☆☆** | Zenn AI トピック | 2026-10-11
 
 （スコアリングAPIエラー）
 
-### 4. [Stability AI, maker of image generator Stable Diffusion](https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/)
+### 3. [Stability AI, maker of image generator Stable Diffusion](https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/)
 **2.9 ★★☆☆☆** | TechCrunch AI | 2026-08-25
 
 （スコアリングAPIエラー）
+
+### 4. [FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/)
+**1.9 ★☆☆☆☆** | ITmedia AI | 2026-12-11
+
+成人向けECサイト「FANZA」がAI画像生成サービス「スタジオβ」の提供を開始。ユーザーは画風や色調を変更可能なAI生成画像の作成・投稿ができる。
+
+`AI画像生成` `生成AI` `FANZA` `成人向けコンテンツ`
 
 
 ## 月別収集件数（時系列）
