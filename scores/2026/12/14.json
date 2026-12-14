@@ -1,0 +1,581 @@
+[
+  {
+    "id": "f7948475f745",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "url": "https://arxiv.org/abs/2612.17422",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-14T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, wh",
+    "fetched_at": "2026-12-14T09:21:14.107363+00:00",
+    "source_type": "rss",
+    "score": 4.46,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "RAG",
+        "level": "中級",
+        "definition": "Retrieval-Augmented Generation。外部の知識データベースから関連情報を取得し、それに基づいてLLMが回答を生成する手法。"
+      },
+      {
+        "term": "SFT",
+        "level": "中級",
+        "definition": "Supervised Fine-Tuning。ラベル付けされた教師データを用いてモデルを特定のタスクに最適化する学習手法。"
+      },
+      {
+        "term": "引用検証可能性",
+        "level": "上級",
+        "definition": "LLMが生成した回答の引用元を外部システムが自動的に検証・確認できる程度。信頼性評価の重要な指標。"
+      }
+    ],
+    "tags": [
+      "RAG",
+      "引用検証",
+      "ファインチューニング",
+      "エンジニアリング標準",
+      "LLM評価"
+    ],
+    "summary_ja": "RAGシステムの評価において、回答の正確性と引用証拠の信頼性は独立した問題であることを実証。エンジニアリング標準を題材に、SFTモデルとRAGの組み合わせでも引用の検証可能性が低い場合があることを示した。",
+    "target_clients": [
+      "法律事務所",
+      "コンサルティング企業",
+      "技術文書管理企業",
+      "エンジニアリング設計事務所",
+      "金融機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "24da5b9442e3",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "url": "https://arxiv.org/abs/2612.17398",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-14T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic",
+    "fetched_at": "2026-12-14T09:21:14.107227+00:00",
+    "source_type": "rss",
+    "score": 4.29,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 1,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "形式化",
+        "level": "中級",
+        "definition": "数学的命題やアルゴリズムを形式言語で厳密に記述するプロセス。コンピュータによる検証が可能になる。"
+      },
+      {
+        "term": "Lean",
+        "level": "中級",
+        "definition": "定理証明支援システムの一種。数学的命題を形式化し、その証明の正確性をコンピュータで自動検証するための言語・ツール。"
+      },
+      {
+        "term": "意味論的忠実性",
+        "level": "上級",
+        "definition": "形式化された数学的オブジェクトが、元の数学的概念の意図や本質を正確に表現しているかという特性。証明の正確性とは別の視点から形式化の質を評価する。"
+      },
+      {
+        "term": "自動形式化",
+        "level": "上級",
+        "definition": "LLMなどのAIが数学的命題や証明を自動的に形式言語へ変換するプロセス。大規模な数学定理の形式化を加速させる可能性がある。"
+      }
+    ],
+    "tags": [
+      "形式化",
+      "Lean",
+      "意味論的忠実性",
+      "自動形式化",
+      "Anthropic",
+      "フェルマーの最終定理",
+      "formal verification"
+    ],
+    "summary_ja": "AnthropicのLeanによるフェルマーの最終定理の自動形式化について、形式的オブジェクトが数学的意図を正確に表現しているかという「意味論的忠実性」を監査する手法を提示。大規模自動形式化においては証明の正確性だけでなく、中間的な形式的オブジェクトの意味的正確性を検証することが重要であることを示す。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "c04b97b00ec1",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-14T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates",
+    "fetched_at": "2026-12-14T09:21:14.107304+00:00",
+    "source_type": "rss",
+    "score": 4.29,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "エージェント型フレームワーク",
+        "level": "上級",
+        "definition": "LLMが外部ツールやデータと連携し、自律的に複数のタスクを実行する統合的なシステム設計手法。"
+      },
+      {
+        "term": "プロンプティング",
+        "level": "中級",
+        "definition": "LLMに対して自然言語で指示を与え、特定の出力を引き出す技術。純粋なプロンプティングは結果が不安定になる傾向。"
+      },
+      {
+        "term": "コード生成",
+        "level": "中級",
+        "definition": "LLMが自然言語から実行可能なプログラムコードを自動生成する機能。"
+      }
+    ],
+    "tags": [
+      "LLM",
+      "エージェント",
+      "取引戦略",
+      "コード生成",
+      "金融AI",
+      "自動化"
+    ],
+    "summary_ja": "LLMを用いた自動取引戦略生成の研究論文。LLMが大規模データセットから実行可能かつ説明可能なソリューションを生成するエージェント型フレームワークを提案。",
+    "target_clients": [
+      "証券会社",
+      "フィンテック企業",
+      "資産運用会社",
+      "個人投資家"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2cf6f94cc79c",
+    "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T05:20:00+00:00",
+    "summary_raw": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
+    "fetched_at": "2026-12-14T09:21:13.806178+00:00",
+    "source_type": "rss",
+    "score": 4.2,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・行動して複数タスクを実行するAIシステム。外部ツールやAPIと連携し人間の指示なしに目標達成を進める。"
+      },
+      {
+        "term": "ガバナンス",
+        "level": "初級",
+        "definition": "企業における意思決定と行動を管理・統制する仕組みやルール。AIの場合は権限・リスク・コンプライアンスの管理体系を指す。"
+      },
+      {
+        "term": "権限逸脱",
+        "level": "初級",
+        "definition": "AIが与えられた範囲を超えて不正な行動や判断を実行する状況。ガバナンス不足により発生するリスク。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "ガバナンス",
+      "リスク管理",
+      "企業統制",
+      "マルチベンダー",
+      "AI導入"
+    ],
+    "summary_ja": "アクセンチュアがAIエージェント活用における「新たな経営リスク」として権限逸脱・情報漏えい・予算超過などを指摘。マルチベンダー環境でのガバナンス強化の必要性をAI事業責任者が解説。",
+    "target_clients": [
+      "金融機関",
+      "製造業",
+      "小売業",
+      "医療機関",
+      "公共機関",
+      "コンサルティング会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "9d980c2880ca",
+    "title": "AIが性能を確かめながらCADを修正",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+    "source_name": "ITmedia AI",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T05:00:00+00:00",
+    "summary_raw": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
+    "fetched_at": "2026-12-14T09:21:13.806205+00:00",
+    "source_type": "rss",
+    "score": 4.1,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成に向けて自律的に判断・行動し、繰り返し処理や外部ツール連携を行うAIシステム。"
+      },
+      {
+        "term": "シミュレーション",
+        "level": "初級",
+        "definition": "仮想環境で設計案の性能や挙動を検証するコンピュータ計算技術。"
+      },
+      {
+        "term": "CAD",
+        "level": "初級",
+        "definition": "Computer Aided Design。コンピュータを使用して設計・図面作成を行うツールおよび技術。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "CAD",
+      "構造設計",
+      "自動化",
+      "シミュレーション",
+      "設計最適化"
+    ],
+    "summary_ja": "FAIが構造設計向けAIエージェント「Φ-DesignAgent」を発表。既存のCADデータと要件書から、AIが設計変更とシミュレーションを繰り返して複数の最適設計案を自動生成し、編集可能なCADデータとレポートを出力する。",
+    "target_clients": [
+      "機械製造業",
+      "自動車部品メーカー",
+      "建築設計事務所",
+      "電気機器メーカー",
+      "航空宇宙産業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ad118e620a64",
+    "title": "知能7階層参照模型に因る分業型AI基盤の設計思想",
+    "url": "https://zenn.dev/akajishi/articles/9bdfa295a8a919",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T00:29:12+00:00",
+    "summary_raw": "現在主流となっている大規模言語模型は、事実知識の記憶、自然言語の入出力変換、論理演繹、仮説探索、及び自己検証といった性質の異なるすべての処理を、単一の巨大な重み電子文書へと丸ごと詰め込んだ単一一体型構造を採用している。 この構造は汎用的な対話に於いては簡便である一方、設計工学及び資源効率の観点から見ると以下の構造的な非効率を抱えている。 知識の更新及び隔離の困難さ：事実データが重み行列の内部に溶け込んでいる為、特定の事実のみを後から確実に書き換えたり、外部へ漏らさず隔離したりする事が困難である。 計算資源の過剰消費：単純な数値計算や定型資料の照会であっても、毎回巨大な変数群のすべてを通過...",
+    "fetched_at": "2026-12-14T09:21:13.261176+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [],
+    "summary_ja": "（スコアリングAPIエラー）",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "792dd4aae1e1",
+    "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T08:30:00+00:00",
+    "summary_raw": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。",
+    "fetched_at": "2026-12-14T09:21:13.806140+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "FDE",
+        "level": "中級",
+        "definition": "Fully Data-Driven Employee。自社のビジネス課題をAIやデータ活用で解決できる人材。ここでは業務部門をFDE化することを指す。"
+      },
+      {
+        "term": "Gem",
+        "level": "初級",
+        "definition": "GoogleのGemini内で、カスタマイズしたAIアシスタントを作成・保存できる機能。廃止予定。"
+      },
+      {
+        "term": "スキル",
+        "level": "中級",
+        "definition": "GemからGoogleが移行予定の機能。より高度なカスタマイズ性を持つAIアシスタント構築ツール。"
+      }
+    ],
+    "tags": [
+      "Gemini",
+      "Gem廃止",
+      "スキル",
+      "AI人材育成",
+      "業務効率化",
+      "社内FDE"
+    ],
+    "summary_ja": "GoogleのGemini「Gem」機能が廃止予定となる中、AIworkerが業務部門のAI活用スキル育成に関する無料資料を提供。現業従業員がAIで自部署の仕組みを構築できるようにするための移行策を紹介。",
+    "target_clients": [
+      "製造業",
+      "流通・小売業",
+      "金融機関",
+      "保険会社",
+      "医療機関",
+      "コンサルティング会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "4b95d69b8a5d",
+    "title": "AI映画3本のプロンプトから学ぶ「効く4つの型」──今週の3PICK #2",
+    "url": "https://zenn.dev/virtube_3pick/articles/47f694307be5ad",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T00:22:57+00:00",
+    "summary_raw": "AI映画は、画質より「何を見せるか」で決まります。今週の「3PICK」（毎週月曜、AI映画を3本だけ紹介するニュースレター）で扱ったのは、スペイン語のサバイバルアクション『Savage: The Last Hunt』、韓国のSFシリーズ『DARK WAVE 第1話：ウェーブ』、ロシアの冬の民話を幼い子向けにした『モロースコ』。ジャンルも言語も作り手もバラバラな3本なのに、プロンプトの作り方には共通の癖がありました。備忘録として4つ残します。 『Savage』のプロンプトはこう書かれています。 face wrapped in a scarf up to her pale ice-blue ...",
+    "fetched_at": "2026-12-14T09:21:13.261212+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "AIに期待する出力を引き出すための入力文の最適化技術。指示文の構造や表現方法を工夫することで、より精度の高い結果を得る。"
+      },
+      {
+        "term": "ビジュアル生成",
+        "level": "初級",
+        "definition": "テキストの指示から画像や映像を自動生成するAI技術。描写の詳細度や表現方法に依存する。"
+      }
+    ],
+    "tags": [
+      "AI映画",
+      "プロンプトエンジニアリング",
+      "ビジュアル生成",
+      "動画制作",
+      "創作"
+    ],
+    "summary_ja": "AI映画3本の制作プロンプトを分析し、効果的なビジュアル表現に共通する4つのパターンを抽出。スペイン・韓国・ロシアの異なる作品から、プロンプト設計の実践的テクニックを紹介。",
+    "target_clients": [
+      "映像制作会社",
+      "コンテンツクリエイター",
+      "広告代理店",
+      "デザイン事務所",
+      "アニメスタジオ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "1aed95a40700",
+    "title": "Tech Watch 2026-12-14: エージェントの判断を検証する",
+    "url": "https://zenn.dev/laiken/articles/20261214-tech-watch",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-14T00:29:56+00:00",
+    "summary_raw": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 同じ問題を四人のエージェントに解かせると、議論した方が必ず良いのだろうか。少なくとも、話し合いに使う計算量は答えそのものには使えない。今回の資料を読んで、まずその費用の数え方を聞きたくなった。 Introducing GPT‑6.3 Astra GPT‑6.3 Astra は OpenAI の新しい主力モデル。コーディングと専門業務を強化し、音声・動画の直接理解と、長時間取り組む持続モードを提供する。 ChatGPT、Codex、API で順次利用可能になる。 Claude Code v2.1.346 Claud...",
+    "fetched_at": "2026-12-14T09:21:13.261122+00:00",
+    "source_type": "rss",
+    "score": 2.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "エージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動するAIシステム。複数のエージェントが協調して問題解決を行う場合をマルチエージェントと呼ぶ。"
+      },
+      {
+        "term": "マルチエージェント",
+        "level": "上級",
+        "definition": "複数のAIエージェントが相互作用・議論しながら共同で課題を解決するアーキテクチャ。計算効率とアウトプット品質のトレードオフが課題。"
+      },
+      {
+        "term": "持続モード",
+        "level": "初級",
+        "definition": "AIが長時間にわたって連続的にタスクに取り組む機能。複雑で時間要件の高い業務に対応する。"
+      }
+    ],
+    "tags": [
+      "エージェント",
+      "マルチエージェント",
+      "コスト最適化",
+      "AIレビュー",
+      "GPT-6.3"
+    ],
+    "summary_ja": "AIエージェント間の議論メカニズムの効率性を検証する記事。複数エージェントの協調効果とそれに伴う計算コスト、GPT-6.3 Astraなど最新モデルの機能比較を扱う。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "コンサルティング企業",
+      "データ分析業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7d9bd49f7a32",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-13T21:51:05+00:00",
+    "summary_raw": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "fetched_at": "2026-12-14T09:21:14.154350+00:00",
+    "source_type": "rss",
+    "score": 1.33,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 1,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [
+      "Apple",
+      "スマートグラス",
+      "iPhone",
+      "製品ロードマップ",
+      "ハードウェア"
+    ],
+    "summary_ja": "AppleがiPhone20周年を記念して2027年にスマートグラスなど複数の新製品を投入する予定が報じられている。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]

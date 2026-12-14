@@ -719,3 +719,123 @@
 - レベル: 中級
 - 定義: AWSが提供するAIビジネス戦略に関する認定資格。企業のAI導入における経営・戦略的視点の知識を検証する。
 - 出典: [【AIB-C01】社内のAI活用推進資料を読んだら「これ進○ゼミでやったやつだ！」となった](https://zenn.dev/yoss_k3/articles/829b25c1127aeb)
+
+## RAG
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: Retrieval-Augmented Generation。外部の知識データベースから関連情報を取得し、それに基づいてLLMが回答を生成する手法。
+- 出典: [Disentangling Answer Correctness and Evidence Provenance in ](https://arxiv.org/abs/2612.17422)
+
+## SFT
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: Supervised Fine-Tuning。ラベル付けされた教師データを用いてモデルを特定のタスクに最適化する学習手法。
+- 出典: [Disentangling Answer Correctness and Evidence Provenance in ](https://arxiv.org/abs/2612.17422)
+
+## 引用検証可能性
+- 初出日: 2026-12-14
+- レベル: 上級
+- 定義: LLMが生成した回答の引用元を外部システムが自動的に検証・確認できる程度。信頼性評価の重要な指標。
+- 出典: [Disentangling Answer Correctness and Evidence Provenance in ](https://arxiv.org/abs/2612.17422)
+
+## 形式化
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: 数学的命題やアルゴリズムを形式言語で厳密に記述するプロセス。コンピュータによる検証が可能になる。
+- 出典: [Auditing Semantic Fidelity in Autonomous Formalisation: Evid](https://arxiv.org/abs/2612.17398)
+
+## Lean
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: 定理証明支援システムの一種。数学的命題を形式化し、その証明の正確性をコンピュータで自動検証するための言語・ツール。
+- 出典: [Auditing Semantic Fidelity in Autonomous Formalisation: Evid](https://arxiv.org/abs/2612.17398)
+
+## 意味論的忠実性
+- 初出日: 2026-12-14
+- レベル: 上級
+- 定義: 形式化された数学的オブジェクトが、元の数学的概念の意図や本質を正確に表現しているかという特性。証明の正確性とは別の視点から形式化の質を評価する。
+- 出典: [Auditing Semantic Fidelity in Autonomous Formalisation: Evid](https://arxiv.org/abs/2612.17398)
+
+## 自動形式化
+- 初出日: 2026-12-14
+- レベル: 上級
+- 定義: LLMなどのAIが数学的命題や証明を自動的に形式言語へ変換するプロセス。大規模な数学定理の形式化を加速させる可能性がある。
+- 出典: [Auditing Semantic Fidelity in Autonomous Formalisation: Evid](https://arxiv.org/abs/2612.17398)
+
+## エージェント型フレームワーク
+- 初出日: 2026-12-14
+- レベル: 上級
+- 定義: LLMが外部ツールやデータと連携し、自律的に複数のタスクを実行する統合的なシステム設計手法。
+- 出典: [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405)
+
+## プロンプティング
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: LLMに対して自然言語で指示を与え、特定の出力を引き出す技術。純粋なプロンプティングは結果が不安定になる傾向。
+- 出典: [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405)
+
+## コード生成
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: LLMが自然言語から実行可能なプログラムコードを自動生成する機能。
+- 出典: [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405)
+
+## 権限逸脱
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: AIが与えられた範囲を超えて不正な行動や判断を実行する状況。ガバナンス不足により発生するリスク。
+- 出典: [アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？](https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html)
+
+## シミュレーション
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: 仮想環境で設計案の性能や挙動を検証するコンピュータ計算技術。
+- 出典: [AIが性能を確かめながらCADを修正](https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html)
+
+## CAD
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: Computer Aided Design。コンピュータを使用して設計・図面作成を行うツールおよび技術。
+- 出典: [AIが性能を確かめながらCADを修正](https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html)
+
+## FDE
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: Fully Data-Driven Employee。自社のビジネス課題をAIやデータ活用で解決できる人材。ここでは業務部門をFDE化することを指す。
+- 出典: [Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html)
+
+## Gem
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: GoogleのGemini内で、カスタマイズしたAIアシスタントを作成・保存できる機能。廃止予定。
+- 出典: [Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html)
+
+## スキル
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: GemからGoogleが移行予定の機能。より高度なカスタマイズ性を持つAIアシスタント構築ツール。
+- 出典: [Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html)
+
+## ビジュアル生成
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: テキストの指示から画像や映像を自動生成するAI技術。描写の詳細度や表現方法に依存する。
+- 出典: [AI映画3本のプロンプトから学ぶ「効く4つの型」──今週の3PICK #2](https://zenn.dev/virtube_3pick/articles/47f694307be5ad)
+
+## エージェント
+- 初出日: 2026-12-14
+- レベル: 中級
+- 定義: 目標達成のため自律的に判断・行動するAIシステム。複数のエージェントが協調して問題解決を行う場合をマルチエージェントと呼ぶ。
+- 出典: [Tech Watch 2026-12-14: エージェントの判断を検証する](https://zenn.dev/laiken/articles/20261214-tech-watch)
+
+## マルチエージェント
+- 初出日: 2026-12-14
+- レベル: 上級
+- 定義: 複数のAIエージェントが相互作用・議論しながら共同で課題を解決するアーキテクチャ。計算効率とアウトプット品質のトレードオフが課題。
+- 出典: [Tech Watch 2026-12-14: エージェントの判断を検証する](https://zenn.dev/laiken/articles/20261214-tech-watch)
+
+## 持続モード
+- 初出日: 2026-12-14
+- レベル: 初級
+- 定義: AIが長時間にわたって連続的にタスクに取り組む機能。複雑で時間要件の高い業務に対応する。
+- 出典: [Tech Watch 2026-12-14: エージェントの判断を検証する](https://zenn.dev/laiken/articles/20261214-tech-watch)
