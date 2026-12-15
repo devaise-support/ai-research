@@ -839,3 +839,105 @@
 - レベル: 初級
 - 定義: AIが長時間にわたって連続的にタスクに取り組む機能。複雑で時間要件の高い業務に対応する。
 - 出典: [Tech Watch 2026-12-14: エージェントの判断を検証する](https://zenn.dev/laiken/articles/20261214-tech-watch)
+
+## agentic enterprises
+- 初出日: 2026-12-15
+- レベル: 上級
+- 定義: AI エージェント技術を中核的に活用し、自動化と意思決定を深く統合した企業体制。従来のツール利用企業とは異なる運営モデルを採用。
+- 出典: [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+
+## Foundation Model
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 大規模なデータセットで事前学習され、様々なタスクに転移できる汎用的なAIモデル。
+- 出典: [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+
+## ドメイン適応
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 特定の業界や分野のデータを用いてモデルを調整し、その領域での性能を高める手法。
+- 出典: [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+
+## Tabular Data
+- 初出日: 2026-12-15
+- レベル: 初級
+- 定義: 表形式で構成されたデータ。行と列で表現される構造化データを指す。
+- 出典: [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+
+## Transfer Learning
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 事前学習したモデルの知識を新しいタスクに応用する機械学習手法。
+- 出典: [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+
+## AI社員
+- 初出日: 2026-12-15
+- レベル: 初級
+- 定義: 企業の業務を自動的に遂行するAIエージェント。人間に代わって反復的・定型的な業務を実行するシステム。
+- 出典: [NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？](https://www.itmedia.co.jp/business/articles/2612/15/news040.html)
+
+## 監督・管理フレームワーク
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 複数のAIエージェント出力を監視・評価し、その動作の信頼性や品質を確保する仕組み。
+- 出典: [NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？](https://www.itmedia.co.jp/business/articles/2612/15/news040.html)
+
+## Cloudflare Workers
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: Cloudflareが提供するサーバーレスコンピューティングプラットフォーム。エッジでのコード実行により、低レイテンシーなデータ処理が可能。
+- 出典: [Cloudflare Workersで「データは日本国内」と言えるか？ 受付からAI要約まで4つの確認点](https://zenn.dev/417/articles/masakazu-cf-workers-japan-data-20261215)
+
+## データレジデンシー
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: データが物理的に保存・処理される地理的場所。コンプライアンスや規制要件を満たすため、特定国内での処理が求められる場合がある。
+- 出典: [Cloudflare Workersで「データは日本国内」と言えるか？ 受付からAI要約まで4つの確認点](https://zenn.dev/417/articles/masakazu-cf-workers-japan-data-20261215)
+
+## RSI
+- 初出日: 2026-12-15
+- レベル: 上級
+- 定義: Reasoning、Search、Inferenceの統合能力。推論、検索、推論の各段階を統合した高度な問題解決能力。
+- 出典: [「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/)
+
+## MITライセンス
+- 初出日: 2026-12-15
+- レベル: 初級
+- 定義: オープンソースライセンスの一種。商用利用・改変を含む自由な利用を許可する最小限の制限ライセンス。
+- 出典: [「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/)
+
+## Flash
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: DeepSeekの軽量・高速推論版モデル。推論速度と効率を最適化したバージョン。
+- 出典: [「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向](https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/)
+
+## プロンプトドリフト
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 長期運用の中でシステムプロンプトが段階的に変更・複雑化され、元の意図から逸脱する現象。
+- 出典: [自然言語プロンプトのドリフトを防ぐ構造化記法：宣言構文と静的リンタ入門](https://zenn.dev/gospel/articles/structured-prompt-grammar-static-linter)
+
+## 静的リンタ
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 実行前にコード・テキストの形式や構文エラーを機械的に検出するツール。プロンプトの構文チェックに適用。
+- 出典: [自然言語プロンプトのドリフトを防ぐ構造化記法：宣言構文と静的リンタ入門](https://zenn.dev/gospel/articles/structured-prompt-grammar-static-linter)
+
+## 宣言構文
+- 初出日: 2026-12-15
+- レベル: 中級
+- 定義: 構造化されたマークアップ（例：::DECL{...}）を用いて、プロンプトの各要素を明示的に定義・識別する記法。
+- 出典: [自然言語プロンプトのドリフトを防ぐ構造化記法：宣言構文と静的リンタ入門](https://zenn.dev/gospel/articles/structured-prompt-grammar-static-linter)
+
+## AIチップ
+- 初出日: 2026-12-15
+- レベル: 初級
+- 定義: AI・機械学習の処理に特化したプロセッサ。NvidiaのGPUなどが代表例。
+- 出典: [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+
+## フリーミアムモデル
+- 初出日: 2026-12-15
+- レベル: 初級
+- 定義: 基本サービスを無料で提供し、広告や有料プランで収益を得るビジネスモデル。
+- 出典: [Freebuff raises $15M as it bets ads can pay for free AI tool](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)

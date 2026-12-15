@@ -1,0 +1,582 @@
+[
+  {
+    "id": "297804c941d4",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source_name": "OpenAI Blog",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-15T06:00:00+00:00",
+    "summary_raw": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "fetched_at": "2026-12-15T15:15:47.016413+00:00",
+    "source_type": "rss",
+    "score": 4.62,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "エージェント",
+        "level": "中級",
+        "definition": "自律的に判断・行動し、複数のタスクを継続的に実行するAIシステム。ユーザーの指示を受けて目標達成のための行動を自ら決定する。"
+      },
+      {
+        "term": "agentic enterprises",
+        "level": "上級",
+        "definition": "AI エージェント技術を中核的に活用し、自動化と意思決定を深く統合した企業体制。従来のツール利用企業とは異なる運営モデルを採用。"
+      }
+    ],
+    "tags": [
+      "Enterprise AI",
+      "AI agents",
+      "エージェント企業",
+      "デジタル格差",
+      "2027年動向"
+    ],
+    "summary_ja": "2026年にエンタープライズAI利用が倍以上に増加し、AIエージェントが業界横断的に広がった。先進企業のAI活用事例と2027年のエージェント型企業への準備方法を紹介している。",
+    "target_clients": [
+      "コンサルティング業",
+      "金融機関",
+      "製造業",
+      "小売業",
+      "医療機関",
+      "エネタイ業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a83e276b86e0",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source_name": "Hugging Face Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-15T15:13:08+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-15T15:15:47.736646+00:00",
+    "source_type": "rss",
+    "score": 4.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Foundation Model",
+        "level": "中級",
+        "definition": "大規模なデータセットで事前学習され、様々なタスクに転移できる汎用的なAIモデル。"
+      },
+      {
+        "term": "ドメイン適応",
+        "level": "中級",
+        "definition": "特定の業界や分野のデータを用いてモデルを調整し、その領域での性能を高める手法。"
+      },
+      {
+        "term": "Tabular Data",
+        "level": "初級",
+        "definition": "表形式で構成されたデータ。行と列で表現される構造化データを指す。"
+      },
+      {
+        "term": "Transfer Learning",
+        "level": "中級",
+        "definition": "事前学習したモデルの知識を新しいタスクに応用する機械学習手法。"
+      }
+    ],
+    "tags": [
+      "表形式データ",
+      "Foundation Model",
+      "ドメイン適応",
+      "IBM Research",
+      "タビュラーAI"
+    ],
+    "summary_ja": "IBMが開発した表形式データ向けの基盤モデル（RAD-TFM）が、ドメイン適応と堅牢性を備えた新しいアプローチを実現。金融・医療・製造などの業界特化型AIモデルの構築が可能になる。",
+    "target_clients": [
+      "金融機関",
+      "医療施設",
+      "製造業",
+      "保険会社",
+      "小売業",
+      "エネルギー企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "09621056c24d",
+    "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-15T08:00:00+00:00",
+    "summary_raw": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+    "fetched_at": "2026-12-15T15:15:48.464274+00:00",
+    "source_type": "rss",
+    "score": 3.9,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI社員",
+        "level": "初級",
+        "definition": "企業の業務を自動的に遂行するAIエージェント。人間に代わって反復的・定型的な業務を実行するシステム。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のために自律的に判断・行動するAI。外部ツール連携や複数ステップのタスク遂行が可能。"
+      },
+      {
+        "term": "監督・管理フレームワーク",
+        "level": "中級",
+        "definition": "複数のAIエージェント出力を監視・評価し、その動作の信頼性や品質を確保する仕組み。"
+      }
+    ],
+    "tags": [
+      "AI社員",
+      "エージェント",
+      "NEC",
+      "企業導入事例",
+      "自動化",
+      "デジタル労働力"
+    ],
+    "summary_ja": "NECが社内に構築した「全員AIの部署」でAI社員200体以上が稼働しており、その運用ノウハウをパッケージ化して外販する計画を発表。AI社員の監督・管理技術も開発し、実装例として提供予定。",
+    "target_clients": [
+      "大手企業",
+      "金融機関",
+      "保険会社",
+      "コンサルティングファーム",
+      "製造業",
+      "流通業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "47946d072b2f",
+    "title": "Cloudflare Workersで「データは日本国内」と言えるか？ 受付からAI要約まで4つの確認点",
+    "url": "https://zenn.dev/417/articles/masakazu-cf-workers-japan-data-20261215",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-15T06:54:39+00:00",
+    "summary_raw": "顧客から、問い合わせフォームのセキュリティチェックシートが届いたとする。 お客様の入力データは、日本国内で処理・保存されますか？ 本文は東京のデータベースに保存している。「はい」に丸を付けようとして、管理画面にある 「AIで要約する」ボタン が気になった。担当者がこのボタンを押すと、さっき東京に保存した文章はどこへ行くのか。 2026年12月15日時点の公開仕様で、僕の答えはこうなる。 入口での復号とアプリの実行を日本に限定する方法はある。データベース、読み取りキャッシュ、AIの送信先、ログも含めて国内限定と答えるには、それぞれの根拠が要る。 この記事では、フォームを送信してから、担当者...",
+    "fetched_at": "2026-12-15T15:15:47.847979+00:00",
+    "source_type": "rss",
+    "score": 3.7,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Cloudflare Workers",
+        "level": "中級",
+        "definition": "Cloudflareが提供するサーバーレスコンピューティングプラットフォーム。エッジでのコード実行により、低レイテンシーなデータ処理が可能。"
+      },
+      {
+        "term": "エッジコンピューティング",
+        "level": "中級",
+        "definition": "ユーザーに近い地点（エッジ）でデータを処理する方式。中央サーバーへの送信を削減し、高速処理と低遅延を実現。"
+      },
+      {
+        "term": "データレジデンシー",
+        "level": "中級",
+        "definition": "データが物理的に保存・処理される地理的場所。コンプライアンスや規制要件を満たすため、特定国内での処理が求められる場合がある。"
+      }
+    ],
+    "tags": [
+      "Cloudflare Workers",
+      "データ保護",
+      "日本国内処理",
+      "コンプライアンス",
+      "セキュリティ",
+      "AI要約"
+    ],
+    "summary_ja": "Cloudflare Workersを使用したWebアプリケーションにおいて、顧客データが本当に日本国内に限定されるかを検証。フォーム受付からAI要約まで4つのチェックポイント（入口の復号、アプリ実行、データベース、AI送信先）を確認し、各段階でのデータ処理の地域限定方法を解説。",
+    "target_clients": [
+      "SaaS企業",
+      "金融機関",
+      "医療機関",
+      "法律事務所",
+      "個人情報取扱事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "16093285a1b7",
+    "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-15T08:04:30+00:00",
+    "summary_raw": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。",
+    "fetched_at": "2026-12-15T15:15:48.464232+00:00",
+    "source_type": "rss",
+    "score": 3.65,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大規模な言語データセットで学習され、テキスト生成・理解能力を持つAIモデル。"
+      },
+      {
+        "term": "RSI",
+        "level": "上級",
+        "definition": "Reasoning、Search、Inferenceの統合能力。推論、検索、推論の各段階を統合した高度な問題解決能力。"
+      },
+      {
+        "term": "MITライセンス",
+        "level": "初級",
+        "definition": "オープンソースライセンスの一種。商用利用・改変を含む自由な利用を許可する最小限の制限ライセンス。"
+      },
+      {
+        "term": "Flash",
+        "level": "中級",
+        "definition": "DeepSeekの軽量・高速推論版モデル。推論速度と効率を最適化したバージョン。"
+      }
+    ],
+    "tags": [
+      "DeepSeek",
+      "LLM",
+      "オープンソース",
+      "軽量モデル",
+      "推論最適化",
+      "MITライセンス",
+      "RSI"
+    ],
+    "summary_ja": "DeepSeekが「DeepSeek-V4.1-Flash-1214」をMITライセンスで公開。Huawei製GPUとの併用学習により推論性能を向上させ、RSI能力も強化。商用利用が可能になった。",
+    "target_clients": [
+      "SaaS企業",
+      "AIスタートアップ",
+      "クラウドサービス提供企業",
+      "データ分析企業",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f907ea9101e7",
+    "title": "自然言語プロンプトのドリフトを防ぐ構造化記法：宣言構文と静的リンタ入門",
+    "url": "https://zenn.dev/gospel/articles/structured-prompt-grammar-static-linter",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-15T06:43:55+00:00",
+    "summary_raw": "長いシステムプロンプトが静かに壊れる原因は、モデルの性能ではなく構文の曖昧さです。段落に埋もれた禁止事項は、差分でもテストでも追跡できません。 指示を ::DECL{...} の宣言構文に切り出すと、標準ライブラリだけで書いた数十行のリンタが、全角コロン・未登録の宣言名・閉じない波括弧・未知の動詞を機械的に落とせます。 ただしリンタが見るのは形だけです。M:M9 のような不正な値は素通りするので、値の妥当性と判断は別のゲートに分ける必要があります。 プロンプトが長くなると、人は「言い足す」で直します。禁止事項を一行足し、例外を一段落足し、優先順位を「基本的には」で濁す。この運用が破綻する...",
+    "fetched_at": "2026-12-15T15:15:47.848037+00:00",
+    "source_type": "rss",
+    "score": 3.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "プロンプトドリフト",
+        "level": "中級",
+        "definition": "長期運用の中でシステムプロンプトが段階的に変更・複雑化され、元の意図から逸脱する現象。"
+      },
+      {
+        "term": "静的リンタ",
+        "level": "中級",
+        "definition": "実行前にコード・テキストの形式や構文エラーを機械的に検出するツール。プロンプトの構文チェックに適用。"
+      },
+      {
+        "term": "宣言構文",
+        "level": "中級",
+        "definition": "構造化されたマークアップ（例：::DECL{...}）を用いて、プロンプトの各要素を明示的に定義・識別する記法。"
+      }
+    ],
+    "tags": [
+      "プロンプトエンジニアリング",
+      "構造化記法",
+      "静的解析",
+      "LLM",
+      "品質管理"
+    ],
+    "summary_ja": "長いシステムプロンプトの曖昧さによる劣化を防ぐため、::DECL{...}という宣言構文を導入し、標準ライブラリのみで実装できる静的リンタでプロンプトの構文エラーを自動検出する手法を紹介。値の妥当性チェックとは分離した設計を提案。",
+    "target_clients": [
+      "SaaS企業",
+      "AIスタートアップ",
+      "LLM活用企業",
+      "データ分析企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "17b8b803fa18",
+    "title": "【第3回】LLMアーキテクチャ比較：Transformer・MoE・Mamba・Hybridのメモリ設計",
+    "url": "https://zenn.dev/snafkin547/articles/agentic-arch-03-llm-architectures",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-15T06:24:20+00:00",
+    "summary_raw": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第3回 です。 100,000トークンのドキュメントを読み込むRAGや、20ステップに及ぶ自律エージェントのループを実行するとき、LLMは過去の文脈をGPUメモリ内に保持し続ける必要があります。しかし、全トークンの情報をそのまま抱えればGPUのHBMメモリが枯渇し、逆に固定サイズの状態へ圧縮しすぎればUUIDやSQLカラム名の正確な書き写しが壊れます。現代のあらゆるLLMアーキテクチャは、この「完全な検索精度（Perfect Recall）」と「メ...",
+    "fetched_at": "2026-12-15T15:15:47.848078+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [],
+    "summary_ja": "（スコアリングAPIエラー）",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "6043eb3673f2",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-15T15:11:14+00:00",
+    "summary_raw": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+    "fetched_at": "2026-12-15T15:15:49.009479+00:00",
+    "source_type": "rss",
+    "score": 2.99,
+    "score_details": {
+      "importance": 5,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIチップ",
+        "level": "初級",
+        "definition": "AI・機械学習の処理に特化したプロセッサ。NvidiaのGPUなどが代表例。"
+      }
+    ],
+    "tags": [
+      "Nvidia",
+      "AI chips",
+      "中国",
+      "輸出規制",
+      "米国政策",
+      "地政学"
+    ],
+    "summary_ja": "NvidiaがAIチップの中国向け出荷を一時停止。現在の米国輸出管理法では販売が技術的に許可されているにもかかわらず、同社が主体的に制限を実施。",
+    "target_clients": [
+      "クラウドサービス企業",
+      "AI開発企業",
+      "データセンター事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e719e468787f",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-15T12:41:58+00:00",
+    "summary_raw": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "fetched_at": "2026-12-15T15:15:49.009618+00:00",
+    "source_type": "rss",
+    "score": 2.9,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を受けて自動的にタスクを実行するAIシステム。複数のツールやサービスと連携して複雑な作業を遂行できる。"
+      }
+    ],
+    "tags": [
+      "CMA",
+      "Meta",
+      "WhatsApp",
+      "AIエージェント",
+      "競争規制",
+      "Instinct"
+    ],
+    "summary_ja": "英国の競争当局CMAがMetaに対し、WhatsAppで競合するAIエージェントの利用を許可することを命じた。Metaが独自のInstinctエージェントをプロモーションする一方で、競合企業のエージェントをブロックしていたことが背景。",
+    "target_clients": [
+      "通信キャリア",
+      "SaaS企業",
+      "AIスタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "8e3524aa5ac5",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-15T14:00:00+00:00",
+    "summary_raw": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "fetched_at": "2026-12-15T15:15:49.009570+00:00",
+    "source_type": "rss",
+    "score": 2.75,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フリーミアムモデル",
+        "level": "初級",
+        "definition": "基本サービスを無料で提供し、広告や有料プランで収益を得るビジネスモデル。"
+      }
+    ],
+    "tags": [
+      "Freebuff",
+      "AI startup",
+      "広告モデル",
+      "資金調達",
+      "SaaS"
+    ],
+    "summary_ja": "Y Combinatorが支援するFreebuffが1500万ドルを資金調達し、広告モデルで無料AIツールの提供を実現。現在100万ユーザーを抱え、年間売上高は750万ドルに達している。",
+    "target_clients": [
+      "SaaS企業",
+      "スタートアップ",
+      "デジタルマーケティング企業",
+      "コンテンツプラットフォーム"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  }
+]
