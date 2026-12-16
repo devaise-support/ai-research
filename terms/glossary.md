@@ -941,3 +941,105 @@
 - レベル: 初級
 - 定義: 基本サービスを無料で提供し、広告や有料プランで収益を得るビジネスモデル。
 - 出典: [Freebuff raises $15M as it bets ads can pay for free AI tool](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+
+## 音楽生成モデル
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: 機械学習により楽曲やサウンドを自動生成するAIモデル。メロディー、リズム、音色などを制御可能。
+- 出典: [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+
+## 共同制作ツール
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: ユーザーとAIが協働して制作物を作り上げるインタラクティブな創作支援システム。
+- 出典: [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+
+## 自律運営
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: 人間の介入なく、AIが意思決定から実行まで独立して実行すること。
+- 出典: [AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？](https://www.itmedia.co.jp/news/article/2612/16/2000003915/)
+
+## AGENTS.md
+- 初出日: 2026-12-16
+- レベル: 上級
+- 定義: エージェント仕様の標準フォーマット。AIエージェントの能力や動作を記述するためのマークダウンベースの共通言語。
+- 出典: [AIツールを乗り換えられない理由は、データより「教えた手間」にある](https://zenn.dev/azally/articles/598a11a14f7b09)
+
+## Interoperable Context
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: AI企業各社が共同で宣言した、異なるAIツール間での文脈・情報の相互運用可能性を実現する構想。
+- 出典: [AIツールを乗り換えられない理由は、データより「教えた手間」にある](https://zenn.dev/azally/articles/598a11a14f7b09)
+
+## ロック・イン
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: 特定のツールやベンダーに依存してしまい、他のサービスへの乗り換えが困難になる状態。
+- 出典: [AIツールを乗り換えられない理由は、データより「教えた手間」にある](https://zenn.dev/azally/articles/598a11a14f7b09)
+
+## AIガバナンス
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: 企業がAIシステムの導入・運用・管理において、リスク・規制・倫理に対応する体制・フレームワーク・プロセス。
+- 出典: [AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」](https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html)
+
+## dot
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: OpenAIが提供するメールやSlack、ウェブなど複数のプラットフォームを統合して管理できるAIエージェント。
+- 出典: [ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善](https://www.itmedia.co.jp/news/article/2612/16/2000004074/)
+
+## AI-driven cyberattacks
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: 人工知能技術を活用して実行されるサイバー攻撃。自動化と適応能力により、従来の攻撃よりも高度で検出困難。
+- 出典: [Allstate finally admits massive tech outage was caused by AI](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+
+## サイバー脅威
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: インターネットを通じたシステムやデータへの悪意ある攻撃の総称。
+- 出典: [Allstate finally admits massive tech outage was caused by AI](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+
+## AI安全監査
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: AIモデルの安全性、偏見、有害な出力を検査・評価するプロセス。
+- 出典: [Goodfire, one of OpenAI’s safety auditors, raises $200M at $](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+
+## モデル制御
+- 初出日: 2026-12-16
+- レベル: 中級
+- 定義: 言語モデルの出力が安全で制御可能な範囲内に留まるようにするための技術的手段。
+- 出典: [Goodfire, one of OpenAI’s safety auditors, raises $200M at $](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+
+## エンジニアリングマネージャー
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: エンジニアリング組織のマネジメントを担当する管理職。技術チームの成長、プロダクト開発の進捗管理、人材育成などを行う。
+- 出典: [AIにマネジメントを任せないために、AIを活用する](https://zenn.dev/hacobu/articles/e7e97b1813fcea)
+
+## 1on1
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: マネージャーと部下が定期的に行う個別面談。キャリア開発や業務課題について話し合う。
+- 出典: [AIにマネジメントを任せないために、AIを活用する](https://zenn.dev/hacobu/articles/e7e97b1813fcea)
+
+## ベクター描画
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: 数学的な座標とパスで図形を描く方式。スケーリングしても品質が低下しないという特徴を持つ。
+- 出典: [AI機能を入れないベクター描画ソフトをブラウザ向けに作った理由](https://zenn.dev/io64bit/articles/5d7812fd31f140)
+
+## Muse
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: Metaが開発したAIアシスタントアプリケーション。ユーザーとの対話型のAI機能を提供。
+- 出典: [Meta brings Muse to India after forcing Instinct off WhatsAp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
+
+## Instinct
+- 初出日: 2026-12-16
+- レベル: 初級
+- 定義: WhatsApp内で提供されていたMetaのAI機能。WhatsAppのメッセージング機能に統合されたアシスタント。
+- 出典: [Meta brings Muse to India after forcing Instinct off WhatsAp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)

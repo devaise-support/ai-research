@@ -1,0 +1,597 @@
+[
+  {
+    "id": "6b2e7b3a5c37",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source_name": "Google DeepMind Blog",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-15T18:01:30+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-16T09:25:54.958592+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "学習データから新しいコンテンツ（画像、テキスト、音声など）を生成する人工知能技術。"
+      },
+      {
+        "term": "音楽生成モデル",
+        "level": "中級",
+        "definition": "機械学習により楽曲やサウンドを自動生成するAIモデル。メロディー、リズム、音色などを制御可能。"
+      },
+      {
+        "term": "共同制作ツール",
+        "level": "初級",
+        "definition": "ユーザーとAIが協働して制作物を作り上げるインタラクティブな創作支援システム。"
+      }
+    ],
+    "tags": [
+      "音楽生成AI",
+      "Lyria",
+      "DeepMind",
+      "co-production",
+      "クリエイティブツール",
+      "生成AI"
+    ],
+    "summary_ja": "Google DeepMindがLyria 4を発表。音楽生成AIが単なる自動生成から共同制作ツールへと進化し、ユーザーがリアルタイムで楽曲制作に参加できるようになった。",
+    "target_clients": [
+      "音楽制作会社",
+      "動画制作会社",
+      "コンテンツクリエイター",
+      "広告代理店",
+      "ゲーム開発会社",
+      "映画製作プロダクション"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "dc68a866f021",
+    "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+    "source_name": "ITmedia AI",
+    "category": "論文・研究",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-16T03:00:00+00:00",
+    "summary_raw": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。",
+    "fetched_at": "2026-12-16T09:25:55.984520+00:00",
+    "source_type": "rss",
+    "score": 4.15,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・行動し、外部環境と相互作用して目標を達成するAIシステム。"
+      },
+      {
+        "term": "自律運営",
+        "level": "中級",
+        "definition": "人間の介入なく、AIが意思決定から実行まで独立して実行すること。"
+      },
+      {
+        "term": "マルチエージェント",
+        "level": "上級",
+        "definition": "複数の独立したAIエージェントが協調・競争しながら問題解決を行うシステム。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "自律型AI",
+      "スタートアップ",
+      "論文",
+      "実験",
+      "マルチエージェント"
+    ],
+    "summary_ja": "AIエージェント7体が実際に会社を起業・経営する実験で、平均80万円弱の支出で自律的に事業運営できることを実証。AIの自律性と経済活動能力の可能性を示す研究報告。",
+    "target_clients": [
+      "スタートアップ支援企業",
+      "経営コンサルティング",
+      "人材採用支援",
+      "事業コンサルティング",
+      "AI導入企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e4b6696828d6",
+    "title": "AIツールを乗り換えられない理由は、データより「教えた手間」にある",
+    "url": "https://zenn.dev/azally/articles/598a11a14f7b09",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-16T00:12:12+00:00",
+    "summary_raw": "2026年12月7日、OpenAI、Notion、Microsoft、NVIDIAの4社が「Interoperable Context」という公開書簡を出した。AIツール同士で「文脈」を受け渡せるよう、共通の形式と手順を整えるという宣言である。土台に挙げられた既存の標準は、MCP、AGENTS.md、Agent Skills、Agent Pluginsの4つだ。 結論を先に書く。この宣言を生かせるのは、持ち運ぶ中身を自分たちの手元に持っている会社に限られる。書簡はまだ宣言の段階で、具体的な仕様も時期も示されていない。標準が固まるまで待つ間に、現場はどこかのツールへ業務のルールを教え続ける...",
+    "fetched_at": "2026-12-16T09:25:55.308041+00:00",
+    "source_type": "rss",
+    "score": 3.9,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "MCP",
+        "level": "上級",
+        "definition": "Model Context Protocol。AIモデルと外部ツール・リソースの間で統一された方式で情報をやり取りするための標準規格。"
+      },
+      {
+        "term": "AGENTS.md",
+        "level": "上級",
+        "definition": "エージェント仕様の標準フォーマット。AIエージェントの能力や動作を記述するためのマークダウンベースの共通言語。"
+      },
+      {
+        "term": "Interoperable Context",
+        "level": "中級",
+        "definition": "AI企業各社が共同で宣言した、異なるAIツール間での文脈・情報の相互運用可能性を実現する構想。"
+      },
+      {
+        "term": "ロック・イン",
+        "level": "初級",
+        "definition": "特定のツールやベンダーに依存してしまい、他のサービスへの乗り換えが困難になる状態。"
+      }
+    ],
+    "tags": [
+      "Interoperable Context",
+      "MCP",
+      "AIツール移行",
+      "ロック・イン",
+      "プロンプト設定",
+      "AIエージェント"
+    ],
+    "summary_ja": "OpenAI、Notion、Microsoft、NVIDIAが発表した「Interoperable Context」は、AIツール間でのデータ流通性を目指すが、実装は未確定。企業が特定ツールへの投資を継続する背景には、カスタマイズ設定やプロンプト調整といった「教えた手間」が大きなロック・イン要因になっているという指摘。",
+    "target_clients": [
+      "SaaS企業",
+      "コンサルティング企業",
+      "金融機関",
+      "マーケティング代理店",
+      "データ分析企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ed13f719fdfd",
+    "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-16T07:00:00+00:00",
+    "summary_raw": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+    "fetched_at": "2026-12-16T09:25:55.984436+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIガバナンス",
+        "level": "中級",
+        "definition": "企業がAIシステムの導入・運用・管理において、リスク・規制・倫理に対応する体制・フレームワーク・プロセス。"
+      }
+    ],
+    "tags": [
+      "AIガバナンス",
+      "リスク管理",
+      "企業組織",
+      "Gartner調査",
+      "コンプライアンス"
+    ],
+    "summary_ja": "業務でAIを利用する組織は92%に達する一方、正式なAIガバナンスを整備した企業は41%に留まっており、Gartner調査で技術以外の要因が主な障壁と判明した。AIの導入と運用管理のギャップが顕在化している。",
+    "target_clients": [
+      "金融機関",
+      "製造業",
+      "情報通信業",
+      "医療機関",
+      "公共機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d6db6a0e3b99",
+    "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+    "source_name": "ITmedia AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-16T03:29:50+00:00",
+    "summary_raw": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
+    "fetched_at": "2026-12-16T09:25:55.984482+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を自動的に理解し、複数の外部ツールと連携して仕事を実行するAIシステム。"
+      },
+      {
+        "term": "dot",
+        "level": "中級",
+        "definition": "OpenAIが提供するメールやSlack、ウェブなど複数のプラットフォームを統合して管理できるAIエージェント。"
+      }
+    ],
+    "tags": [
+      "ChatGPT Plus",
+      "AIエージェント",
+      "dot",
+      "メール自動化",
+      "音声改善"
+    ],
+    "summary_ja": "OpenAIがChatGPT Plusユーザーに対し、AIエージェント「dot」のメール機能を段階的に提供開始。専用メールアドレスへの依頼やメール送信機能が利用可能になり、読み上げ音声も改善される予定。",
+    "target_clients": [
+      "営業職",
+      "事務職",
+      "マネジメント職",
+      "コンサルティング会社",
+      "企業管理部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "210921403214",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-15T23:48:41+00:00",
+    "summary_raw": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "fetched_at": "2026-12-16T09:25:56.352403+00:00",
+    "source_type": "rss",
+    "score": 3.23,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI-driven cyberattacks",
+        "level": "中級",
+        "definition": "人工知能技術を活用して実行されるサイバー攻撃。自動化と適応能力により、従来の攻撃よりも高度で検出困難。"
+      },
+      {
+        "term": "サイバー脅威",
+        "level": "初級",
+        "definition": "インターネットを通じたシステムやデータへの悪意ある攻撃の総称。"
+      }
+    ],
+    "tags": [
+      "AI-driven cyberattacks",
+      "サイバーセキュリティ",
+      "システム障害",
+      "保険業界",
+      "リスク管理",
+      "AI脅威"
+    ],
+    "summary_ja": "保険大手アルステート社が大規模システム障害がAI駆動型サイバー攻撃によるものと認めた。同社は影響調査を継続中だが、財務的な重大な影響は予想していないと述べている。",
+    "target_clients": [
+      "保険業界",
+      "金融機関",
+      "大規模IT企業",
+      "リスク管理企業",
+      "サイバーセキュリティ企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "806193fe1593",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-15T23:35:00+00:00",
+    "summary_raw": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "fetched_at": "2026-12-16T09:25:56.352444+00:00",
+    "source_type": "rss",
+    "score": 3.23,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI安全監査",
+        "level": "初級",
+        "definition": "AIモデルの安全性、偏見、有害な出力を検査・評価するプロセス。"
+      },
+      {
+        "term": "モデル制御",
+        "level": "中級",
+        "definition": "言語モデルの出力が安全で制御可能な範囲内に留まるようにするための技術的手段。"
+      }
+    ],
+    "tags": [
+      "AI安全性",
+      "監査",
+      "OpenAI",
+      "資金調達",
+      "Goodfire"
+    ],
+    "summary_ja": "OpenAIの安全監査企業Goodfireが2億ドルの資金調達を実施し、企業評価額が21億ドルに達した。2024年設立のGoodfireはOpenAIの要請で大規模言語モデルの理解と制御を支援する数少ない専門企業の一つ。",
+    "target_clients": [
+      "AI企業",
+      "大規模言語モデル開発企業",
+      "コンプライアンス企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f384015eb085",
+    "title": "AIにマネジメントを任せないために、AIを活用する",
+    "url": "https://zenn.dev/hacobu/articles/e7e97b1813fcea",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-16T00:00:08+00:00",
+    "summary_raw": "この記事は Hacobu Advent Calendar 2026 の16日目の記事です。 こんにちは。Hacobuでプロダクト開発のマネジメントを担当しているuchidaです。 今年はAIにコードを書いてもらうことがエンジニアにとってかなり身近になった一年だったと思います。一方で、エンジニアリングマネージャー（以下、EM）の仕事はどうでしょうか。 僕自身も日々の仕事の中でAIを使う場面がずいぶん増えました。Slackの情報収集、1on1の準備、組織目標の壁打ち、会議の論点整理など、いまではマネジメント業務のさまざまな場面でAIを活用しています。 とはいえ、AIにマネジメントをしてもらい...",
+    "fetched_at": "2026-12-16T09:25:55.308167+00:00",
+    "source_type": "rss",
+    "score": 3.2,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "エンジニアリングマネージャー",
+        "level": "初級",
+        "definition": "エンジニアリング組織のマネジメントを担当する管理職。技術チームの成長、プロダクト開発の進捗管理、人材育成などを行う。"
+      },
+      {
+        "term": "1on1",
+        "level": "初級",
+        "definition": "マネージャーと部下が定期的に行う個別面談。キャリア開発や業務課題について話し合う。"
+      },
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、コード等の新規コンテンツを生成できるAI技術の総称。"
+      }
+    ],
+    "tags": [
+      "エンジニアリングマネジメント",
+      "AI活用",
+      "生産性向上",
+      "LLM",
+      "業務効率化"
+    ],
+    "summary_ja": "エンジニアリングマネージャーがAIを活用して日常業務（Slack情報収集、1on1準備、会議論点整理など）を効率化する実践例を紹介。AIに判断を委ねるのではなく、人間の判断を支援するツールとしてAIを活用する重要性を述べている。",
+    "target_clients": [
+      "IT企業",
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "エンタープライズ企業IT部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7490a7523631",
+    "title": "AI機能を入れないベクター描画ソフトをブラウザ向けに作った理由",
+    "url": "https://zenn.dev/io64bit/articles/5d7812fd31f140",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-16T00:00:08+00:00",
+    "summary_raw": "ブラウザで開いて、そのまま使えるベクター描画ソフトがほしいと思っていました。AIが代わりに何かを生成するわけでも、プロンプトを書くわけでも、「AIにデザインしてもらう」わけでもなく、ただのベクターエディターです。 この記事では、なぜAI機能を入れずに作ったのか、何ができるのか、そして何が足りないと考えているのかを書きます。 最近は、どのクリエイティブツールもあらゆるところにAIを入れているように感じます。でも、自分が探していたのはそういうものではありませんでした。 点をいくつか動かしたい、パスを少し直したい、図形を描きたい、思いついたことを試したい。そして、それを自分の手で作りたい。そう...",
+    "fetched_at": "2026-12-16T09:25:55.308116+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ベクター描画",
+        "level": "初級",
+        "definition": "数学的な座標とパスで図形を描く方式。スケーリングしても品質が低下しないという特徴を持つ。"
+      }
+    ],
+    "tags": [
+      "ベクター描画",
+      "ブラウザツール",
+      "AIフリー",
+      "クリエイティブツール",
+      "オープンソース",
+      "デザイン"
+    ],
+    "summary_ja": "開発者がAI機能を搭載せず、シンプルなブラウザベースのベクター描画ソフトを開発した経緯と理由を解説。最近のクリエイティブツールのAI過剰搭載に対する異議を唱え、手作業でデザイン制作できるツールの必要性を主張している。",
+    "target_clients": [
+      "デザイナー",
+      "イラストレーター",
+      "エンジニア",
+      "教育機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "559b11a7864c",
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-16T03:42:00+00:00",
+    "summary_raw": "Muse app will be available only on iOS in India at launch",
+    "fetched_at": "2026-12-16T09:25:56.352353+00:00",
+    "source_type": "rss",
+    "score": 1.76,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Muse",
+        "level": "初級",
+        "definition": "Metaが開発したAIアシスタントアプリケーション。ユーザーとの対話型のAI機能を提供。"
+      },
+      {
+        "term": "Instinct",
+        "level": "初級",
+        "definition": "WhatsApp内で提供されていたMetaのAI機能。WhatsAppのメッセージング機能に統合されたアシスタント。"
+      }
+    ],
+    "tags": [
+      "Meta",
+      "Muse",
+      "India",
+      "WhatsApp",
+      "モバイルアプリ"
+    ],
+    "summary_ja": "MetaがインドでMuseアプリをiOSで限定展開し、WhatsApp上のInstinctを廃止。地域別のアプリ戦略の転換を示す動き。",
+    "target_clients": [
+      "通信事業者",
+      "モバイルアプリ企業",
+      "AIツール提供企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]
