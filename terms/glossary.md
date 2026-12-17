@@ -1043,3 +1043,93 @@
 - レベル: 初級
 - 定義: WhatsApp内で提供されていたMetaのAI機能。WhatsAppのメッセージング機能に統合されたアシスタント。
 - 出典: [Meta brings Muse to India after forcing Instinct off WhatsAp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
+
+## Gemini Live
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: Googleが開発したリアルタイム音声対話型AIモデル。自然な会話を実現し、複数ターンの対話に対応する。
+- 出典: [Pushing the frontier of natural conversations with Gemini Li](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+
+## Duplex技術
+- 初出日: 2026-12-17
+- レベル: 上級
+- 定義: 自然な音声会話を実現するためのAI技術。イントネーション、ポーズ、割り込みなど人間らしい特性を模倣する。
+- 出典: [Pushing the frontier of natural conversations with Gemini Li](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+
+## 音声エージェント
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: 音声を通じてユーザーとやり取りし、タスクを実行するAIシステム。リアルタイム処理と自然な対話が特徴。
+- 出典: [Pushing the frontier of natural conversations with Gemini Li](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+
+## マルチターン対話
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: 複数の質問応答ターンを通じて継続的に行われる会話。コンテキストを保持しながら進む対話プロセス。
+- 出典: [Pushing the frontier of natural conversations with Gemini Li](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+
+## 全二重（Full-Duplex）
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: 通信技術で、話しながら同時に相手の声を聞くことができる双方向通信方式。従来の半二重方式（一度に一方向のみ）の上位互換。
+- 出典: [Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル](https://www.itmedia.co.jp/news/article/2612/17/2000004104/)
+
+## リアルタイム音声対話
+- 初出日: 2026-12-17
+- レベル: 初級
+- 定義: ユーザーの音声入力に対してAIが遅延なく即座に応答する対話機能。
+- 出典: [Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル](https://www.itmedia.co.jp/news/article/2612/17/2000004104/)
+
+## frontier model
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: 特定の専門領域における最先端のAIモデル。汎用AIではなく、セキュリティなど特定タスクに特化した高度な機能を持つ。
+- 出典: [Google launches Titanium, its first dedicated frontier cyber](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+
+## ゼロデイ脆弱性
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: ソフトウェア開発者が気づいていない未知のセキュリティ脆弱性。攻撃者に悪用される前に発見・修正されることが重要。
+- 出典: [Google launches Titanium, its first dedicated frontier cyber](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+
+## サイバーセキュリティAI
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: サイバー攻撃の検知、防御、脆弱性の発見などセキュリティ業務に特化したAI技術。
+- 出典: [Google launches Titanium, its first dedicated frontier cyber](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+
+## .env
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: 環境変数を記述するテキストファイル。APIキーやトークンなどの機密情報を保存するのに一般的に使用される。
+- 出典: [Claude Code に秘密を見せない設定](https://zenn.dev/hchwr01/articles/claude-code-secret-settings)
+
+## AI安全
+- 初出日: 2026-12-17
+- レベル: 初級
+- 定義: AI技術が人間に危害を与えないよう、適切に設計・検証・運用されることを確保するプラクティス。
+- 出典: [Former AI researchers allege OpenAI and Anthropic bent safet](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+
+## 宣誓供述書
+- 初出日: 2026-12-17
+- レベル: 初級
+- 定義: 法的効力を持つ書面での証言。法廷での使用を想定した正式な証拠。
+- 出典: [Former AI researchers allege OpenAI and Anthropic bent safet](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+
+## Sentinel Envelope Plus
+- 初出日: 2026-12-17
+- レベル: 中級
+- 定義: タレス社が提供するソフトウェア保護ソリューション。組み込みソフトウェアの解析や不正利用から保護し、ライセンス管理と収益化を実現する。
+- 出典: [“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか](https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html)
+
+## トークン
+- 初出日: 2026-12-17
+- レベル: 初級
+- 定義: 言語モデルが処理するテキストの最小単位。LLMが理解・生成する際の基本的な計算単位で、入出力に対して消費される。
+- 出典: [Claude Codeのトークンの大掃除をしよう](https://zenn.dev/unite_techblog/articles/40c67cd61d4325)
+
+## Claude
+- 初出日: 2026-12-17
+- レベル: 初級
+- 定義: Anthropicが開発した大規模言語モデル。テキスト生成、コード補助、データ分析など多様なタスクに対応。
+- 出典: [Claude Codeのトークンの大掃除をしよう](https://zenn.dev/unite_techblog/articles/40c67cd61d4325)

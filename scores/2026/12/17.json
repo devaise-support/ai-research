@@ -1,0 +1,620 @@
+[
+  {
+    "id": "f2fa605e58ec",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source_name": "Google DeepMind Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-16T20:03:38+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-17T01:42:16.807302+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 5,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "Gemini Live",
+        "level": "中級",
+        "definition": "Googleが開発したリアルタイム音声対話型AIモデル。自然な会話を実現し、複数ターンの対話に対応する。"
+      },
+      {
+        "term": "Duplex技術",
+        "level": "上級",
+        "definition": "自然な音声会話を実現するためのAI技術。イントネーション、ポーズ、割り込みなど人間らしい特性を模倣する。"
+      },
+      {
+        "term": "音声エージェント",
+        "level": "中級",
+        "definition": "音声を通じてユーザーとやり取りし、タスクを実行するAIシステム。リアルタイム処理と自然な対話が特徴。"
+      },
+      {
+        "term": "マルチターン対話",
+        "level": "中級",
+        "definition": "複数の質問応答ターンを通じて継続的に行われる会話。コンテキストを保持しながら進む対話プロセス。"
+      }
+    ],
+    "tags": [
+      "Gemini Live",
+      "音声AI",
+      "会話エージェント",
+      "リアルタイム処理",
+      "Google DeepMind",
+      "マルチターン対話"
+    ],
+    "summary_ja": "GoogleがGemini Live 1とGemini Live Duplex 1を発表。自然な会話を実現する音声AIモデルで、リアルタイム双方向通信により人間らしい対話が可能。複雑なタスク処理も支援する次世代会話型AI。",
+    "target_clients": [
+      "カスタマーサポート",
+      "ヘルスケア",
+      "コンタクトセンター",
+      "エンタテインメント",
+      "教育機関",
+      "金融機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "655a5bb34f3f",
+    "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T00:05:30+00:00",
+    "summary_raw": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+    "fetched_at": "2026-12-17T01:42:17.941582+00:00",
+    "source_type": "rss",
+    "score": 4.45,
+    "score_details": {
+      "importance": 5,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "全二重（Full-Duplex）",
+        "level": "中級",
+        "definition": "通信技術で、話しながら同時に相手の声を聞くことができる双方向通信方式。従来の半二重方式（一度に一方向のみ）の上位互換。"
+      },
+      {
+        "term": "マルチモーダル",
+        "level": "中級",
+        "definition": "テキスト・音声・画像など複数の入出力形式を同時に処理・生成できるAIモデルの特性。"
+      },
+      {
+        "term": "リアルタイム音声対話",
+        "level": "初級",
+        "definition": "ユーザーの音声入力に対してAIが遅延なく即座に応答する対話機能。"
+      }
+    ],
+    "tags": [
+      "Gemini Live",
+      "全二重AI",
+      "音声対話",
+      "マルチモーダル",
+      "Google"
+    ],
+    "summary_ja": "Googleが全二重音声・映像対話モデル「Gemini Live Duplex 1」を発表。話しながら聞き、映像も認識する新型AIで、Live 1はアプリで提供、Duplex 1はAPI β版で公開。",
+    "target_clients": [
+      "カスタマーサービス・コールセンター",
+      "医療機関・診療所",
+      "教育機関・オンライン講座",
+      "接客業・ホテル",
+      "法律事務所・相談窓口"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "cfc29032f66c",
+    "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+    "source_name": "ITmedia AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T01:20:39+00:00",
+    "summary_raw": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+    "fetched_at": "2026-12-17T01:42:17.941550+00:00",
+    "source_type": "rss",
+    "score": 3.65,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "機械学習により、テキスト、画像、動画などのコンテンツを新規生成するAI技術。"
+      },
+      {
+        "term": "マルチモーダル",
+        "level": "中級",
+        "definition": "テキスト、音声、画像、動画など複数の異なるデータ形式を同時に処理・生成するAIモデル。"
+      },
+      {
+        "term": "API",
+        "level": "初級",
+        "definition": "Application Programming Interface。ソフトウェア機能を外部から利用するための標準的な接続規格。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "動画生成",
+      "Muse",
+      "Meta",
+      "マルチモーダル",
+      "API"
+    ],
+    "summary_ja": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公開。最大30秒の音声付き動画生成と長編動画制作に対応し、API提供を開始した。",
+    "target_clients": [
+      "映像制作会社",
+      "広告代理店",
+      "コンテンツクリエイター",
+      "マーケティング会社",
+      "eラーニング事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2a81a1a0a7a1",
+    "title": "AIレビューをどう信用するか — Spring Bootバージョンアップの大量差分レビューでのAIと人間の分担",
+    "url": "https://zenn.dev/wn_engineering/articles/2052644e4fb871",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-17T00:00:09+00:00",
+    "summary_raw": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは。私はソフトウェアエンジニアリングチームに所属する、バックエンドエンジニアです。 ウェルスナビでは、社内システムで使用するSpring BootフレームワークとJavaのバージョンアップを、AIエージェントを使って進めました。JJUG CCC 2026 Fallでは、移行作業にAIをどのように導入したか、スキルをどう作り、使いながらどう改良したかを発表しました。この記事で扱うレビュー前後の話も含まれていますので、ぜひこちらの資料もご覧ください。 私は本プロジェクトでコードレビューの主担当を務めました。AIを使う...",
+    "fetched_at": "2026-12-17T01:42:17.139221+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・実行し、外部ツールと連携して複雑なタスクを遂行するAIシステム。"
+      },
+      {
+        "term": "コードレビュー",
+        "level": "初級",
+        "definition": "ソフトウェア開発において、同僚や自動ツールがコードの品質・安全性・保守性を検査するプロセス。"
+      },
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大量のテキストを学習し自然言語の生成・理解を行うAIモデル。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "コードレビュー",
+      "Spring Boot",
+      "バージョンアップ",
+      "LLM活用",
+      "ソフトウェア開発",
+      "AI信頼性"
+    ],
+    "summary_ja": "ウェルスナビがSpring Bootバージョンアップで大量の差分レビューにAIエージェントを活用し、AIと人間の役割分担とレビュー品質の確保方法を解説。バックエンドエンジニアが実装時の課題と改善プロセスを共有。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "SIer",
+      "フィンテック企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "3c21eefd6820",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-16T22:01:11+00:00",
+    "summary_raw": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "fetched_at": "2026-12-17T01:42:18.685111+00:00",
+    "source_type": "rss",
+    "score": 3.37,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "frontier model",
+        "level": "中級",
+        "definition": "特定の専門領域における最先端のAIモデル。汎用AIではなく、セキュリティなど特定タスクに特化した高度な機能を持つ。"
+      },
+      {
+        "term": "ゼロデイ脆弱性",
+        "level": "中級",
+        "definition": "ソフトウェア開発者が気づいていない未知のセキュリティ脆弱性。攻撃者に悪用される前に発見・修正されることが重要。"
+      },
+      {
+        "term": "サイバーセキュリティAI",
+        "level": "中級",
+        "definition": "サイバー攻撃の検知、防御、脆弱性の発見などセキュリティ業務に特化したAI技術。"
+      }
+    ],
+    "tags": [
+      "Google",
+      "サイバーセキュリティ",
+      "AI",
+      "ゼロデイ脆弱性",
+      "frontier model"
+    ],
+    "summary_ja": "Googleが初のフロンティア級サイバーセキュリティ専門モデル「Titanium」を発表。ゼロデイ脆弱性の発見に活用され、高度なサイバー防御能力を持つ。",
+    "target_clients": [
+      "情報セキュリティ企業",
+      "銀行・金融機関",
+      "大規模ITサービス企業",
+      "政府機関",
+      "重要インフラ企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "9e30ff20c9af",
+    "title": "Claude Code に秘密を見せない設定",
+    "url": "https://zenn.dev/hchwr01/articles/claude-code-secret-settings",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T00:07:59+00:00",
+    "summary_raw": "Claude Code は、頼んだ作業のためにファイルを読み、コマンドを実行します。そのとき .env や鍵のファイルを開いたり、環境変数をそのまま出したりすることがあります。出た値は会話に残り、commit に紛れ込むこともあります。 この記事では、秘密（.env・鍵・トークン）を AI に読ませない・出させない・commit させないための設定を、3 つの段に分けて紹介します。どれも無料で、今日から自分の環境に入れられます。 設定の deny で、秘密のファイルとコマンドを止める 秘密の置き場を、作業フォルダの外にする commit の前に、キー漏れ検査を自動で流す 1 つだけでは抜...",
+    "fetched_at": "2026-12-17T01:42:17.139161+00:00",
+    "source_type": "rss",
+    "score": 3.1,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Code",
+        "level": "初級",
+        "definition": "AnthropicのClaudeが開発支援を行う機能で、ファイル読み書きやコマンド実行が可能なAI統合開発環境。"
+      },
+      {
+        "term": "環境変数",
+        "level": "初級",
+        "definition": "プログラムやコマンドが参照する設定値で、API鍵やデータベース接続情報などを管理するために使用される。"
+      },
+      {
+        "term": ".env",
+        "level": "中級",
+        "definition": "環境変数を記述するテキストファイル。APIキーやトークンなどの機密情報を保存するのに一般的に使用される。"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "セキュリティ",
+      ".env管理",
+      "秘密鍵保護",
+      "AI安全性"
+    ],
+    "summary_ja": "Claude Codeの使用時に.envファイルや秘密鍵が誤ってAIに読まれたり会話に残ったりするリスクを回避するための3段階の設定方法を紹介。ファイルアクセス制限、秘密情報の配置工夫、自動検査ツール導入を提案している。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "Web制作事業者",
+      "SaaS企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7fbfe78b4ab7",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-17T00:21:58+00:00",
+    "summary_raw": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "fetched_at": "2026-12-17T01:42:18.685088+00:00",
+    "source_type": "rss",
+    "score": 3.04,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI安全",
+        "level": "初級",
+        "definition": "AI技術が人間に危害を与えないよう、適切に設計・検証・運用されることを確保するプラクティス。"
+      },
+      {
+        "term": "宣誓供述書",
+        "level": "初級",
+        "definition": "法的効力を持つ書面での証言。法廷での使用を想定した正式な証拠。"
+      }
+    ],
+    "tags": [
+      "AI安全",
+      "OpenAI",
+      "Anthropic",
+      "規制",
+      "企業倫理",
+      "競争圧力"
+    ],
+    "summary_ja": "OpenAIとAnthropicの元研究者が宣誓供述書により、商業的圧力と競争によって両社のAI安全基準が緩和されたと主張。従業員の金銭的インセンティブが安全性よりも利益を優先させている可能性を指摘。",
+    "target_clients": [
+      "AI企業",
+      "コンサルティング会社",
+      "法務部門",
+      "投資家"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "740fd3215c2a",
+    "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-16T23:00:00+00:00",
+    "summary_raw": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+    "fetched_at": "2026-12-17T01:42:17.941608+00:00",
+    "source_type": "rss",
+    "score": 2.95,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Sentinel Envelope Plus",
+        "level": "中級",
+        "definition": "タレス社が提供するソフトウェア保護ソリューション。組み込みソフトウェアの解析や不正利用から保護し、ライセンス管理と収益化を実現する。"
+      }
+    ],
+    "tags": [
+      "製造業",
+      "ソフトウェアセキュリティ",
+      "AIセキュリティ",
+      "組み込みソフト",
+      "知的財産保護"
+    ],
+    "summary_ja": "AIの進化により製造業組み込みソフトウェアがセキュリティ脅威にさらされている。タレス社のセキュリティソリューション「Sentinel Envelope Plus」を活用した保護策と収益化戦略について専門家が解説。",
+    "target_clients": [
+      "機械製造",
+      "自動車部品",
+      "産業機械",
+      "電子機器メーカー",
+      "組み込みシステム開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "cde412459023",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-17T01:09:22+00:00",
+    "summary_raw": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "fetched_at": "2026-12-17T01:42:18.685049+00:00",
+    "source_type": "rss",
+    "score": 2.66,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示に基づいて自律的に複数のタスクを実行し、外部ツールと連携するAIシステム。"
+      },
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、動画などのコンテンツを自動生成するAI技術。"
+      }
+    ],
+    "tags": [
+      "Meta",
+      "Muse",
+      "画像生成",
+      "動画生成",
+      "AIエージェント",
+      "コンテンツ生成"
+    ],
+    "summary_ja": "MetaのMuseエージェントが画像・動画生成機能を追加し、Meta各プラットフォーム上での共有が可能に。ホリデーシーズンにAI生成コンテンツの増加が予想される。",
+    "target_clients": [
+      "ソーシャルメディア管理企業",
+      "コンテンツ制作会社",
+      "マーケティング代理店",
+      "eコマース企業",
+      "デジタルマーケティング事業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a45bd16b9c31",
+    "title": "Claude Codeのトークンの大掃除をしよう",
+    "url": "https://zenn.dev/unite_techblog/articles/40c67cd61d4325",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T00:00:10+00:00",
+    "summary_raw": "この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 17日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 それは突然起こりました 業務では主にClaudeを使用しているのですが、その使用量を表す輪っかが赤色になっていました 見てみると「5時間の上限 98%」という恐ろしい文字がありました 個人で実装する時は特に公開するものでもないものを作っていて、あまり中身を見るというよりとにかく作って直していくという形を取ってい...",
+    "fetched_at": "2026-12-17T01:42:17.139198+00:00",
+    "source_type": "rss",
+    "score": 2.45,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "トークン",
+        "level": "初級",
+        "definition": "言語モデルが処理するテキストの最小単位。LLMが理解・生成する際の基本的な計算単位で、入出力に対して消費される。"
+      },
+      {
+        "term": "Claude",
+        "level": "初級",
+        "definition": "Anthropicが開発した大規模言語モデル。テキスト生成、コード補助、データ分析など多様なタスクに対応。"
+      },
+      {
+        "term": "Claude Code",
+        "level": "中級",
+        "definition": "Claudeが実装したコード生成・実行補助機能。開発効率向上を目的とした統合ツール。"
+      }
+    ],
+    "tags": [
+      "Claude",
+      "トークン管理",
+      "コスト最適化",
+      "AIプログラミング",
+      "開発効率"
+    ],
+    "summary_ja": "Claude Codeのトークン上限に達した経験から、効率的なトークン管理とコスト最適化の実践的なテクニックを紹介。開発プロセスにおけるAI利用の最適化方法を提案。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "フリーランスエンジニア",
+      "教育機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  }
+]
