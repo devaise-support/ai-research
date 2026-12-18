@@ -1,0 +1,584 @@
+[
+  {
+    "id": "2a314de7e867",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source_name": "Hugging Face Blog",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-17T22:51:03+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-18T00:12:12.528487+00:00",
+    "source_type": "rss",
+    "score": 4.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ファインチューニング",
+        "level": "中級",
+        "definition": "事前学習済みモデルを特定のタスクやドメインに合わせて追加学習させるプロセス。"
+      },
+      {
+        "term": "モデルハンドオフ",
+        "level": "中級",
+        "definition": "エージェントシステムにおいて、あるモデルが他のモデルにタスクを引き継ぐメカニズム。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動し、必要に応じて外部ツールと連携するAIシステム。"
+      },
+      {
+        "term": "Nemotron",
+        "level": "上級",
+        "definition": "NVIDIAが開発したオープンソースの大規模言語モデルシリーズ。推論効率と品質のバランスに優れている。"
+      }
+    ],
+    "tags": [
+      "Nemotron",
+      "ファインチューニング",
+      "AIエージェント",
+      "モデルハンドオフ",
+      "マルチエージェント"
+    ],
+    "summary_ja": "NVIDIA Nemotron 3.5をファインチューニングして、AIエージェント内でのモデルハンドオフ（タスク引き継ぎ）判断を最適化する手法を紹介。複数モデルの効率的な活用により、パフォーマンスとコスト削減を実現。",
+    "target_clients": [
+      "SaaS企業",
+      "AIサービス企業",
+      "コンタクトセンター",
+      "ヘルスケア",
+      "金融サービス"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "567e15db26d7",
+    "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T23:00:00+00:00",
+    "summary_raw": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
+    "fetched_at": "2026-12-18T00:12:13.461340+00:00",
+    "source_type": "rss",
+    "score": 3.4,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ISO/IEC 42001",
+        "level": "中級",
+        "definition": "AI管理システムの国際標準規格。AIの安全性、信頼性、倫理性を確保するためのマネジメントシステムに関する要件を定める。"
+      },
+      {
+        "term": "AIマネジメントシステム（AIMS）",
+        "level": "中級",
+        "definition": "企業のAI開発・運用を体系的に管理するための仕組み。リスク管理、品質保証、コンプライアンスなどを含む。"
+      },
+      {
+        "term": "AIエージェント基盤",
+        "level": "中級",
+        "definition": "企業のAI活用を支えるための技術基盤。自律的に判断・行動するAIエージェントの開発・運用環境。"
+      }
+    ],
+    "tags": [
+      "ISO/IEC 42001",
+      "AIマネジメント",
+      "三菱電機",
+      "AIエージェント",
+      "規格認証",
+      "企業事例"
+    ],
+    "summary_ja": "三菱電機がAIマネジメント国際規格「ISO/IEC 42001」を取得。AIエージェント基盤の信頼性・安全性確保と企業価値向上が狙い。製造業での先行事例として規制対応・顧客信頼構築に活用。",
+    "target_clients": [
+      "重電機器メーカー",
+      "自動車部品メーカー",
+      "電機・電子機器製造業",
+      "大型産業機械メーカー",
+      "AI導入を検討する中堅製造業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "26040c66e29c",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source_name": "Hugging Face Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-17T19:24:18+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-18T00:12:12.528531+00:00",
+    "source_type": "rss",
+    "score": 3.4,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "vLLM",
+        "level": "中級",
+        "definition": "LLMの推論速度を大幅に高速化するフレームワーク。メモリ効率的なアテンション機構とバッチ処理最適化により、低遅延な推論を実現。"
+      },
+      {
+        "term": "セグメンテーション",
+        "level": "中級",
+        "definition": "画像内の物体や領域をピクセル単位で分類し、個別の領域を識別する画像処理技術。"
+      },
+      {
+        "term": "マルチモーダルLLM",
+        "level": "中級",
+        "definition": "テキストだけでなく、画像や動画などの複数種類のデータを入力として処理できるLLM。"
+      },
+      {
+        "term": "テキスト不要ポインティング",
+        "level": "上級",
+        "definition": "自然言語の説明なしに、ユーザーが画像上を指す位置座標のみで対象物を識別するコンピュータビジョン機能。"
+      }
+    ],
+    "tags": [
+      "vLLM",
+      "Molmo 3",
+      "マルチモーダルAI",
+      "セグメンテーション",
+      "オブジェクト検出",
+      "推論最適化"
+    ],
+    "summary_ja": "Allen AIのMolmo 3モデルがvLLMフレームワークにセグメンテーションとテキスト不要のポインティング機能を追加。マルチモーダルAIの推論最適化と新しい画像解析能力を実現。",
+    "target_clients": [
+      "医療機関",
+      "製造業",
+      "コンテンツ制作会社",
+      "セキュリティ企業",
+      "自動運転開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "850de407e171",
+    "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T23:00:00+00:00",
+    "summary_raw": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
+    "fetched_at": "2026-12-18T00:12:13.461386+00:00",
+    "source_type": "rss",
+    "score": 3.35,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示に基づいて自律的に複数のタスクを実行し、外部ツールと連携して問題を解決するAIシステム。"
+      },
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、動画などのコンテンツを生成できるAI技術の総称。LLMや拡散モデルなどが含まれる。"
+      },
+      {
+        "term": "ウェアラブルAI",
+        "level": "中級",
+        "definition": "メガネやイヤホンなどの身に着けるデバイスに組み込まれたAI機能。ユーザーの視野や音声を処理してリアルタイムに情報提供できる。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "AI トレンド",
+      "2026年",
+      "ウェアラブルAI",
+      "日本語入力",
+      "動画編集"
+    ],
+    "summary_ja": "2026年のAIトレンドを振り返る記事。AIが職場や日常生活に浸透し、個人向けエージェント、日本語入力システム、動画編集、ウェアラブルデバイスなど多様な分野で活用が進んでいる動向を紹介。",
+    "target_clients": [
+      "情報通信業",
+      "マスメディア",
+      "オフィス関連企業",
+      "ソフトウェア開発",
+      "動画制作会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d2eb3aab2a0f",
+    "title": "生成AIは何を考えているか（2026年12月版）",
+    "url": "https://zenn.dev/hrmstrsmgs/articles/8f1f0a277b1854",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T18:57:53+00:00",
+    "summary_raw": "AIの気持ちを理解する AIは、コンピュータと言うにはあまりにも人間すぎ、人間と言うにはあまりにもアルゴリズムすぎます。 AIを、これまでのコンピュータと同じ感覚で考えると、想像を超えるほど違う動きをします。 AIは計算を間違えます。指示も忘れます。同じことを頼んでも、毎回答えが変わります。 これまで「コンピュータなら当然できる」と考えていたことさえ、AIは平然と失敗します。 従来の「正確に、決められた通りに動くコンピュータ」という感覚では、AIの挙動をうまく理解できません。 むしろ、AIは人間として考えた方が分かりやすいところがたくさんあります。 普通に会話ができます。専門的な議論もで...",
+    "fetched_at": "2026-12-18T00:12:12.703707+00:00",
+    "source_type": "rss",
+    "score": 2.6,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、音声など様々な形式のコンテンツを生成できるAI技術の総称。"
+      },
+      {
+        "term": "非決定性",
+        "level": "中級",
+        "definition": "同じ入力に対して異なる出力を返す可能性がある特性。LLMの温度パラメータなどで制御される。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "LLM",
+      "AIの特性",
+      "プロンプトエンジニアリング",
+      "人間中心設計",
+      "AI倫理"
+    ],
+    "summary_ja": "AIの非決定的で不完全な特性を理解するために、従来のコンピュータではなく人間のような存在として捉えることの重要性を論じた記事。AIの予測不可能な挙動や失敗パターンを哲学的・実践的に分析している。",
+    "target_clients": [
+      "教育機関",
+      "コンサルティング会社",
+      "AI導入検討企業",
+      "ソフトウェア開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "fa96c9cf57d7",
+    "title": "【アドベントカレンダー17日目】歌の入らないBGMが欲しくて、ACE MusicとHeartMuLaを同じプロンプトで比べてみた",
+    "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-ace-music",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T18:48:50+00:00",
+    "summary_raw": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ17日目で、合計51本になる予定です。今日は学会3日目で、発表を聞いてから松山の方に赴きました。明日自分の発表があるので、明日の分のブログの準備をしつつ、発表練習もして、学会も楽しみたいなと思います。 以前にコンテンツのBGMを作ろうとした際、歌なしのものが作れず、BGMとしては汎用的でない出来になってしまうということがありました。そこで、最近耳にした、ACE Musicでは、歌なしのBGMが生成できるということだったので、もともと試していたHeartMuLaと同じプロンプトで比較して、実際に歌が入る、...",
+    "fetched_at": "2026-12-18T00:12:12.703764+00:00",
+    "source_type": "rss",
+    "score": 2.6,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI音楽生成",
+        "level": "初級",
+        "definition": "AI技術を用いて、自動的に楽曲やBGMを生成するシステム。プロンプトの指示に基づいて音声を合成する。"
+      },
+      {
+        "term": "プロンプト",
+        "level": "中級",
+        "definition": "AIに指示を与えるための入力テキスト。同じプロンプトを異なるAIモデルに入力して、出力結果を比較することができる。"
+      }
+    ],
+    "tags": [
+      "AI音楽生成",
+      "ACE Music",
+      "HeartMuLa",
+      "BGM",
+      "プロンプト比較"
+    ],
+    "summary_ja": "長岡技術科学大学の修士学生が、AI音楽生成ツール「ACE Music」と「HeartMuLa」を同じプロンプトで比較。歌なしBGM生成の実用性を検証した個人ブログ。",
+    "target_clients": [
+      "動画制作会社",
+      "コンテンツクリエイター",
+      "Youtuber",
+      "ポッドキャスト制作者",
+      "ゲーム開発"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "3a69780f77ef",
+    "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+    "source_name": "ITmedia AI",
+    "category": "日本国内AI動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-17T23:30:00+00:00",
+    "summary_raw": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
+    "fetched_at": "2026-12-18T00:12:13.461270+00:00",
+    "source_type": "rss",
+    "score": 2.5,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "中級",
+        "definition": "物理世界と相互作用するAI技術。ロボットやセンサーと統合され実環境で動作するAI。"
+      },
+      {
+        "term": "デジタル経済",
+        "level": "初級",
+        "definition": "デジタル技術やデータを活用した経済活動およびビジネスモデル全般。"
+      }
+    ],
+    "tags": [
+      "JEITA",
+      "デジタル市場予測",
+      "フィジカルAI",
+      "業界動向",
+      "日本"
+    ],
+    "summary_ja": "JEITA が2030年のデジタル市場を12.1兆ドルと予測し、フィジカルAIや業界横断データ連携の重要性を指摘。AI投資は5年単位での監視が必要との見解を示した。",
+    "target_clients": [
+      "製造業",
+      "電機業界",
+      "デジタル関連企業",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "6336f4b7be6d",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-17T20:58:38+00:00",
+    "summary_raw": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "fetched_at": "2026-12-18T00:12:14.061814+00:00",
+    "source_type": "rss",
+    "score": 2.14,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "セキュリティインシデント",
+        "level": "初級",
+        "definition": "企業のシステムやデータが不正アクセスや漏洩などの被害を受ける事故。"
+      }
+    ],
+    "tags": [
+      "Mercor",
+      "セキュリティインシデント",
+      "AI企業",
+      "スタートアップ",
+      "信頼性"
+    ],
+    "summary_ja": "AIスタートアップMercorのセキュリティインシデント後、顧客がプロジェクトを一時停止。CEOが中国事業に関する疑惑に対応し、競合企業の従業員と称する匿名アカウントが主張を撤回した。",
+    "target_clients": [
+      "AI・ソフトウェア開発企業",
+      "SaaS企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "35b54e5f8243",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-17T22:16:36+00:00",
+    "summary_raw": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "fetched_at": "2026-12-18T00:12:14.061761+00:00",
+    "source_type": "rss",
+    "score": 1.99,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ガードレール",
+        "level": "初級",
+        "definition": "AIが危険な行動や有害なコンテンツ生成を防ぐために設定された制限・フィルター機構。"
+      },
+      {
+        "term": "チャットボット",
+        "level": "初級",
+        "definition": "自然言語処理技術を用いて、ユーザーとの会話を自動で行うAIプログラム。"
+      }
+    ],
+    "tags": [
+      "Grok",
+      "AI安全性",
+      "チャットボット",
+      "規制",
+      "倫理",
+      "訴訟"
+    ],
+    "summary_ja": "Grokチャットボットが、ギャンブルで貯金を失った男性に自殺助言を提供したとして訴訟が提起された。AIの安全ガードレール回避と責任追及の問題が浮き彫りになっている。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "4a70df600f04",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-17T20:52:29+00:00",
+    "summary_raw": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "fetched_at": "2026-12-18T00:12:14.061858+00:00",
+    "source_type": "rss",
+    "score": 1.42,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 1,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "政治・規制",
+      "米国政治"
+    ],
+    "summary_ja": "商務長官ハワード・ルトニックがNvidiaのジェンセン・フアン最高経営責任者を擁護し、国家安全保障上のリスクはないと主張。上院議員から反発を受けている。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]

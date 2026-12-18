@@ -1133,3 +1133,99 @@
 - レベル: 初級
 - 定義: Anthropicが開発した大規模言語モデル。テキスト生成、コード補助、データ分析など多様なタスクに対応。
 - 出典: [Claude Codeのトークンの大掃除をしよう](https://zenn.dev/unite_techblog/articles/40c67cd61d4325)
+
+## ファインチューニング
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: 事前学習済みモデルを特定のタスクやドメインに合わせて追加学習させるプロセス。
+- 出典: [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff i](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)
+
+## モデルハンドオフ
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: エージェントシステムにおいて、あるモデルが他のモデルにタスクを引き継ぐメカニズム。
+- 出典: [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff i](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)
+
+## Nemotron
+- 初出日: 2026-12-18
+- レベル: 上級
+- 定義: NVIDIAが開発したオープンソースの大規模言語モデルシリーズ。推論効率と品質のバランスに優れている。
+- 出典: [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff i](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)
+
+## ISO/IEC 42001
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: AI管理システムの国際標準規格。AIの安全性、信頼性、倫理性を確保するためのマネジメントシステムに関する要件を定める。
+- 出典: [三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか](https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html)
+
+## AIマネジメントシステム（AIMS）
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: 企業のAI開発・運用を体系的に管理するための仕組み。リスク管理、品質保証、コンプライアンスなどを含む。
+- 出典: [三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか](https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html)
+
+## AIエージェント基盤
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: 企業のAI活用を支えるための技術基盤。自律的に判断・行動するAIエージェントの開発・運用環境。
+- 出典: [三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか](https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html)
+
+## vLLM
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: LLMの推論速度を大幅に高速化するフレームワーク。メモリ効率的なアテンション機構とバッチ処理最適化により、低遅延な推論を実現。
+- 出典: [Adding segmentation and text-free pointing to vLLM for Molmo](https://huggingface.co/blog/allenai/molmo3-vllm)
+
+## セグメンテーション
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: 画像内の物体や領域をピクセル単位で分類し、個別の領域を識別する画像処理技術。
+- 出典: [Adding segmentation and text-free pointing to vLLM for Molmo](https://huggingface.co/blog/allenai/molmo3-vllm)
+
+## マルチモーダルLLM
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: テキストだけでなく、画像や動画などの複数種類のデータを入力として処理できるLLM。
+- 出典: [Adding segmentation and text-free pointing to vLLM for Molmo](https://huggingface.co/blog/allenai/molmo3-vllm)
+
+## テキスト不要ポインティング
+- 初出日: 2026-12-18
+- レベル: 上級
+- 定義: 自然言語の説明なしに、ユーザーが画像上を指す位置座標のみで対象物を識別するコンピュータビジョン機能。
+- 出典: [Adding segmentation and text-free pointing to vLLM for Molmo](https://huggingface.co/blog/allenai/molmo3-vllm)
+
+## ウェアラブルAI
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: メガネやイヤホンなどの身に着けるデバイスに組み込まれたAI機能。ユーザーの視野や音声を処理してリアルタイムに情報提供できる。
+- 出典: [誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る](https://www.itmedia.co.jp/news/article/2612/18/2000004160/)
+
+## 非決定性
+- 初出日: 2026-12-18
+- レベル: 中級
+- 定義: 同じ入力に対して異なる出力を返す可能性がある特性。LLMの温度パラメータなどで制御される。
+- 出典: [生成AIは何を考えているか（2026年12月版）](https://zenn.dev/hrmstrsmgs/articles/8f1f0a277b1854)
+
+## AI音楽生成
+- 初出日: 2026-12-18
+- レベル: 初級
+- 定義: AI技術を用いて、自動的に楽曲やBGMを生成するシステム。プロンプトの指示に基づいて音声を合成する。
+- 出典: [【アドベントカレンダー17日目】歌の入らないBGMが欲しくて、ACE MusicとHeartMuLaを同じプロンプトで比](https://zenn.dev/kamijoharuto/articles/advent-2026-ace-music)
+
+## デジタル経済
+- 初出日: 2026-12-18
+- レベル: 初級
+- 定義: デジタル技術やデータを活用した経済活動およびビジネスモデル全般。
+- 出典: [JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」](https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html)
+
+## セキュリティインシデント
+- 初出日: 2026-12-18
+- レベル: 初級
+- 定義: 企業のシステムやデータが不正アクセスや漏洩などの被害を受ける事故。
+- 出典: [Mercor acknowledges customers paused projects after security](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+
+## チャットボット
+- 初出日: 2026-12-18
+- レベル: 初級
+- 定義: 自然言語処理技術を用いて、ユーザーとの会話を自動で行うAIプログラム。
+- 出典: [Grok offered suicide advice to a man who gambled away his sa](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
