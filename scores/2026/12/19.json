@@ -1,64 +1,58 @@
 [
   {
-    "id": "88243b2551bd",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "source_name": "OpenAI Blog",
-    "category": "ツール・サービス",
-    "is_primary_source": true,
-    "language": "en",
-    "published_at": "2026-12-18T08:00:00+00:00",
-    "summary_raw": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "fetched_at": "2026-12-19T00:06:09.324611+00:00",
+    "id": "90be8754af15",
+    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "source_name": "ITmedia AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-19T23:17:45+00:00",
+    "summary_raw": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+    "fetched_at": "2026-12-19T23:43:49.544614+00:00",
     "source_type": "rss",
-    "score": 5.0,
+    "score": 3.8,
     "score_details": {
       "importance": 5,
-      "novelty": 5,
-      "business_value": 4,
-      "learning_value": 5,
-      "primary_source_score": 5
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 3
     },
     "is_weekly_candidate": true,
-    "is_monthly_candidate": true,
-    "is_content_candidate": true,
-    "is_x_post_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "Intelligent UI",
+        "term": "内部動作解明（インタープリタビリティ）",
+        "level": "上級",
+        "definition": "AIモデルの推論プロセスや意思決定メカニズムを人間が理解・検証できるようにする技術分野。"
+      },
+      {
+        "term": "AIリスク評価",
         "level": "中級",
-        "definition": "AIが動的に生成・最適化するユーザーインターフェース。ユーザーの入力に応じてリアルタイムで表示内容を調整する技術。"
+        "definition": "AI システムが引き起こす可能性がある危害や予期しない行動を事前に検出・評価するプロセス。"
       },
       {
-        "term": "サーバーサイドコンパイラ",
-        "level": "上級",
-        "definition": "LLMの出力をUIコンポーネントに変換するサーバー側の処理エンジン。構造化データへの最適化を実現する。"
-      },
-      {
-        "term": "クライアントランタイム",
-        "level": "上級",
-        "definition": "クライアント側でUIコンポーネントを実行・レンダリングするための実行環境。プラットフォーム固有の最適化を行う。"
-      },
-      {
-        "term": "プラットフォームネイティブレンダラー",
-        "level": "上級",
-        "definition": "iOS、Android、Webなど各プラットフォームに最適化されたUI描画エンジン。ネイティブ体験を提供する。"
+        "term": "METR",
+        "level": "中級",
+        "definition": "Model Evaluation and Threat Research。AI モデルの能力と潜在的な危険性を独立的に評価する非営利組織。"
       }
     ],
     "tags": [
-      "Intelligent UI",
-      "ChatGPT",
-      "レスポンス形式",
-      "サーバーサイドコンパイラ",
-      "クライアントランタイム",
-      "UI rendering"
+      "AI安全性",
+      "DeepMind",
+      "AIリスク",
+      "ニール・ナンダ",
+      "METR",
+      "AI倫理"
     ],
-    "summary_ja": "OpenAIがChatGPTに実装したIntelligent UIの技術的構成を解説。新しいレスポンス形式、サーバーサイドコンパイラ、クライアントランタイム、プラットフォームネイティブレンダラーを活用して構築された技術的アーキテクチャについて紹介している。",
+    "summary_ja": "Google DeepMindのAI安全性研究責任者ニール・ナンダ氏が退社を発表。AIの高度化に安全性研究が追い付かない状況を警告し、業界全体の開発ペース減速を訴える。今後はAIリスク評価機関METRに参加予定。",
     "target_clients": [
-      "SaaS企業",
-      "ソフトウェア開発会社",
-      "コンテンツ配信プラットフォーム",
-      "エンタープライズアプリケーション開発企業"
+      "AI企業",
+      "研究機関",
+      "コンサルティング企業"
     ],
     "content_potential": {
       "blog": true,
@@ -68,125 +62,122 @@
     }
   },
   {
-    "id": "59a3bc9939b0",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "source_name": "OpenAI Blog",
-    "category": "LLM・基盤モデル",
+    "id": "890937b7fe01",
+    "title": "開発開始から72時間で新サービスのbetaをリリース — Tessvia誕生の記録",
+    "url": "https://zenn.dev/chooser/articles/tess-006-product-story",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
     "is_primary_source": true,
-    "language": "en",
-    "published_at": "2026-12-18T08:00:00+00:00",
-    "summary_raw": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "fetched_at": "2026-12-19T00:06:09.324641+00:00",
+    "language": "ja",
+    "published_at": "2026-12-19T20:24:37+00:00",
+    "summary_raw": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 この記事は、Tessvia（テスビア）という製品の名前が生まれた、最初の3日間の記録です。Tessvia が何をするサービスかは、シリーズの入口記事「Tessviaとは何か」で説明しています。ここでは、その Tessvia の最初の版がどう生まれたか——仕様を一括で渡してから、72時間で動くbetaと製品名にたどり着いた3日間——を書きます。...",
+    "fetched_at": "2026-12-19T23:43:48.927567+00:00",
     "source_type": "rss",
-    "score": 5.0,
+    "score": 3.8,
     "score_details": {
-      "importance": 5,
-      "novelty": 5,
+      "importance": 3,
+      "novelty": 4,
       "business_value": 4,
       "learning_value": 4,
       "primary_source_score": 5
     },
     "is_weekly_candidate": true,
-    "is_monthly_candidate": true,
-    "is_content_candidate": true,
-    "is_x_post_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "全二重ビデオ",
-        "level": "中級",
-        "definition": "Full-duplex videoの日本語表記。ユーザーとAIが同時にビデオと音声でやり取りでき、相互にリアルタイムで対応できる通信方式。"
-      },
-      {
-        "term": "マルチモーダル",
-        "level": "中級",
-        "definition": "複数の入力形式（テキスト、音声、画像、ビデオなど）を同時に処理できるAIの能力。"
-      },
-      {
-        "term": "LLM",
+        "term": "AI社員",
         "level": "初級",
-        "definition": "Large Language Model。大規模な言語モデルで、テキストの生成と理解を行うAI。"
+        "definition": "LLMやAIエージェントを企業内の従業員のように活用し、業務を自動実行させるシステムやキャラクター。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のために自律的に行動計画を立て、外部ツール・API等を組み合わせて実行するAIシステム。"
+      },
+      {
+        "term": "自動開発",
+        "level": "中級",
+        "definition": "仕様書や要件を入力するだけで、AIが自動的にコード生成からテスト、デプロイまで行うソフトウェア開発プロセス。"
       }
     ],
     "tags": [
-      "GPT-Live",
-      "全二重ビデオ",
-      "マルチモーダル",
-      "ChatGPT",
-      "リアルタイム処理",
-      "API"
+      "AI社員",
+      "自動開発",
+      "業務自動化",
+      "LLM活用",
+      "スタートアップ",
+      "Tessvia"
     ],
-    "summary_ja": "GPT-Live-1.2がChatGPTとOpenAI APIに全二重ビデオ機能を導入。ユーザーが共有する映像をリアルタイムで認識しながら、音声で応答できる新機能。",
+    "summary_ja": "EarthLink Network Co., Ltd.の上原正吉が、AI社員を活用した業務自動化システムで、72時間という短期間でTessviaというサービスのbetaをリリースした開発プロセスを詳細に記録。AIによる自動開発と人の介入を最小化した運用ノウハウを公開。",
     "target_clients": [
-      "教育機関",
-      "カスタマーサポート",
-      "オンライン診療",
-      "バーチャルアシスタント企業",
-      "ライブ配信プラットフォーム",
-      "遠隔講演・研修企業"
+      "スタートアップ",
+      "SaaS企業",
+      "ソフトウェア開発会社",
+      "業務自動化サービス企業",
+      "コンサルティング会社"
     ],
     "content_potential": {
       "blog": true,
-      "instagram": true,
+      "instagram": false,
       "youtube": true,
       "client_report": true
     }
   },
   {
-    "id": "88f5bfc0a828",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "id": "5bd559d36208",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "source_name": "OpenAI Blog",
-    "category": "論文・研究",
+    "category": "ビジネス活用事例",
     "is_primary_source": true,
     "language": "en",
-    "published_at": "2026-12-18T11:30:00+00:00",
-    "summary_raw": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "fetched_at": "2026-12-19T00:06:09.324555+00:00",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary_raw": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "fetched_at": "2026-12-19T23:43:48.484041+00:00",
     "source_type": "rss",
-    "score": 4.44,
+    "score": 3.78,
     "score_details": {
-      "importance": 4,
-      "novelty": 4,
-      "business_value": 2,
-      "learning_value": 4,
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
       "primary_source_score": 5
     },
     "is_weekly_candidate": true,
-    "is_monthly_candidate": true,
-    "is_content_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "AIエージェント",
-        "level": "中級",
-        "definition": "自律的に判断し行動するAIシステム。外部環境と相互作用しながら目標達成に向けて意思決定を行う。"
+        "term": "ChatGPT",
+        "level": "初級",
+        "definition": "OpenAIが開発した大規模言語モデルベースの対話型AI。自然言語の質問に対して人間らしい回答を生成できる。"
       },
       {
         "term": "Codex",
         "level": "中級",
-        "definition": "OpenAIが開発したコード生成特化の大規模言語モデル。プログラミング関連タスクに最適化されている。"
-      },
-      {
-        "term": "人間監視（Human Oversight）",
-        "level": "初級",
-        "definition": "AIシステムの意思決定や行動を人間が確認・制御する過程。AIの信頼性と安全性を確保するための重要な機構。"
+        "definition": "OpenAIのコード生成AI。自然言語の説明からプログラムコードを自動生成し、ソフトウェア開発を支援するツール。"
       }
     ],
     "tags": [
-      "AI oversight",
-      "human supervision",
+      "ChatGPT",
+      "AI活用事例",
+      "自動化",
+      "金融業",
       "Codex",
-      "AI governance",
-      "エージェント監視",
-      "AI研究"
+      "ウェルスマネジメント",
+      "ビジネス効率化"
     ],
-    "summary_ja": "OpenAIが、AI研究におけるCodexの実験設計決定と研究者による検出率を追跡し、人間による監視の有効性を測定する研究を発表。AIエージェントの透明性と制御可能性を評価する重要な取り組み。",
+    "summary_ja": "Abundance Wealth Counselorsが、ChatGPTとCodexを活用して書類作業の自動化、カスタムツールの構築、問題の早期発見を実現。金融サービス業におけるAI導入の実践的活用事例。",
     "target_clients": [
-      "AI研究機関",
-      "大学",
-      "企業R&D部門",
-      "AIコンサルティング企業"
+      "ファイナンシャルアドバイザー",
+      "会計事務所",
+      "保険代理店",
+      "不動産仲介業",
+      "税理士事務所",
+      "コンサルティング企業"
     ],
     "content_potential": {
       "blog": true,
@@ -196,24 +187,24 @@
     }
   },
   {
-    "id": "0f4d3dcaa281",
-    "title": "マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー",
-    "url": "https://zenn.dev/kurotoppo/articles/11366372f24f6c",
-    "source_name": "Zenn AI トピック",
-    "category": "AIエージェント",
+    "id": "d0cdac8e0983",
+    "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
     "is_primary_source": false,
     "language": "ja",
-    "published_at": "2026-12-18T11:34:12+00:00",
-    "summary_raw": "複数のAIに制作を分担させると、制作者には別の仕事が生まれます。各担当の報告を読み、前回の決定を思い出し、別の担当に説明し、成果物が意図に合っているか確認する仕事です。個々の工程を自動化しても、制作者がすべての工程の事情を覚えておく必要があれば、制作全体の負担は残ります。 私がAIに任せたいのは、制作者が作品を見たり聴いたりして判断できる状態を作り、その判断を次の制作に引き継ぐことです。 この記事では、私が「円卓」と呼んでいる複数AIによる創作環境を例に、制作中の問題を週次で調査し、AIの行動を変える原則に落とし込む方法を紹介します。後半には、週次レビューと日常の制作に使う二つのテンプレ...",
-    "fetched_at": "2026-12-19T00:06:09.715789+00:00",
+    "published_at": "2026-12-19T09:13:57+00:00",
+    "summary_raw": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+    "fetched_at": "2026-12-19T23:43:49.544687+00:00",
     "source_type": "rss",
-    "score": 3.5,
+    "score": 3.65,
     "score_details": {
-      "importance": 3,
+      "importance": 4,
       "novelty": 4,
-      "business_value": 3,
-      "learning_value": 4,
-      "primary_source_score": 4
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
     },
     "is_weekly_candidate": true,
     "is_monthly_candidate": false,
@@ -221,163 +212,36 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "マルチエージェント",
+        "term": "全二重音声",
         "level": "中級",
-        "definition": "複数の独立したAIエージェントが協調して問題解決や創作タスクを実行するシステム。各エージェントが異なる役割を担当する。"
+        "definition": "送信と受信を同時に行う双方向音声通信。リアルタイムで聞きながら話すことができる技術。"
       },
       {
-        "term": "AIエージェント",
-        "level": "中級",
-        "definition": "目標達成のために自律的に判断・行動するAI。外部ツールやAPIとの連携や複数ステップのタスク実行が可能。"
-      },
-      {
-        "term": "プロンプトエンジニアリング",
-        "level": "中級",
-        "definition": "AIに適切な指示を与え、期待する出力を引き出すための技術。指示文の設計・最適化プロセス。"
-      }
-    ],
-    "tags": [
-      "マルチエージェント",
-      "AIエージェント",
-      "創作自動化",
-      "認知負荷",
-      "プロンプトエンジニアリング",
-      "ワークフロー設計"
-    ],
-    "summary_ja": "複数のAIエージェントに制作タスクを分担させる際の認知負荷軽減方法を提案。制作者の判断を中心に、週次レビューで制作プロセスを改善し、AIの行動原則を更新する実践的なアプローチを紹介している。",
-    "target_clients": [
-      "クリエイティブ制作会社",
-      "デジタルコンテンツ制作",
-      "デザイン事務所",
-      "動画制作会社",
-      "ゲーム開発"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": true,
-      "client_report": true
-    }
-  },
-  {
-    "id": "27218514c126",
-    "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-    "source_name": "ITmedia AI",
-    "category": "LLM・基盤モデル",
-    "is_primary_source": false,
-    "language": "ja",
-    "published_at": "2026-12-18T22:33:36+00:00",
-    "summary_raw": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-    "fetched_at": "2026-12-19T00:06:10.518963+00:00",
-    "source_type": "rss",
-    "score": 3.4,
-    "score_details": {
-      "importance": 4,
-      "novelty": 3,
-      "business_value": 4,
-      "learning_value": 3,
-      "primary_source_score": 2
-    },
-    "is_weekly_candidate": false,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "トークン",
-        "level": "中級",
-        "definition": "LLMの入出力単位。テキストを小さな単位に分割したもので、処理と課金の基準となる。"
-      },
-      {
-        "term": "並列エージェント処理",
+        "term": "マルチモーダル",
         "level": "上級",
-        "definition": "複数のAIエージェントが同時に異なるタスクを実行する処理方式。効率化と高速化を実現する。"
+        "definition": "テキスト、音声、画像など複数の異なる入出力形式を同時に処理するAIモデルの性質。"
       },
       {
-        "term": "LLM",
-        "level": "中級",
-        "definition": "Large Language Model。大量のテキストを学習し自然言語の生成・理解を行うAIモデル。"
-      }
-    ],
-    "tags": [
-      "Gemini Helium",
-      "Google",
-      "LLM",
-      "コスト効率",
-      "エージェント",
-      "生成AI"
-    ],
-    "summary_ja": "GoogleはGemini 4 Hydrogenの後継として「Gemini Helium」を発表。高速・低コスト化を実現し、複雑なタスクと並列エージェント処理に対応。入出力料金は据え置きで無料版Geminiアプリにも提供される。",
-    "target_clients": [
-      "SaaS企業",
-      "コンタクトセンター",
-      "金融機関",
-      "データ分析企業",
-      "マーケティングエージェンシー"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": true,
-      "client_report": true
-    }
-  },
-  {
-    "id": "5474fa044301",
-    "title": "AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技",
-    "url": "https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142",
-    "source_name": "Zenn AI トピック",
-    "category": "ツール・サービス",
-    "is_primary_source": false,
-    "language": "ja",
-    "published_at": "2026-12-18T12:07:02+00:00",
-    "summary_raw": "AIチャットを使っていると、こんな経験がありませんか。 前の会話で決めた前提を、新しい会話ではまた最初から説明することになる 長い会話の途中から、最初のほうの指示が効かなくなってくる 同じプロジェクトの話なのに、会話を変えるたびに条件を言い直している これはAIが不真面目だからではなく、仕組み上の性質です。多くのAIチャットは、会話が変われば前の会話を持ち越さず、長い会話でも参照できる範囲には限りがあります。メモリ機能を持つサービスも増えてきましたが、何を覚えているかはサービス任せで、自分ではコントロールしにくいのが実情です。 そこで効くのが、発想の転換です。AIに覚えさせようとするので...",
-    "fetched_at": "2026-12-19T00:06:09.715726+00:00",
-    "source_type": "rss",
-    "score": 3.0,
-    "score_details": {
-      "importance": 3,
-      "novelty": 2,
-      "business_value": 4,
-      "learning_value": 4,
-      "primary_source_score": 2
-    },
-    "is_weekly_candidate": false,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "コンテキストウィンドウ",
-        "level": "中級",
-        "definition": "LLMが一度に参照できるテキストの最大長。これを超えると過去の会話内容が利用できなくなる制限。"
-      },
-      {
-        "term": "メモリ機能",
+        "term": "API",
         "level": "初級",
-        "definition": "AIサービスがユーザーの過去の会話や設定を記憶し、新しい会話で活用できる機能。"
-      },
-      {
-        "term": "プロンプト",
-        "level": "中級",
-        "definition": "ユーザーがAIに入力する指示や質問文。結果の質を左右する重要な要素。"
+        "definition": "Application Programming Interface。外部アプリケーションがサービスやデータにアクセスするための接続規格。"
       }
     ],
     "tags": [
-      "AIメモリ",
-      "プロンプトエンジニアリング",
-      "コンテキストウィンドウ",
-      "ChatGPT活用",
-      "生産性向上"
+      "GPT-Live-1.2",
+      "全二重音声",
+      "マルチモーダルAI",
+      "ChatGPT",
+      "リアルタイム映像認識",
+      "音声AI"
     ],
-    "summary_ja": "AIチャットは会話ごとにコンテキストをリセットされる制限があるため、メモ・プロンプト保存・ファイル参照など3つの実用的なワークアラウンドを紹介。ユーザーがAIのメモリ限界を補う工夫の重要性を解説。",
+    "summary_ja": "OpenAIが全二重音声とリアルタイム映像認識を同時処理する「GPT-Live-1.2」を発表。ChatGPT有料プランで提供開始され、iOS/Android版でカメラ映像を共有しながら自然な会話が可能になる。",
     "target_clients": [
-      "コンサルタント",
-      "マーケティング担当者",
-      "ライター",
-      "デザイナー",
-      "エンジニア"
+      "カスタマーサポート",
+      "オンライン教育",
+      "遠隔医療",
+      "営業支援",
+      "翻訳・通訳サービス"
     ],
     "content_potential": {
       "blog": true,
@@ -387,24 +251,84 @@
     }
   },
   {
-    "id": "d28fc1877bc1",
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "id": "89e5ed66400d",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "source_name": "TechCrunch AI",
     "category": "ニュース・動向",
     "is_primary_source": false,
     "language": "en",
-    "published_at": "2026-12-18T23:43:27+00:00",
-    "summary_raw": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "fetched_at": "2026-12-19T00:06:10.910843+00:00",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "summary_raw": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "fetched_at": "2026-12-19T23:43:49.945180+00:00",
     "source_type": "rss",
-    "score": 2.9,
+    "score": 3.56,
     "score_details": {
       "importance": 4,
-      "novelty": 2,
-      "business_value": 3,
+      "novelty": 4,
+      "business_value": 4,
       "learning_value": 3,
       "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "マルチモーダル",
+        "level": "中級",
+        "definition": "テキスト、画像、音声など複数の形式の入力を処理できるAIモデルの特性。"
+      },
+      {
+        "term": "ビジョンAI",
+        "level": "中級",
+        "definition": "画像や動画を認識・分析する人工知能技術。コンピュータビジョンとも呼ばれる。"
+      }
+    ],
+    "tags": [
+      "ChatGPT",
+      "ライブビデオ",
+      "マルチモーダルAI",
+      "OpenAI",
+      "視覚認識"
+    ],
+    "summary_ja": "ChatGPTにライブビデオチャット機能が追加され、ユーザーはスマートフォンカメラで周囲の様子を映してAIの回答を得られるようになった。",
+    "target_clients": [
+      "教育機関",
+      "カスタマーサポート",
+      "建築・不動産",
+      "物流・倉庫管理",
+      "医療機関",
+      "観光ガイド",
+      "修理サービス"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a3d1ad04d836",
+    "title": "AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方",
+    "url": "https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38",
+    "source_name": "Zenn AI トピック",
+    "category": "論文・研究",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-19T20:43:18+00:00",
+    "summary_raw": "2026年12月20日時点の情報です。GitHub の anthropics/rattle の文書（README・ガイド・脅威モデル・AnTT の設計文書など）、公開から数日のあいだに出た解説記事・ブログ・Hacker News のスレッド、Rust の公式ブログと Cargo の文書を読んで書きました。Rattle は研究用のプレビューなので、中身が変わることがあります。 Rust は、AI がよく書く言語として名前が挙がる一方で、ビルドするとディスクをよく使う言語だとも言われます。そこへ Anthropic が、「Rust に似た、AI のための言語」として Rattle を公開しま...",
+    "fetched_at": "2026-12-19T23:43:48.927533+00:00",
+    "source_type": "rss",
+    "score": 3.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
     },
     "is_weekly_candidate": false,
     "is_monthly_candidate": false,
@@ -412,29 +336,85 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "AI security",
-        "level": "初級",
-        "definition": "AI技術の発展に伴うセキュリティリスクや脅威を管理し対策すること。"
+        "term": "Rattle",
+        "level": "上級",
+        "definition": "Anthropicが開発したAI向けのプログラミング言語。Rustに似た構文を持ちながら、AIが効率的に利用できるよう設計されている。"
       },
       {
-        "term": "cybersecurity",
-        "level": "初級",
-        "definition": "コンピュータシステムやネットワークを不正アクセスやデータ侵害から保護する技術と対策。"
+        "term": "Rust",
+        "level": "中級",
+        "definition": "メモリ安全性とパフォーマンスを重視したシステムプログラミング言語。AIコード生成でよく用いられる。"
       }
     ],
     "tags": [
-      "AI security",
-      "サイバーセキュリティ",
-      "AI risk",
-      "投資家視点",
-      "a16z"
+      "Rattle",
+      "Rust",
+      "プログラミング言語",
+      "Anthropic",
+      "AI開発"
     ],
-    "summary_ja": "a16zの著名AIインベスターMartin Casadoが、AI時代のサイバーセキュリティについて楽観的な見方を示し、AI関連の脅威の中でもセキュリティは過度に懸念される必要がないと主張している。",
+    "summary_ja": "AnthropicがAI向けの新言語「Rattle」を公開。Rustに似た設計でディスク使用量を削減することを目指す。GitHubの公式文書やHacker Newsの議論を基に、RattleとRustの関係性を解説。",
     "target_clients": [
-      "IT企業",
-      "金融機関",
-      "SaaS企業",
-      "スタートアップ"
+      "ソフトウェア開発企業",
+      "AI研究機関",
+      "データセンター運営企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "e08fd423f7a0",
+    "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-19T22:32:15+00:00",
+    "summary_raw": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+    "fetched_at": "2026-12-19T23:43:49.544660+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "事前学習",
+        "level": "中級",
+        "definition": "LLMが大規模なテキストデータから言語パターンを学習する初期段階。モデルの基礎能力を決める重要なプロセス。"
+      },
+      {
+        "term": "Claude Opus",
+        "level": "初級",
+        "definition": "Anthropicが開発する大規模言語モデルClaudeの次期バージョン。高い推論能力を持つフラグシップモデル。"
+      }
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude Opus",
+      "LLM研究",
+      "安全対策",
+      "競争規制",
+      "AI規制"
+    ],
+    "summary_ja": "AnthropicがClaudeの次期バージョンで事前学習研究を制限し、公開モデルの開発能力を抑制すると発表。安全性が理由だが、競争阻害につながると批判を集めている。",
+    "target_clients": [
+      "AI開発企業",
+      "大学・研究機関",
+      "AI規制当局"
     ],
     "content_potential": {
       "blog": true,
@@ -444,16 +424,74 @@
     }
   },
   {
-    "id": "f7a0e2eee2b3",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "id": "eea2e5520836",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "source_name": "TechCrunch AI",
-    "category": "ニュース・動向",
+    "category": "規制・倫理・政策",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-19T20:43:28+00:00",
+    "summary_raw": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "fetched_at": "2026-12-19T23:43:49.945056+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 1,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "SMART system",
+        "level": "初級",
+        "definition": "FAA（米国連邦航空局）が導入した航空交通管制支援用のAIシステム。管制官の業務をサポートする目的で開発された。"
+      },
+      {
+        "term": "AI導入",
+        "level": "初級",
+        "definition": "企業や組織が既存業務にAI技術を組み込むプロセス。適切な準備と変更管理が成功に必要。"
+      }
+    ],
+    "tags": [
+      "FAA",
+      "航空安全",
+      "AI導入",
+      "AI倫理",
+      "内部告発",
+      "SMART system"
+    ],
+    "summary_ja": "FAA職員である航空交通管制官が、AI システム「SMART」の急速な導入により、同僚らが混乱と不満を感じていると指摘。AIツール導入時の組織的課題と人間中心設計の重要性が浮き彫りになった。",
+    "target_clients": [
+      "航空業界",
+      "運輸業界",
+      "公的機関",
+      "安全管理部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "dee0a60b2519",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
     "is_primary_source": false,
     "language": "en",
-    "published_at": "2026-12-18T20:48:26+00:00",
-    "summary_raw": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "fetched_at": "2026-12-19T00:06:10.910913+00:00",
+    "published_at": "2026-12-19T20:05:57+00:00",
+    "summary_raw": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "fetched_at": "2026-12-19T23:43:49.945111+00:00",
     "source_type": "rss",
     "score": 2.85,
     "score_details": {
@@ -469,29 +507,29 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "AI安全性",
+        "term": "AI安全",
         "level": "初級",
-        "definition": "AIシステムが予期しない危害をもたらさないよう設計・運用すること。規制や研究の対象になっている。"
+        "definition": "AI技術が人間にもたらす潜在的な危害を最小化し、安全で倫理的に動作することを確保する分野。"
       },
       {
-        "term": "基盤モデル",
+        "term": "モデル制限",
         "level": "中級",
-        "definition": "Foundation Model。大規模テキストデータで学習し、様々なタスクに応用可能な大規模言語モデル。"
+        "definition": "企業が自社開発したAIモデルの利用方法や配布範囲を意図的に制限する政策。"
       }
     ],
     "tags": [
       "Anthropic",
-      "AI安全性",
-      "AI規制",
-      "Wall Street",
-      "モデル開発ペース"
+      "AI安全",
+      "規制",
+      "競争政策",
+      "オープンソース"
     ],
-    "summary_ja": "Anthropicは開発ペースの抑制を主張する一方、ウォール・ストリートは同社の急速な成長と兆単位の売上予測に投資している。AIの安全性と商業的加速のジレンマを浮き彫りにしている。",
+    "summary_ja": "Anthropicの研究制限方針がAI安全性強化か競合他社への規制かについての議論。同社は予想通り不人気になると予測していた。",
     "target_clients": [
-      "AI研究機関",
-      "ベンチャーキャピタル",
-      "金融機関",
-      "政策立案者"
+      "AI研究企業",
+      "テクノロジー企業",
+      "規制当局",
+      "AI開発組織"
     ],
     "content_potential": {
       "blog": true,
@@ -501,24 +539,24 @@
     }
   },
   {
-    "id": "40bc5e553012",
-    "title": "AI間の引き継ぎで「伝え直し」と「要件変更」を分けて記録する",
-    "url": "https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566",
+    "id": "e0d02e96f9e8",
+    "title": "育休中にスマホからAIに頼んでゲーム作ってた話",
+    "url": "https://zenn.dev/sdb_blog/articles/007-ikukyu-ai-game",
     "source_name": "Zenn AI トピック",
-    "category": "AIエージェント",
-    "is_primary_source": false,
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
     "language": "ja",
-    "published_at": "2026-12-18T11:14:41+00:00",
-    "summary_raw": "同じチャットで、AIにファイルの場所を送り直し、「今回はCSVでも出して」と新しい要望を加えたとします。この往復は、どこまで伝え直しとして数えるのでしょうか。 前回は、AIへの引き継ぎ書に書く項目を整理しました。12月13日の二段階レビューでは、2番目のAIに元の原稿と1番目の評価・添削結果を渡すよう指示しました。今回は、一つの返答に補足と変更が同居した場合にも、同じルールで判定できるようにします。 引き継ぎ書の前回記事 引き継ぎを1件登録するときに、依頼した作業と、当時決まっていた前提や資料を参照できるようにしておきます。元の依頼文や添付一覧へのリンクを残せば、あとから何が決まっていた...",
-    "fetched_at": "2026-12-19T00:06:09.715821+00:00",
+    "published_at": "2026-12-19T22:00:08+00:00",
+    "summary_raw": "こんにちは！Social Databank Advent Calendar 2026 の20日目です。 実は今年、2ヶ月ほど育休をいただいていました。 育休中はとにかく両手がふさがっています。片手に赤ちゃん、もう片手にスマホ。PCを開く余裕なんてありません。 でもエンジニアの性というか、何か作りたい欲は消えないんですよね... せっかくAIも普及して、WebエンジニアだけどWeb以外にも手を出しやすくなったしなんかやりたいな... というわけで今回は、育休中にスマホからAIに頼んでゲームを作っていた話をします！ 60人10チームのバトルロワイヤルロボットゲームを作っています。 （ここまで...",
+    "fetched_at": "2026-12-19T23:43:48.927472+00:00",
     "source_type": "rss",
-    "score": 2.4,
+    "score": 2.6,
     "score_details": {
       "importance": 2,
       "novelty": 3,
       "business_value": 2,
       "learning_value": 3,
-      "primary_source_score": 2
+      "primary_source_score": 4
     },
     "is_weekly_candidate": false,
     "is_monthly_candidate": false,
@@ -526,86 +564,34 @@
     "is_x_post_candidate": false,
     "new_terms": [
       {
-        "term": "AIエージェント",
-        "level": "中級",
-        "definition": "特定のタスクを自律的に実行し、他のAIやツールと連携するAIシステム。"
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "人間の指示に基づいてテキスト、画像、コードなどのコンテンツを自動生成するAI技術。"
       },
       {
         "term": "プロンプトエンジニアリング",
         "level": "中級",
-        "definition": "AIに対して明確で効果的な指示を与えるための技法。入力の最適化でAIの出力品質を高める。"
+        "definition": "生成AIに適切な指示を与えるための技術。効果的な入力文の設計を通じて、質の高い出力を引き出す。"
       }
     ],
     "tags": [
-      "AIエージェント",
-      "ワークフロー管理",
-      "プロンプト設計",
-      "タスク引き継ぎ",
-      "マルチAIシステム"
+      "生成AI",
+      "ゲーム開発",
+      "育休",
+      "スマートフォン開発",
+      "実体験"
     ],
-    "summary_ja": "複数のAI間でのタスク引き継ぎにおいて、ユーザーの追加要望と情報の伝え直しを区別して記録するアプローチを提案。AIワークフロー管理の実装方法について実践的な考察を行っている。",
+    "summary_ja": "育休中にスマートフォンとAIを活用して、バトルロワイヤルロボットゲーム開発に取り組んだエンジニアの実体験。限られた時間と環境でAIツールをどう活用したかを紹介。",
     "target_clients": [
-      "ソフトウェア開発会社",
-      "コンテンツ制作企業",
-      "データ分析企業",
-      "マーケティングエージェンシー"
+      "ソフトウェア開発企業",
+      "ゲーム開発スタジオ",
+      "フリーランスエンジニア"
     ],
     "content_potential": {
       "blog": true,
-      "instagram": false,
+      "instagram": true,
       "youtube": true,
-      "client_report": true
-    }
-  },
-  {
-    "id": "5600f3c41c06",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "source_name": "TechCrunch AI",
-    "category": "規制・倫理・政策",
-    "is_primary_source": false,
-    "language": "en",
-    "published_at": "2026-12-18T22:19:44+00:00",
-    "summary_raw": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "fetched_at": "2026-12-19T00:06:10.910882+00:00",
-    "source_type": "rss",
-    "score": 2.28,
-    "score_details": {
-      "importance": 3,
-      "novelty": 2,
-      "business_value": 2,
-      "learning_value": 2,
-      "primary_source_score": 3
-    },
-    "is_weekly_candidate": false,
-    "is_monthly_candidate": false,
-    "is_content_candidate": false,
-    "is_x_post_candidate": false,
-    "new_terms": [
-      {
-        "term": "AI-generated summaries",
-        "level": "初級",
-        "definition": "AI技術を用いて検索結果を自動的に要約した短い説明文。"
-      }
-    ],
-    "tags": [
-      "EFF",
-      "Google Search",
-      "AI透明性",
-      "ユーザー選択",
-      "ブラウザ拡張機能"
-    ],
-    "summary_ja": "デジタル権利団体EFFがGoogleに対しSearch内のAI機能をオフにするオプションを全ユーザーに提供するよう要求し、AI生成サマリーを削除するブラウザ拡張機能を公開した。",
-    "target_clients": [
-      "情報セキュリティ企業",
-      "デジタルマーケティング企業",
-      "法務・コンプライアンス部門"
-    ],
-    "content_potential": {
-      "blog": true,
-      "instagram": false,
-      "youtube": true,
-      "client_report": true
+      "client_report": false
     }
   }
 ]

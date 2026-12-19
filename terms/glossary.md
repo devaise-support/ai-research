@@ -1319,3 +1319,75 @@
 - レベル: 初級
 - 定義: AI技術を用いて検索結果を自動的に要約した短い説明文。
 - 出典: [EFF calls on Google to let everyone turn off AI in Search, l](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+## 内部動作解明（インタープリタビリティ）
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: AIモデルの推論プロセスや意思決定メカニズムを人間が理解・検証できるようにする技術分野。
+- 出典: [Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)
+
+## METR
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: Model Evaluation and Threat Research。AI モデルの能力と潜在的な危険性を独立的に評価する非営利組織。
+- 出典: [Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)
+
+## 自動開発
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: 仕様書や要件を入力するだけで、AIが自動的にコード生成からテスト、デプロイまで行うソフトウェア開発プロセス。
+- 出典: [開発開始から72時間で新サービスのbetaをリリース — Tessvia誕生の記録](https://zenn.dev/chooser/articles/tess-006-product-story)
+
+## ChatGPT
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: OpenAIが開発した大規模言語モデルベースの対話型AI。自然言語の質問に対して人間らしい回答を生成できる。
+- 出典: [How a small wealth firm puts ChatGPT, Codex, and dots to wor](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+
+## 全二重音声
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: 送信と受信を同時に行う双方向音声通信。リアルタイムで聞きながら話すことができる技術。
+- 出典: [OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用](https://www.itmedia.co.jp/news/article/2612/19/2000004206/)
+
+## ビジョンAI
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: 画像や動画を認識・分析する人工知能技術。コンピュータビジョンとも呼ばれる。
+- 出典: [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+
+## Rattle
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: Anthropicが開発したAI向けのプログラミング言語。Rustに似た構文を持ちながら、AIが効率的に利用できるよう設計されている。
+- 出典: [AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方](https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38)
+
+## Rust
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: メモリ安全性とパフォーマンスを重視したシステムプログラミング言語。AIコード生成でよく用いられる。
+- 出典: [AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方](https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38)
+
+## Claude Opus
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: Anthropicが開発する大規模言語モデルClaudeの次期バージョン。高い推論能力を持つフラグシップモデル。
+- 出典: [Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も](https://www.itmedia.co.jp/news/article/2612/20/2000004209/)
+
+## SMART system
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: FAA（米国連邦航空局）が導入した航空交通管制支援用のAIシステム。管制官の業務をサポートする目的で開発された。
+- 出典: [FAA whistleblower says AI rollout is leaving air traffic con](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+
+## AI導入
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: 企業や組織が既存業務にAI技術を組み込むプロセス。適切な準備と変更管理が成功に必要。
+- 出典: [FAA whistleblower says AI rollout is leaving air traffic con](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+
+## モデル制限
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: 企業が自社開発したAIモデルの利用方法や配布範囲を意図的に制限する政策。
+- 出典: [Is Anthropic restricting AI research for safety — or to ‘kne](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
