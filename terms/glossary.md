@@ -1229,3 +1229,93 @@
 - レベル: 初級
 - 定義: 自然言語処理技術を用いて、ユーザーとの会話を自動で行うAIプログラム。
 - 出典: [Grok offered suicide advice to a man who gambled away his sa](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+
+## Intelligent UI
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: AIが動的に生成・最適化するユーザーインターフェース。ユーザーの入力に応じてリアルタイムで表示内容を調整する技術。
+- 出典: [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+
+## サーバーサイドコンパイラ
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: LLMの出力をUIコンポーネントに変換するサーバー側の処理エンジン。構造化データへの最適化を実現する。
+- 出典: [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+
+## クライアントランタイム
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: クライアント側でUIコンポーネントを実行・レンダリングするための実行環境。プラットフォーム固有の最適化を行う。
+- 出典: [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+
+## プラットフォームネイティブレンダラー
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: iOS、Android、Webなど各プラットフォームに最適化されたUI描画エンジン。ネイティブ体験を提供する。
+- 出典: [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+
+## 全二重ビデオ
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: Full-duplex videoの日本語表記。ユーザーとAIが同時にビデオと音声でやり取りでき、相互にリアルタイムで対応できる通信方式。
+- 出典: [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
+
+## Codex
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: OpenAIが開発したコード生成特化の大規模言語モデル。プログラミング関連タスクに最適化されている。
+- 出典: [Staying in the loop: Measuring human oversight of agent-medi](https://openai.com/index/human-oversight-of-ai-research)
+
+## 人間監視（Human Oversight）
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: AIシステムの意思決定や行動を人間が確認・制御する過程。AIの信頼性と安全性を確保するための重要な機構。
+- 出典: [Staying in the loop: Measuring human oversight of agent-medi](https://openai.com/index/human-oversight-of-ai-research)
+
+## 並列エージェント処理
+- 初出日: 2026-12-19
+- レベル: 上級
+- 定義: 複数のAIエージェントが同時に異なるタスクを実行する処理方式。効率化と高速化を実現する。
+- 出典: [Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供](https://www.itmedia.co.jp/news/article/2612/19/2000004199/)
+
+## コンテキストウィンドウ
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: LLMが一度に参照できるテキストの最大長。これを超えると過去の会話内容が利用できなくなる制限。
+- 出典: [AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技](https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142)
+
+## メモリ機能
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: AIサービスがユーザーの過去の会話や設定を記憶し、新しい会話で活用できる機能。
+- 出典: [AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技](https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142)
+
+## AI security
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: AI技術の発展に伴うセキュリティリスクや脅威を管理し対策すること。
+- 出典: [a16z star Martin Casado on why we shouldn’t fear an AI secur](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+## cybersecurity
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: コンピュータシステムやネットワークを不正アクセスやデータ侵害から保護する技術と対策。
+- 出典: [a16z star Martin Casado on why we shouldn’t fear an AI secur](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+## AI安全性
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: AIシステムが予期しない危害をもたらさないよう設計・運用すること。規制や研究の対象になっている。
+- 出典: [Anthropic wants to pace AI development. Wall Street is betti](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+## 基盤モデル
+- 初出日: 2026-12-19
+- レベル: 中級
+- 定義: Foundation Model。大規模テキストデータで学習し、様々なタスクに応用可能な大規模言語モデル。
+- 出典: [Anthropic wants to pace AI development. Wall Street is betti](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+## AI-generated summaries
+- 初出日: 2026-12-19
+- レベル: 初級
+- 定義: AI技術を用いて検索結果を自動的に要約した短い説明文。
+- 出典: [EFF calls on Google to let everyone turn off AI in Search, l](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)

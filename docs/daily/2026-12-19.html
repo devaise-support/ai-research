@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI情報まとめ — 2026年12月19日（土） | ai-research</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<style>.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; } body { line-height: 1.8; } p, li, td, th { line-height: 1.8; }</style>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "brand-blue": "#4F8EF7",
+        "surface-dim": "#d8d9e2", "on-secondary": "#ffffff",
+        "secondary-fixed": "#d3e4fe", "on-primary-fixed": "#001a40",
+        "surface-container-low": "#f2f3fc", "on-error": "#ffffff",
+        "on-tertiary-container": "#fffbff", "tertiary": "#894e00",
+        "on-secondary-container": "#54647a", "surface-bright": "#f9f9ff",
+        "on-primary-container": "#fefcff", "surface-variant": "#e1e2eb",
+        "surface-container-high": "#e7e8f1", "primary": "#0059ba",
+        "tertiary-fixed": "#ffdcbf", "on-secondary-fixed-variant": "#38485d",
+        "on-primary-fixed-variant": "#004492", "error": "#ba1a1a",
+        "outline": "#727784", "primary-container": "#2c72d9",
+        "secondary-container": "#d0e1fb", "inverse-surface": "#2e3037",
+        "surface-container-lowest": "#ffffff", "inverse-primary": "#acc7ff",
+        "surface-container": "#ecedf6", "on-primary": "#ffffff",
+        "on-surface": "#191c22", "surface": "#f9f9ff",
+        "on-tertiary-fixed": "#2d1600", "outline-variant": "#c2c6d5",
+        "inverse-on-surface": "#eff0f9", "on-background": "#191c22",
+        "primary-fixed": "#d7e2ff", "on-secondary-fixed": "#0b1c30",
+        "on-tertiary-fixed-variant": "#6a3b00", "secondary": "#505f76",
+        "surface-tint": "#005bbf", "error-container": "#ffdad6",
+        "primary-fixed-dim": "#acc7ff", "on-tertiary": "#ffffff",
+        "background": "#f8f7f6", "tertiary-container": "#ac6300",
+        "secondary-fixed-dim": "#b7c8e1", "on-surface-variant": "#424753",
+        "surface-container-highest": "#e1e2eb", "on-error-container": "#93000a",
+        "tertiary-fixed-dim": "#ffb873"
+      },
+      borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+      spacing: { xs: "4px", xl: "32px", sm: "8px", margin: "24px", md: "16px", gutter: "20px", unit: "4px", lg: "24px" },
+      fontFamily: {
+        "body-md": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"],
+        "data-mono": ["Inter", "sans-serif"],
+        "h2": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"],
+        "label-sm": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"],
+        "body-lg": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"],
+        "h1": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"],
+        "h3": ["Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Meiryo", "sans-serif"]
+      },
+      fontSize: {
+        "body-md": ["14px", {"lineHeight":"20px","fontWeight":"400"}],
+        "data-mono": ["14px", {"lineHeight":"20px","fontWeight":"500"}],
+        "h2": ["24px", {"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],
+        "label-sm": ["12px", {"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],
+        "body-lg": ["16px", {"lineHeight":"24px","fontWeight":"400"}],
+        "h1": ["30px", {"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],
+        "h3": ["20px", {"lineHeight":"28px","fontWeight":"600"}]
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<aside class="bg-surface-container-lowest border-r border-outline-variant fixed left-0 top-0 h-full w-64 flex flex-col py-6 z-20 hidden md:flex">
+<div class="px-6 mb-8">
+  <div class="flex items-center gap-3 mb-1">
+    <div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary">
+      <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">analytics</span>
+    </div>
+    <span class="font-h2 text-h2 font-bold tracking-tight text-primary">ai-research</span>
+  </div>
+  <p class="font-label-sm text-label-sm text-on-surface-variant">Analytical Intelligence</p>
+</div>
+<nav class="flex-1 flex flex-col space-y-1 px-2">
+  <a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 rounded-lg" href="../index.html"><span class="material-symbols-outlined">dashboard</span><span class="font-body-md text-body-md">ダッシュボード</span></a>
+  <a class="flex items-center gap-3 px-4 py-3 text-primary bg-secondary-container/30 font-bold border-r-4 border-primary" href="../daily/2026-12-19.html"><span class="material-symbols-outlined">description</span><span class="font-body-md text-body-md">今日の最新レポート</span></a>
+  <a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 rounded-lg" href="../weekly.html"><span class="material-symbols-outlined">calendar_view_week</span><span class="font-body-md text-body-md">今週のまとめ</span></a>
+  <a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 rounded-lg" href="../glossary.html"><span class="material-symbols-outlined">menu_book</span><span class="font-body-md text-body-md">AI用語図鑑</span></a>
+  <a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 rounded-lg" href="../trends.html"><span class="material-symbols-outlined">trending_up</span><span class="font-body-md text-body-md">トレンド分析</span></a>
+  <a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 rounded-lg" href="../industry.html"><span class="material-symbols-outlined">business</span><span class="font-body-md text-body-md">業界への影響</span></a>
+</nav>
+<div class="mt-auto pt-4 border-t border-outline-variant px-4">
+  <div class="flex items-center gap-2">
+    <div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center">
+      <span class="material-symbols-outlined text-primary">science</span>
+    </div>
+    <span class="font-label-sm text-label-sm text-on-surface-variant">devaise-support</span>
+  </div>
+</div>
+</aside>
+<main class="flex-1 md:ml-64 flex flex-col min-h-screen bg-surface w-full">
+<header class="bg-surface-container-lowest border-b border-outline-variant flex justify-between items-center w-full h-16 px-margin sticky top-0 z-40">
+  <div class="flex items-center gap-md">
+    <a class="flex items-center gap-xs text-on-surface-variant hover:text-brand-blue transition-colors" href="../index.html">
+      <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      <span class="font-label-sm text-label-sm">ダッシュボードへ</span>
+    </a>
+    <div class="h-6 w-px bg-outline-variant mx-sm"></div>
+    <h2 class="font-h3 text-h3 font-bold text-on-surface hidden sm:block">📰 AI情報まとめ — 2026年12月19日（土）</h2>
+  </div>
+  <span class="font-label-sm text-label-sm text-on-surface-variant hidden lg:inline">更新: 2026-12-19 00:07 UTC</span>
+</header>
+<div class="bg-surface-container-lowest/90 backdrop-blur-sm border-b border-outline-variant sticky top-16 z-30 px-margin py-md flex flex-wrap items-center justify-between gap-md">
+  <div class="flex items-center gap-sm flex-wrap">
+    <button onclick="filterArticles('all')" id="filter-all" class="px-md py-sm bg-brand-blue text-white rounded-full font-label-sm text-label-sm shadow-sm">すべて</button><button onclick="filterArticles('ツール・サービス')" class="px-md py-sm bg-surface text-on-surface border border-outline-variant rounded-full font-label-sm text-label-sm hover:border-brand-blue hover:text-brand-blue transition-colors">ツール・サービス</button><button onclick="filterArticles('LLM・基盤モデル')" class="px-md py-sm bg-surface text-on-surface border border-outline-variant rounded-full font-label-sm text-label-sm hover:border-brand-blue hover:text-brand-blue transition-colors">LLM・基盤モデル</button><button onclick="filterArticles('論文・研究')" class="px-md py-sm bg-surface text-on-surface border border-outline-variant rounded-full font-label-sm text-label-sm hover:border-brand-blue hover:text-brand-blue transition-colors">論文・研究</button><button onclick="filterArticles('AIエージェント')" class="px-md py-sm bg-surface text-on-surface border border-outline-variant rounded-full font-label-sm text-label-sm hover:border-brand-blue hover:text-brand-blue transition-colors">AIエージェント</button>
+  </div>
+  <div class="flex items-center gap-sm">
+    <span class="font-label-sm text-label-sm text-on-surface-variant">スコア:</span>
+    <select onchange="filterByScore(this.value)" class="bg-surface border border-outline-variant text-on-surface font-body-md text-body-md rounded-md px-sm py-xs outline-none">
+      <option value="0">すべて</option>
+      <option value="4.0">4.0以上</option>
+      <option value="3.5">3.5以上</option>
+      <option value="3.0">3.0以上</option>
+    </select>
+    <span id="article-count" class="font-label-sm text-label-sm text-on-surface-variant">10件表示中</span>
+  </div>
+</div>
+<div class="p-margin flex flex-col gap-xl max-w-5xl mx-auto w-full">
+  <p class="font-body-md text-body-md text-on-surface-variant">
+    収集10件 · 週次候補4件 · コンテンツ候補3件
+  </p>
+  <section id="articles-list" class="flex flex-col gap-lg">
+    <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="ツール・サービス" data-score="5.0">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-primary bg-primary/10 shadow-sm"><span class="font-bold text-primary">5.0</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">ツール・サービス</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">OpenAIがChatGPTに実装したIntelligent UIの技術的構成を解説。新しいレスポンス形式、サーバーサイドコンパイラ、クライアントランタイム、プラットフォームネイティブレンダラーを活用して構築された技術的アーキテクチャについて紹介している。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">How we built Intelligent UI in ChatGPT</p>
+            <a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">OpenAI Blog · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-88243b2551bd')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-88243b2551bd">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-blue-200">週次候補</span> <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-green-200">月次候補</span> <span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-orange-200">コンテンツ候補</span> <span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-purple-200">X投稿候補</span> <span class="bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-label-sm text-label-sm border border-gray-200">一次情報</span></div>
+      <div id="card-88243b2551bd" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">5/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">5/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">5/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">5/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Intelligent UI</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ChatGPT</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">レスポンス形式</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">サーバーサイドコンパイラ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">クライアントランタイム</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">UI rendering</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="LLM・基盤モデル" data-score="5.0">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-primary bg-primary/10 shadow-sm"><span class="font-bold text-primary">5.0</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">LLM・基盤モデル</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">GPT-Live-1.2がChatGPTとOpenAI APIに全二重ビデオ機能を導入。ユーザーが共有する映像をリアルタイムで認識しながら、音声で応答できる新機能。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">Introducing GPT-Live-1.2 with full-duplex video</p>
+            <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">OpenAI Blog · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-59a3bc9939b0')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-59a3bc9939b0">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-blue-200">週次候補</span> <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-green-200">月次候補</span> <span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-orange-200">コンテンツ候補</span> <span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-purple-200">X投稿候補</span> <span class="bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-label-sm text-label-sm border border-gray-200">一次情報</span></div>
+      <div id="card-59a3bc9939b0" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">5/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">5/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">5/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">GPT-Live</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">全二重ビデオ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">マルチモーダル</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ChatGPT</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">リアルタイム処理</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">API</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="論文・研究" data-score="4.44">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-primary bg-primary/10 shadow-sm"><span class="font-bold text-primary">4.4</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">論文・研究</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">OpenAIが、AI研究におけるCodexの実験設計決定と研究者による検出率を追跡し、人間による監視の有効性を測定する研究を発表。AIエージェントの透明性と制御可能性を評価する重要な取り組み。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+            <a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">OpenAI Blog · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-88f5bfc0a828')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-88f5bfc0a828">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-blue-200">週次候補</span> <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-green-200">月次候補</span> <span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-orange-200">コンテンツ候補</span> <span class="bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-label-sm text-label-sm border border-gray-200">一次情報</span></div>
+      <div id="card-88f5bfc0a828" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">5/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI oversight</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">human supervision</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Codex</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI governance</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">エージェント監視</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI研究</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="AIエージェント" data-score="3.5">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-tertiary bg-tertiary/10 shadow-sm"><span class="font-bold text-tertiary">3.5</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">AIエージェント</span>
+            
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">複数のAIエージェントに制作タスクを分担させる際の認知負荷軽減方法を提案。制作者の判断を中心に、週次レビューで制作プロセスを改善し、AIの行動原則を更新する実践的なアプローチを紹介している。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー</p>
+            <a href="https://zenn.dev/kurotoppo/articles/11366372f24f6c" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">Zenn AI トピック · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-0f4d3dcaa281')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-0f4d3dcaa281">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded font-label-sm text-label-sm border border-blue-200">週次候補</span></div>
+      <div id="card-0f4d3dcaa281" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">4/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">マルチエージェント</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AIエージェント</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">創作自動化</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">認知負荷</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">プロンプトエンジニアリング</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ワークフロー設計</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="LLM・基盤モデル" data-score="3.4">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">3.4</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">LLM・基盤モデル</span>
+            
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">GoogleはGemini 4 Hydrogenの後継として「Gemini Helium」を発表。高速・低コスト化を実現し、複雑なタスクと並列エージェント処理に対応。入出力料金は据え置きで無料版Geminiアプリにも提供される。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</p>
+            <a href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">ITmedia AI · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-27218514c126')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-27218514c126">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-27218514c126" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">2/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Gemini Helium</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Google</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">LLM</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">コスト効率</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">エージェント</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">生成AI</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="ツール・サービス" data-score="3.0">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">3.0</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">ツール・サービス</span>
+            
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">AIチャットは会話ごとにコンテキストをリセットされる制限があるため、メモ・プロンプト保存・ファイル参照など3つの実用的なワークアラウンドを紹介。ユーザーがAIのメモリ限界を補う工夫の重要性を解説。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技</p>
+            <a href="https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">Zenn AI トピック · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-5474fa044301')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-5474fa044301">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-5474fa044301" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">2/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AIメモリ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">プロンプトエンジニアリング</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">コンテキストウィンドウ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ChatGPT活用</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">生産性向上</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="ニュース・動向" data-score="2.9">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">2.9</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">ニュース・動向</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">a16zの著名AIインベスターMartin Casadoが、AI時代のサイバーセキュリティについて楽観的な見方を示し、AI関連の脅威の中でもセキュリティは過度に懸念される必要がないと主張している。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</p>
+            <a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">TechCrunch AI · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-d28fc1877bc1')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-d28fc1877bc1">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-d28fc1877bc1" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">3/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI security</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">サイバーセキュリティ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI risk</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">投資家視点</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">a16z</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="ニュース・動向" data-score="2.85">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">2.9</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">ニュース・動向</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">Anthropicは開発ペースの抑制を主張する一方、ウォール・ストリートは同社の急速な成長と兆単位の売上予測に投資している。AIの安全性と商業的加速のジレンマを浮き彫りにしている。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</p>
+            <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">TechCrunch AI · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-f7a0e2eee2b3')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-f7a0e2eee2b3">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-f7a0e2eee2b3" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">4/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">2/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Anthropic</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI安全性</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI規制</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Wall Street</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">モデル開発ペース</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="AIエージェント" data-score="2.4">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">2.4</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">AIエージェント</span>
+            
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">複数のAI間でのタスク引き継ぎにおいて、ユーザーの追加要望と情報の伝え直しを区別して記録するアプローチを提案。AIワークフロー管理の実装方法について実践的な考察を行っている。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">AI間の引き継ぎで「伝え直し」と「要件変更」を分けて記録する</p>
+            <a href="https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">Zenn AI トピック · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-40bc5e553012')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-40bc5e553012">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-40bc5e553012" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">2/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AIエージェント</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ワークフロー管理</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">プロンプト設計</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">タスク引き継ぎ</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">マルチAIシステム</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article><article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow" data-category="規制・倫理・政策" data-score="2.28">
+  <div class="flex gap-lg items-start">
+    <div class="flex-shrink-0 flex items-center justify-center w-16 h-16 text-lg rounded-full border-[3px] border-secondary bg-secondary/10 shadow-sm"><span class="font-bold text-secondary">2.3</span></div>
+    <div class="flex-1 flex flex-col gap-sm">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex-1">
+          <!-- カテゴリ + 言語バッジ -->
+          <div class="flex items-center gap-xs flex-wrap mb-sm">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">規制・倫理・政策</span>
+            <span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-label-sm text-label-sm border border-blue-200 flex-shrink-0">EN→JP</span>
+          </div>
+          <!-- ★ 日本語要約をメインコンテンツとして大きく表示 -->
+          <p class="font-body-lg text-body-lg text-on-surface leading-relaxed line-clamp-4 mb-md">デジタル権利団体EFFがGoogleに対しSearch内のAI機能をオフにするオプションを全ユーザーに提供するよう要求し、AI生成サマリーを削除するブラウザ拡張機能を公開した。</p>
+          <!-- 元記事タイトル（小さめ）+ リンク -->
+          <div class="flex items-start justify-between gap-sm flex-wrap">
+            <p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-2 flex-1">EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</p>
+            <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener"
+               class="flex items-center gap-xs text-primary font-label-sm text-label-sm hover:underline flex-shrink-0 mt-xs">
+              記事を読む
+              <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+            </a>
+          </div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">TechCrunch AI · 2026-12-18</p>
+        </div>
+        <button onclick="toggleDetails('card-5600f3c41c06')" class="text-on-surface-variant hover:text-brand-blue transition-colors flex-shrink-0 mt-xs">
+          <span class="material-symbols-outlined" id="icon-card-5600f3c41c06">expand_more</span>
+        </button>
+      </div>
+      <div class="flex items-center gap-sm flex-wrap"><span class="text-on-surface-variant font-label-sm text-label-sm">—</span></div>
+      <div id="card-5600f3c41c06" class="hidden bg-surface-container-low rounded-lg p-md border border-outline-variant/50 flex flex-col gap-md mt-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">スコア内訳</h4>
+            <ul class="font-data-mono text-data-mono text-on-surface space-y-1"><li class="flex justify-between"><span class="text-on-surface-variant">重要度:</span><span class="text-brand-blue font-bold">3/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">新規性:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">ビジネス価値:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">学習価値:</span><span class="text-brand-blue font-bold">2/5</span></li><li class="flex justify-between"><span class="text-on-surface-variant">一次情報度:</span><span class="text-brand-blue font-bold">3/5</span></li></ul>
+          </div>
+          <div>
+            <h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">タグ</h4>
+            <div class="flex flex-wrap gap-xs"><span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">EFF</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">Google Search</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">AI透明性</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ユーザー選択</span> <span class="bg-surface-variant text-on-surface px-2 py-0.5 rounded font-label-sm text-label-sm">ブラウザ拡張機能</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+  </section>
+  <section class="mt-xl">
+  <div class="flex items-center gap-sm mb-md border-b border-outline-variant pb-sm">
+    <span class="material-symbols-outlined text-brand-blue">new_releases</span>
+    <h2 class="font-h3 text-h3 text-on-surface">🆕 本日の新出AI用語</h2>
+  </div>
+  <div class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden shadow-sm">
+    <table class="w-full text-left border-collapse">
+      <thead><tr class="bg-surface-container-low border-b border-outline-variant">
+        <th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium">用語</th>
+        <th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium">意味・定義</th>
+        <th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant font-medium w-24">関連度</th>
+      </tr></thead>
+      <tbody class="divide-y divide-outline-variant"><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">Intelligent UI</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">サーバーサイドコンパイラ</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">クライアントランタイム</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">プラットフォームネイティブレンダラー</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">全二重ビデオ</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">マルチモーダル</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">LLM</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">AIエージェント</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">Codex</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">人間監視（Human Oversight）</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">OpenAI Blog</td>
+  <td class="py-sm px-md w-20"><span class="bg-red-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">High</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">マルチエージェント</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">Zenn AI トピック</td>
+  <td class="py-sm px-md w-20"><span class="bg-amber-400 text-amber-900 px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Med</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">プロンプトエンジニアリング</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">Zenn AI トピック</td>
+  <td class="py-sm px-md w-20"><span class="bg-amber-400 text-amber-900 px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Med</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">トークン</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">ITmedia AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">並列エージェント処理</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">ITmedia AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">コンテキストウィンドウ</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">Zenn AI トピック</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">メモリ機能</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">Zenn AI トピック</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">プロンプト</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">Zenn AI トピック</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">AI security</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">TechCrunch AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">cybersecurity</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">TechCrunch AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">AI安全性</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">TechCrunch AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">基盤モデル</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">TechCrunch AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr><tr class="hover:bg-surface-container-low transition-colors">
+  <td class="py-sm px-md font-data-mono text-data-mono text-brand-blue font-bold w-36">AI-generated summaries</td>
+  <td class="py-sm px-md font-body-md text-body-md text-on-surface-variant">TechCrunch AI</td>
+  <td class="py-sm px-md w-20"><span class="bg-green-500 text-white px-3 py-1 rounded-full text-[11px] font-bold shadow-sm">Low</span></td>
+</tr></tbody>
+    </table>
+  </div>
+</section>
+  <footer class="mt-xl pt-md border-t border-outline-variant font-label-sm text-label-sm text-on-surface-variant">
+    ai-research システムにより自動生成 | 2026-12-19 00:07 UTC
+  </footer>
+</div>
+</main>
+<script>
+function toggleDetails(id) {
+  const el = document.getElementById(id);
+  const icon = document.getElementById('icon-' + id);
+  if (el.classList.contains('hidden')) {
+    el.classList.remove('hidden');
+    el.classList.add('flex');
+    icon.textContent = 'expand_less';
+  } else {
+    el.classList.add('hidden');
+    el.classList.remove('flex');
+    icon.textContent = 'expand_more';
+  }
+}
+let currentCat = 'all', currentScore = 0;
+function applyFilters() {
+  const articles = document.querySelectorAll('#articles-list article');
+  let visible = 0;
+  articles.forEach(a => {
+    const cat = a.dataset.category;
+    const score = parseFloat(a.dataset.score);
+    const show = (currentCat === 'all' || cat === currentCat) && score >= currentScore;
+    a.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  document.getElementById('article-count').textContent = visible + '件表示中';
+}
+function filterArticles(cat) {
+  currentCat = cat;
+  document.querySelectorAll('[onclick^="filterArticles"]').forEach(b => {
+    b.className = b.className.replace('bg-brand-blue text-white', 'bg-surface text-on-surface border border-outline-variant');
+  });
+  event.target.className = event.target.className.replace('bg-surface text-on-surface border border-outline-variant', 'bg-brand-blue text-white');
+  applyFilters();
+}
+function filterByScore(val) { currentScore = parseFloat(val); applyFilters(); }
+</script>
+</body></html>
