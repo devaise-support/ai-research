@@ -1,20 +1,22 @@
 # RAG・検索拡張
 
-> 最終更新: 2026-12-13 09:23 UTC | 累計記事数: 13件
+> 最終更新: 2026-12-20 00:19 UTC | 累計記事数: 18件
 
 ## 概要
 
-RAG（検索拡張生成：AIが回答する前に社内文書などの外部情報を検索し、その内容を踏まえて答える仕組み）の活用は、チャットボットの枠を超え、音声対話やカスタマーサービスの現場へ広がっています。Parloaの事例（スコア4.7）のように、OpenAIのモデルを基盤とした「顧客が話したくなる」音声AIエージェントを企業向けSaaSとして提供する動きが目立ち、正確な情報参照が応対品質を左右する分野として注目されています。
+RAG（検索拡張生成：AIが社内文書などの外部情報を検索し、その内容を根拠に回答する仕組み）は、今回の記事群から、実用段階での「信頼性」と「適用領域の拡大」が焦点になっていることがうかがえます。
 
-技術面では、検索の土台となる埋め込みモデル（文章や画像を数値ベクトルに変換し、意味の近さで検索できるようにする技術）の進化が続いています。EmbeddingGemma 2のように、軽量でオープンかつマルチモーダル（テキストと画像など複数形式を扱える）なモデルが登場し、コストを抑えた導入の選択肢が増えています。
+特に注目されるのは、回答の正しさと根拠の出所（引用元）を切り分けて検証する研究です。「答えが合っていても、引用が正しいとは限らない」という課題を扱っており、企業が監査や説明責任を求められる場面での重要性が高まっています。
 
-さらに、ChatGPT規模のストレージを支えるインフラの拡張事例や、専門知識を組み込んだ意思決定支援システム、電池の劣化予測など産業分野への応用研究も報告されており、RAGが専門業務の実用領域へ浸透しつつあることがうかがえます。
+応用面では、OpenAIの技術を活用して音声で顧客対応を行うAIエージェント（自律的にタスクをこなすAI）をカスタマーサービス向けに提供する事例（Parloa）や、少人数の資産運用会社がChatGPTなどを業務に取り入れる事例が目立ち、RAGが企業向けSaaS（クラウド型業務ソフト）の中核機能として定着しつつあります。
 
-今後は、検索精度の向上に加え、音声など新たなインターフェースとの組み合わせや、業界特化型の知識活用が競争のポイントになりそうです。
+基盤技術でも、軽量でオープンなマルチモーダル埋め込みモデル（文章や画像を数値化して検索しやすくする技術）のEmbeddingGemma 2が登場し、低コストで高精度な検索基盤を構築しやすくなっています。
+
+なお、今回は18件の記事に基づく概観であり、個別事例の詳細や効果の定量的な裏付けは各記事でご確認ください。
 
 ## 主要キーワード
 
-`音声AI` / `カスタマーサービス` / `AIエージェント` / `OpenAI` / `企業向けSaaS` / `音声対話`
+`音声AI` / `カスタマーサービス` / `AIエージェント` / `OpenAI` / `企業向けSaaS` / `音声対話` / `RAG` / `引用検証` / `ファインチューニング` / `エンジニアリング標準`
 
 ## 最新ニュース TOP5
 
@@ -25,23 +27,27 @@ ParloaがOpenAIのモデルを活用し、音声駆動型のAIカスタマーサ
 
 `音声AI` `カスタマーサービス` `AIエージェント` `OpenAI`
 
-### 2. [Rapidly scaling online storage to serve over 1 billion ](https://openai.com/index/scaling-storage-one-billion-users-part-one)
+### 2. [Disentangling Answer Correctness and Evidence Provenanc](https://arxiv.org/abs/2612.17422)
+**4.5 ★★★★☆** | arXiv cs.AI | 2026-12-14
+
+RAGシステムの評価において、回答の正確性と引用証拠の信頼性は独立した問題であることを実証。エンジニアリング標準を題材に、SFTモデルとRAGの組み合わせでも引用の検証可能性が低い場合があることを示した。
+
+`RAG` `引用検証` `ファインチューニング` `エンジニアリング標準`
+
+### 3. [How a small wealth firm puts ChatGPT, Codex, and dots t](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+**3.8 ★★★☆☆** | OpenAI Blog | 2026-12-18
+
+Abundance Wealth Counselorsが、ChatGPTとCodexを活用して書類作業の自動化、カスタムツールの構築、問題の早期発見を実現。金融サービス業におけるAI導入の実践的活用事例。
+
+`ChatGPT` `AI活用事例` `自動化` `金融業`
+
+### 4. [Rapidly scaling online storage to serve over 1 billion ](https://openai.com/index/scaling-storage-one-billion-users-part-one)
 **3.6 ★★★☆☆** | OpenAI Blog | 2026-09-11
 
 （スコアリングAPIエラー）
 
-### 3. [EmbeddingGemma 2: an open, lightweight multimodal embed](https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/)
+### 5. [EmbeddingGemma 2: an open, lightweight multimodal embed](https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/)
 **3.6 ★★★☆☆** | Google DeepMind Blog | 2026-10-06
-
-（スコアリングAPIエラー）
-
-### 4. [A Knowledge-Driven LLM-Based Decision-Support System fo](https://arxiv.org/abs/2605.01100)
-**3.5 ★★★☆☆** | arXiv cs.AI | 2026-05-06
-
-（APIキー未設定のためモックスコアを使用）
-
-### 5. [Large Models for Battery Prognostics and Health Managem](https://arxiv.org/abs/2608.26111)
-**3.3 ★★★☆☆** | arXiv cs.AI | 2026-08-28
 
 （スコアリングAPIエラー）
 
@@ -50,6 +56,7 @@ ParloaがOpenAIのモデルを活用し、音声駆動型のAIカスタマーサ
 
 | 月 | 件数 |
 |-----|------|
+| 2026-12 | 5件 |
 | 2026-10 | 5件 |
 | 2026-09 | 5件 |
 | 2026-08 | 1件 |

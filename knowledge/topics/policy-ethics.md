@@ -1,22 +1,20 @@
 # 規制・政策・倫理
 
-> 最終更新: 2026-12-13 09:23 UTC | 累計記事数: 45件
+> 最終更新: 2026-12-20 00:20 UTC | 累計記事数: 54件
 
 ## 概要
 
-規制・政策・倫理分野では、医療AIの「信頼性」をどう測るかが最大の焦点になっています。収集した45件の記事のうち、特に注目度が高かったのは、LLM(大規模言語モデル)を医療現場で使う際の臨床安全性をベンチマーク(性能比較のための共通テスト)で評価する研究で、規制対応を見据えた客観的な安全性指標づくりが進んでいることがうかがえます。
+**【規制・政策・倫理】最新動向まとめ**
 
-また、フロンティアモデル(最先端の大規模AI)でのゼロデータリテンション(入力データを保存しない運用)の提供や、AIの実行を統制する仕組みを数学的に定式化する研究など、企業の情報管理やガバナンス(統制)を技術面から支える動きも目立ちます。
+今回の収集記事では、AI開発企業内部から安全性への警鐘が相次いでいる点が目立ちます。Google DeepMindのAI安全性研究責任者が退社し、「AI版チェルノブイリ(重大事故による社会的被害)」への懸念と開発減速を訴えたことは、競争激化の中で安全対策が後回しになるリスクを象徴する動きです。一方、OpenAIはAI安全性研究で知られるPaul Christiano氏を財団の理事会に迎えるなど、ガバナンス(組織統治)面での信頼性強化を図っています。
 
-組織面では、AI安全性研究で知られるポール・クリスティアーノ氏がOpenAI財団の理事会に加わったほか、「AI政策の好機を逃さず行動すべき」との主張が出るなど、政策形成への関与を強める動きが見られます。
+また、実務面では「Zero Data Retention(入力データをAIベンダー側に一切保存しない契約・仕組み)」を最先端モデルでも提供する動きが出ており、企業の情報漏洩懸念に応える対応が広がっています。加えて、医療分野向けのLLM(大規模言語モデル)の臨床安全性を評価するベンチマーク研究や、AIエージェント(自律的にタスクを実行するAI)の実行を統制する理論的枠組みの研究など、高リスク領域での「信頼できるAI」を巡る議論が学術面でも活発化しています。
 
-日本企業にとっては、医療・金融など規制の厳しい領域でAIを導入する際、安全性評価の枠組みとデータ保護機能の有無が、ベンダー選定の重要な判断軸になりそうです。
-
-※キーワードにあるNvidiaやSEC報告書の関連記事については、今回提示されたデータだけでは詳細を確認できないため、上記には含めていません。
+日本企業にとっては、規制の動向に加えて、ベンダーの安全性への姿勢やデータの取り扱い条件を、AI導入時の選定基準として重視すべき局面にあるとい
 
 ## 主要キーワード
 
-`LLM評価` / `医療AI` / `臨床安全性` / `ベンチマーク` / `trustworthiness` / `healthcare` / `Nvidia` / `SEC報告書` / `リスク開示` / `AI業界`
+`Anthropic` / `OpenAI` / `AI安全性` / `規制` / `AI規制` / `内部告発` / `AIエージェント` / `競争規制` / `AI安全` / `AI倫理`
 
 ## 最新ニュース TOP5
 
@@ -27,22 +25,24 @@
 
 `LLM評価` `医療AI` `臨床安全性` `ベンチマーク`
 
-### 2. [Algebraic Semantics of Governed Execution: Monoidal Cat](https://arxiv.org/abs/2605.01032)
+### 2. [Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え](https://www.itmedia.co.jp/news/article/2612/20/2000004210/)
+**3.8 ★★★☆☆** | ITmedia AI | 2026-12-19
+
+Google DeepMindのAI安全性研究責任者ニール・ナンダ氏が退社を発表。AIの高度化に安全性研究が追い付かない状況を警告し、業界全体の開発ペース減速を訴える。今後はAIリスク評価機関METRに参加予定。
+
+`AI安全性` `DeepMind` `AIリスク` `ニール・ナンダ`
+
+### 3. [Algebraic Semantics of Governed Execution: Monoidal Cat](https://arxiv.org/abs/2605.01032)
 **3.6 ★★★☆☆** | arXiv cs.AI | 2026-05-06
 
 （APIキー未設定のためモックスコアを使用）
 
-### 3. [Offering Zero Data Retention for frontier models](https://openai.com/index/offering-zero-data-retention-for-frontier-models)
+### 4. [Offering Zero Data Retention for frontier models](https://openai.com/index/offering-zero-data-retention-for-frontier-models)
 **3.6 ★★★☆☆** | OpenAI Blog | 2026-08-19
 
 （スコアリングAPIエラー）
 
-### 4. [Paul Christiano joins OpenAI Foundation Board](https://openai.com/index/paul-christiano-joins-openai-foundation-board)
-**3.6 ★★★☆☆** | OpenAI Blog | 2026-09-09
-
-（スコアリングAPIエラー）
-
-### 5. [The AI policy window is open. We need to act.](https://openai.com/index/ai-policy-window)
+### 5. [Paul Christiano joins OpenAI Foundation Board](https://openai.com/index/paul-christiano-joins-openai-foundation-board)
 **3.6 ★★★☆☆** | OpenAI Blog | 2026-09-09
 
 （スコアリングAPIエラー）
@@ -52,7 +52,7 @@
 
 | 月 | 件数 |
 |-----|------|
-| 2026-12 | 3件 |
+| 2026-12 | 12件 |
 | 2026-10 | 13件 |
 | 2026-09 | 24件 |
 | 2026-08 | 3件 |

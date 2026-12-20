@@ -1,49 +1,56 @@
 # 画像・動画生成
 
-> 最終更新: 2026-12-13 09:23 UTC | 累計記事数: 4件
+> 最終更新: 2026-12-20 00:20 UTC | 累計記事数: 6件
 
 ## 概要
 
-画像・動画生成分野では、「動画の長尺化」と「商用サービスへの実装」が同時に進んでいます。Googleは動画生成AI「Gemini Omni 1.1 Flash」を公開し、直前10秒分の映像の文脈を参照しながら最長40秒まで動画を延長できるようになりました。数秒程度が主流だった生成動画が、広告やSNS向けの実用的な尺に近づいています。
+画像・動画生成分野では、大手テック企業による競争が一段と激しくなっています。Metaは「Muse Video 2」「Muse Image 2」を公開し、音声付きの動画を最大30秒生成できるほか、長編動画の制作にも対応しました。一方Googleも「Gemini Omni 1.1 Flash」で、直前10秒分の文脈を参照しながら最長40秒まで動画を延長できる機能を打ち出しており、「短尺クリップ」から「ストーリー性のある長尺コンテンツ」への進化が共通の潮流です。
 
-開発者向けの動きも活発で、GitHubでは動画生成を自動化する「agent skill」(AIエージェントに特定の作業を任せるための部品)の「video-shotcraft」が話題になっており、実際にレンダリング(映像の書き出し)を試す事例も出ています。また、画像生成AI「Stable Diffusion」を手がけるStability AIが資金調達に関する動きを見せており、画像生成の基盤を担う企業への投資が続いていることがうかがえます。ただし、この記事は詳細が確認できていないため、内容の確認が必要です。
+また、動画生成の工程を自動化する「エージェントスキル」(AIが複数の作業手順を自律的に実行する仕組み)がGitHubでトレンド入りするなど、開発者コミュニティでも実務活用に向けたツール整備が進んでいます。Stability AI(画像生成AI「Stable Diffusion」の開発元)の資金調達の動きも報じられており、業界全体で投資が続いている様子がうかがえます。
 
-さらにFANZAが、画風や色調を調整できる成人向けAI画像生成サービスを開始し、EC・コンテンツ配信事業者が生成AIを自社サービスに組み込む流れが明確になりました。一方で、成人向け領域では著作権や倫理面の運用ルールが問われやすく、他業種の企業にとっても、生成AI導入時の権利処理やガバナンス(管理体制)の参考事例となりそ
+ビジネス面では、マーケティング動画や商品画像の制作コスト削減が期待される一方、EC・成人向けコンテンツ領域での活用も取り上げられており、利用範囲の拡大に伴う倫理面・規制面の議論も今後の注目点です。
 
 ## 主要キーワード
 
-`AI画像生成` / `生成AI` / `FANZA` / `成人向けコンテンツ` / `EC`
+`生成AI` / `動画生成` / `Muse` / `Meta` / `AI画像生成` / `FANZA` / `成人向けコンテンツ` / `EC` / `マルチモーダル` / `API`
 
 ## 最新ニュース TOP5
 
-### 1. [Google、動画生成AI「Gemini Omni 1.1 Flash」公開　10秒分の文脈を参照して最長40](https://www.itmedia.co.jp/aiplus/article/2608/28/2000000878/)
+### 1. [Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画](https://www.itmedia.co.jp/news/article/2612/17/2000004107/)
+**3.6 ★★★☆☆** | ITmedia AI | 2026-12-17
+
+Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公開。最大30秒の音声付き動画生成と長編動画制作に対応し、API提供を開始した。
+
+`生成AI` `動画生成` `Muse` `Meta`
+
+### 2. [Google、動画生成AI「Gemini Omni 1.1 Flash」公開　10秒分の文脈を参照して最長40](https://www.itmedia.co.jp/aiplus/article/2608/28/2000000878/)
 **3.0 ★★★☆☆** | ITmedia AI | 2026-08-28
 
 （スコアリングAPIエラー）
 
-### 2. [GitHubトレンドの動画生成agent skill「video-shotcraft」を実際にレンダリングして](https://zenn.dev/matsushima_a/articles/day-012-video-shotcraft-ink-press-render)
+### 3. [GitHubトレンドの動画生成agent skill「video-shotcraft」を実際にレンダリングして](https://zenn.dev/matsushima_a/articles/day-012-video-shotcraft-ink-press-render)
 **3.0 ★★★☆☆** | Zenn AI トピック | 2026-10-11
 
 （スコアリングAPIエラー）
 
-### 3. [Stability AI, maker of image generator Stable Diffusion](https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/)
+### 4. [Stability AI, maker of image generator Stable Diffusion](https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/)
 **2.9 ★★☆☆☆** | TechCrunch AI | 2026-08-25
 
 （スコアリングAPIエラー）
 
-### 4. [FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/)
-**1.9 ★☆☆☆☆** | ITmedia AI | 2026-12-11
+### 5. [Meta’s Muse can now make images and videos, so brace fo](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
+**2.7 ★★☆☆☆** | TechCrunch AI | 2026-12-17
 
-成人向けECサイト「FANZA」がAI画像生成サービス「スタジオβ」の提供を開始。ユーザーは画風や色調を変更可能なAI生成画像の作成・投稿ができる。
+MetaのMuseエージェントが画像・動画生成機能を追加し、Meta各プラットフォーム上での共有が可能に。ホリデーシーズンにAI生成コンテンツの増加が予想される。
 
-`AI画像生成` `生成AI` `FANZA` `成人向けコンテンツ`
+`Meta` `Muse` `画像生成` `動画生成`
 
 
 ## 月別収集件数（時系列）
 
 | 月 | 件数 |
 |-----|------|
-| 2026-12 | 1件 |
+| 2026-12 | 3件 |
 | 2026-10 | 1件 |
 | 2026-08 | 2件 |
 
