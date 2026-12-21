@@ -1391,3 +1391,105 @@
 - レベル: 中級
 - 定義: 企業が自社開発したAIモデルの利用方法や配布範囲を意図的に制限する政策。
 - 出典: [Is Anthropic restricting AI research for safety — or to ‘kne](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+
+## 推論
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: 学習済みのAIモデルが新しい入力データに対して予測・出力を生成するプロセス。
+- 出典: [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
+
+## カーネル
+- 初出日: 2026-12-21
+- レベル: 上級
+- 定義: 特定のハードウェア（GPU/TPUなど）上で効率的に計算を実行するための最適化されたプログラムコード。
+- 出典: [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
+
+## パフォーマンス上限
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: 特定のハードウェア構成下で理論上到達可能な最大処理性能。メモリ帯域幅や演算能力で決定される。
+- 出典: [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)
+
+## オープンウェイト
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: AIモデルの学習済み重みパラメータが公開されており、誰でも自由に利用・改変できる形式。
+- 出典: [Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応](https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/)
+
+## パラメータ
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: ニューラルネットワークの学習可能な重みのこと。値が大きいほど表現力が高い。
+- 出典: [Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応](https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/)
+
+## 量子化
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: モデルの数値精度を低下させデータ容量やメモリ使用量を削減する技術。推論速度向上も期待できる。
+- 出典: [Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応](https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/)
+
+## PoC
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: Proof of Concept。概念実証段階を指し、実装する前にAIツールの実現可能性や効果を試験的に検証するプロセス。
+- 出典: [「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点](https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html)
+
+## 業務プロセス最適化
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: 企業の業務フロー全体を見直し、無駄を削減し効率を高めるための改善活動。AIツール導入時には特に重要。
+- 出典: [「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点](https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html)
+
+## データ主権
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: 国家や地域が自国内で生成・蓄積されたデータの所有権と管理権を保持する権利。AI開発において重要な要素。
+- 出典: [日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味](https://www.itmedia.co.jp/news/article/2612/21/2000004162/)
+
+## ブランドボイス
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: 企業や個人が一貫して表現する独自のコミュニケーションスタイル、言語的性格、トーン。
+- 出典: [AI顧客対応メールのプロンプト構築手順とブランドトーン点検リスト【コピペ用プロンプト2本＋16項目チェック】](https://zenn.dev/andyailab/articles/7bba68848f396f)
+
+## トーン定義
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: 文体や表現の形式・態度を明確に定義すること。AIが学習する際の重要なパラメータ。
+- 出典: [AI顧客対応メールのプロンプト構築手順とブランドトーン点検リスト【コピペ用プロンプト2本＋16項目チェック】](https://zenn.dev/andyailab/articles/7bba68848f396f)
+
+## セーフガード
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: AI安全性確保のための防御機構。AIが危険な使用や不適切な出力を防ぐための技術的・倫理的対策。
+- 出典: [Tech Watch 2026-12-21: 研究を任せる境界](https://zenn.dev/laiken/articles/20261221-tech-watch)
+
+## 公開重みモデル
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: モデルの重みパラメータが公開されているLLM。ユーザーが自社環境で利用・カスタマイズ可能。
+- 出典: [Tech Watch 2026-12-21: 研究を任せる境界](https://zenn.dev/laiken/articles/20261221-tech-watch)
+
+## Mistral 5
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: MistralとNVIDIAが共同開発した公開重みモデルシリーズ。高性能な軽量版（Nano、Flash）が提供される。
+- 出典: [Tech Watch 2026-12-21: 研究を任せる境界](https://zenn.dev/laiken/articles/20261221-tech-watch)
+
+## 半導体チップ
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: AI・機械学習計算に必要なGPUなどの電子部品。高性能チップは各国で戦略的重要物資とされている。
+- 出典: [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+
+## 予想パイプライン
+- 初出日: 2026-12-21
+- レベル: 中級
+- 定義: データ入力から予測結果出力までの一連の処理工程。機械学習モデルを用いた予測システムの流れ。
+- 出典: [知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 前編](https://zenn.dev/y24be/articles/horse-racing-ai-with-muse)
+
+## AIガードレール
+- 初出日: 2026-12-21
+- レベル: 初級
+- 定義: AI技術の悪用や危険性を防ぐための安全対策・制限措置の総称。
+- 出典: [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)

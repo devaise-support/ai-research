@@ -1,0 +1,589 @@
+[
+  {
+    "id": "30bc467cf00a",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source_name": "OpenAI Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary_raw": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "fetched_at": "2026-12-21T00:13:07.663445+00:00",
+    "source_type": "rss",
+    "score": 4.5,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "推論",
+        "level": "初級",
+        "definition": "学習済みのAIモデルが新しい入力データに対して予測・出力を生成するプロセス。"
+      },
+      {
+        "term": "カーネル",
+        "level": "上級",
+        "definition": "特定のハードウェア（GPU/TPUなど）上で効率的に計算を実行するための最適化されたプログラムコード。"
+      },
+      {
+        "term": "パフォーマンス上限",
+        "level": "中級",
+        "definition": "特定のハードウェア構成下で理論上到達可能な最大処理性能。メモリ帯域幅や演算能力で決定される。"
+      }
+    ],
+    "tags": [
+      "推論最適化",
+      "Etched",
+      "AI加速",
+      "カーネル最適化",
+      "パフォーマンス"
+    ],
+    "summary_ja": "OpenAIがEtchedチップ上でモデル推論を高速化し、28時間でKimi-K3カーネルを最適化して理論上限の97%のパフォーマンスを達成。推論速度の大幅な改善により、AI導入コストと遅延が削減される可能性がある。",
+    "target_clients": [
+      "クラウドサービス企業",
+      "AI推論サービス提供企業",
+      "エンタープライズAI導入企業",
+      "データセンター運営企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "edca78cdb551",
+    "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:29:15+00:00",
+    "summary_raw": "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。",
+    "fetched_at": "2026-12-21T00:13:08.602349+00:00",
+    "source_type": "rss",
+    "score": 3.8,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "オープンウェイト",
+        "level": "中級",
+        "definition": "AIモデルの学習済み重みパラメータが公開されており、誰でも自由に利用・改変できる形式。"
+      },
+      {
+        "term": "パラメータ",
+        "level": "中級",
+        "definition": "ニューラルネットワークの学習可能な重みのこと。値が大きいほど表現力が高い。"
+      },
+      {
+        "term": "量子化",
+        "level": "中級",
+        "definition": "モデルの数値精度を低下させデータ容量やメモリ使用量を削減する技術。推論速度向上も期待できる。"
+      },
+      {
+        "term": "コンテキスト",
+        "level": "中級",
+        "definition": "LLMが一度に処理できる入力テキストの最大長。長いほど文脈の維持が可能。"
+      },
+      {
+        "term": "マルチモーダル",
+        "level": "中級",
+        "definition": "テキスト・画像・動画など複数の種類のデータを入力として受け付けるAIモデル。"
+      }
+    ],
+    "tags": [
+      "Meta",
+      "Muse Glimmer",
+      "オープンウェイト",
+      "動画入力",
+      "ローカルAI",
+      "量子化"
+    ],
+    "summary_ja": "Metaがローカル実行対応のオープンウェイトAIモデル「Muse Glimmer 1.5」を公開。300億パラメータで動画入力と105万トークンコンテキストに対応し、同種モデルで性能首位。",
+    "target_clients": [
+      "制作プロダクション",
+      "コンテンツクリエーター",
+      "マーケティング代理店",
+      "ソフトウェア開発企業",
+      "AI活用スタートアップ",
+      "教育機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d42247ba7572",
+    "title": "「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:00:00+00:00",
+    "summary_raw": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+    "fetched_at": "2026-12-21T00:13:08.602404+00:00",
+    "source_type": "rss",
+    "score": 3.75,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "PoC",
+        "level": "中級",
+        "definition": "Proof of Concept。概念実証段階を指し、実装する前にAIツールの実現可能性や効果を試験的に検証するプロセス。"
+      },
+      {
+        "term": "業務プロセス最適化",
+        "level": "初級",
+        "definition": "企業の業務フロー全体を見直し、無駄を削減し効率を高めるための改善活動。AIツール導入時には特に重要。"
+      }
+    ],
+    "tags": [
+      "AI導入",
+      "PoC",
+      "業務効率化",
+      "デジタル変革",
+      "プロセス最適化"
+    ],
+    "summary_ja": "AI導入後の現場への実装を阻む要因を分析し、PoC止まりから脱却した企業の事例（30分の業務を2分に短縮）から、業務プロセス見直しと人・AI役割分担の重要性を解説する。",
+    "target_clients": [
+      "製造業",
+      "金融機関",
+      "保険会社",
+      "事務処理業務が多い企業",
+      "バックオフィス部門",
+      "コンタクトセンター"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "c70118ea34aa",
+    "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+    "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+    "source_name": "ITmedia AI",
+    "category": "日本国内AI動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:00:00+00:00",
+    "summary_raw": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
+    "fetched_at": "2026-12-21T00:13:08.602435+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ソブリンAI",
+        "level": "中級",
+        "definition": "特定国家が自国の重要データやAIシステムの運用を独自に管理・統制するAI構想。技術的独立と数主権を目指す。"
+      },
+      {
+        "term": "データ主権",
+        "level": "中級",
+        "definition": "国家や地域が自国内で生成・蓄積されたデータの所有権と管理権を保持する権利。AI開発において重要な要素。"
+      }
+    ],
+    "tags": [
+      "ソブリンAI",
+      "AI政策",
+      "日本国内AI動向",
+      "データ主権",
+      "地政学的リスク"
+    ],
+    "summary_ja": "米国のAIアクセス制限により、日本の「ソブリンAI」戦略の必要性が高まる中、政策・開発・支援の専門家3人が、国産モデル構築やデータ国内配置の本質的課題について言及。日本企業が見落としやすい視点を提示。",
+    "target_clients": [
+      "情報通信企業",
+      "金融機関",
+      "官公庁",
+      "大規模製造業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2005e3ffee4a",
+    "title": "AI顧客対応メールのプロンプト構築手順とブランドトーン点検リスト【コピペ用プロンプト2本＋16項目チェック】",
+    "url": "https://zenn.dev/andyailab/articles/7bba68848f396f",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:19:56+00:00",
+    "summary_raw": "「この度はお問い合わせいただき……」。AIに顧客メールを書かせると、だいたいこの一文から始まる。 AIを使った顧客対応メールの作成で、このような違和感を覚えたことはないだろうか。 この記事の結論： 自社のブランドボイスをAIに正確に認識させるための「定義シート」の作り方。 「いかにもAIが書いた」というロボット感や、自社らしさのない丁寧すぎる謝罪文は、読んだ相手に冷たい印象を与える。 かといって、毎回人間がゼロから書き直していては、導入した意味がない。 この記事では、AIに自社のブランドトーンを正確に学習させ、ぶれないメール文面を出力させるためのプロンプト構築手順と、送信前の点検リストを...",
+    "fetched_at": "2026-12-21T00:13:08.190537+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "LLMに対して効果的な指示文（プロンプト）を設計し、望む出力を引き出すための技術・スキル。"
+      },
+      {
+        "term": "ブランドボイス",
+        "level": "初級",
+        "definition": "企業や個人が一貫して表現する独自のコミュニケーションスタイル、言語的性格、トーン。"
+      },
+      {
+        "term": "トーン定義",
+        "level": "中級",
+        "definition": "文体や表現の形式・態度を明確に定義すること。AIが学習する際の重要なパラメータ。"
+      }
+    ],
+    "tags": [
+      "プロンプトエンジニアリング",
+      "顧客対応",
+      "ブランドトーン",
+      "LLM活用",
+      "実務テクニック",
+      "メール自動化"
+    ],
+    "summary_ja": "AIが生成する顧客対応メールの「ロボット感」を排除するため、ブランドトーンを正確に定義するプロンプト構築手順と16項目のチェックリストを提供。実務で使えるコピペ用プロンプト2本を含む。",
+    "target_clients": [
+      "通販・EC企業",
+      "カスタマーサービス企業",
+      "SaaS企業",
+      "オンラインストア",
+      "問い合わせ対応が多い企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "8f836f6ce8fb",
+    "title": "Tech Watch 2026-12-21: 研究を任せる境界",
+    "url": "https://zenn.dev/laiken/articles/20261221-tech-watch",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:29:37+00:00",
+    "summary_raw": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 研究を支援するモデルに、研究そのものの設計をどこまで任せられるのだろう。手を動かす速度が上がるほど、研究者が把握していない判断も増える。道具の能力ではなく、任せた後に何を見られるかを考えたい。 Mistral 5 Nano and Flash Mistral 5 は、NVIDIA と共同開発した公開重みモデル群のプレビュー。Nano と Flash を提供し、自社基盤や API で試せる。 ※7日以内 Expanding our safeguards on AI research Anthropic は、次の O...",
+    "fetched_at": "2026-12-21T00:13:08.190505+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "セーフガード",
+        "level": "中級",
+        "definition": "AI安全性確保のための防御機構。AIが危険な使用や不適切な出力を防ぐための技術的・倫理的対策。"
+      },
+      {
+        "term": "公開重みモデル",
+        "level": "中級",
+        "definition": "モデルの重みパラメータが公開されているLLM。ユーザーが自社環境で利用・カスタマイズ可能。"
+      },
+      {
+        "term": "Mistral 5",
+        "level": "初級",
+        "definition": "MistralとNVIDIAが共同開発した公開重みモデルシリーズ。高性能な軽量版（Nano、Flash）が提供される。"
+      }
+    ],
+    "tags": [
+      "AI研究",
+      "AIエージェント",
+      "Mistral 5",
+      "セーフガード",
+      "研究倫理",
+      "LLM"
+    ],
+    "summary_ja": "AIが研究を支援する時代において、研究の設計や判断をどこまでAIに任せるべきかという問題提起。Mistral 5やAnthropicのセーフガード強化など、AI研究開発における倫理と実践の境界について考察している。",
+    "target_clients": [
+      "研究機関",
+      "大学",
+      "AI開発企業",
+      "コンサルティング会社",
+      "ソフトウェア開発会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "4792c1bb8f4a",
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-20T21:05:06+00:00",
+    "summary_raw": "The House could take up the bill on Monday.",
+    "fetched_at": "2026-12-21T00:13:08.789746+00:00",
+    "source_type": "rss",
+    "score": 2.71,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "半導体チップ",
+        "level": "初級",
+        "definition": "AI・機械学習計算に必要なGPUなどの電子部品。高性能チップは各国で戦略的重要物資とされている。"
+      }
+    ],
+    "tags": [
+      "半導体",
+      "輸出規制",
+      "米国政策",
+      "AI産業",
+      "チップ",
+      "地政学的リスク"
+    ],
+    "summary_ja": "米国上院が半導体チップの新しい輸出規制法案を可決し、下院が月曜日に審議する見通し。AI開発に必要な高性能チップの国際流通に影響を及ぼす可能性がある。",
+    "target_clients": [
+      "AI開発企業",
+      "機械学習プラットフォーム企業",
+      "クラウドサービス提供企業",
+      "テック系スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e699e49e2db9",
+    "title": "知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 前編",
+    "url": "https://zenn.dev/y24be/articles/horse-racing-ai-with-muse",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-20T23:44:45+00:00",
+    "summary_raw": "以前から気になっていた「競馬予想AI」を、Museと一緒に作ることにしました。 とはいえ、私は機械学習の専門家ではありません。競馬は好きですが、「AI予想の仕組みをどう構築すればいいのか」は何も分からない状態からのスタートでした。 そこで、Museに聞きながら壁打ちして設計を考えるところから始めました。この記事は、その設計の考え方と、実際に作っていく過程の記録です。 先に書いておくと、このシステムは土台からモデル、予想パイプラインまで一通り構築できましたが、2026/12/21時点では、仮想運用での検証を始めた段階です。なのでこの記事は「勝てるAIができました」という話ではなく、「何も分...",
+    "fetched_at": "2026-12-21T00:13:08.190460+00:00",
+    "source_type": "rss",
+    "score": 2.1,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Muse",
+        "level": "初級",
+        "definition": "AIアシスタント。ユーザーが質問や相談に応じて、AI開発やプログラミングの支援を行う。"
+      },
+      {
+        "term": "予想パイプライン",
+        "level": "中級",
+        "definition": "データ入力から予測結果出力までの一連の処理工程。機械学習モデルを用いた予測システムの流れ。"
+      }
+    ],
+    "tags": [
+      "競馬予想",
+      "AI開発",
+      "Muse",
+      "機械学習",
+      "個人プロジェクト",
+      "LLMとの対話"
+    ],
+    "summary_ja": "機械学習の知識がない状態から、AIアシスタント「Muse」と対話しながら競馬予想AIシステムを構築するプロセスを記録。設計思考から実装、検証段階までの開発プロセスを詳述しており、実際の勝率検証はまだ途上段階。",
+    "target_clients": [
+      "競馬ファン",
+      "個人投資家"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "3c8ab643b440",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-20T21:48:42+00:00",
+    "summary_raw": "\"If it replaces human creativity, then there's a problem.\"",
+    "fetched_at": "2026-12-21T00:13:08.789713+00:00",
+    "source_type": "rss",
+    "score": 1.57,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、動画などの創作的なコンテンツを自動生成するAI技術の総称。"
+      }
+    ],
+    "tags": [
+      "映画制作",
+      "AI倫理",
+      "クリエイティブAI",
+      "デューン",
+      "監督"
+    ],
+    "summary_ja": "『デューン』の監督がAIの使用を否定し、「AIが人間の創造性を置き換えるなら問題がある」とコメント。映画制作におけるAI利用への慎重な姿勢を示した。",
+    "target_clients": [
+      "映画制作会社",
+      "映像制作プロダクション",
+      "エンターテインメント企業"
+    ],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "3856b089fcb2",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-20T17:26:34+00:00",
+    "summary_raw": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "fetched_at": "2026-12-21T00:13:08.789775+00:00",
+    "source_type": "rss",
+    "score": 1.33,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 1,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIガードレール",
+        "level": "初級",
+        "definition": "AI技術の悪用や危険性を防ぐための安全対策・制限措置の総称。"
+      }
+    ],
+    "tags": [
+      "AI規制",
+      "AI安全性",
+      "エンターテイメント",
+      "啓発"
+    ],
+    "summary_ja": "俳優ティモシー・シャラメがSNLの司会を務めた際に、AI業界に対してガードレール（安全対策）の実装を求めるメッセージを発表した。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]
