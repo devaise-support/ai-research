@@ -1493,3 +1493,117 @@
 - レベル: 初級
 - 定義: AI技術の悪用や危険性を防ぐための安全対策・制限措置の総称。
 - 出典: [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+
+## Agentic RAG
+- 初出日: 2026-12-22
+- レベル: 上級
+- 定義: AIエージェントがRAGシステムと連携し、複数ステップで情報検索と推論を行う高度な構成。
+- 出典: [Knowledge Assistant概要 ‐ RAGシステムを10ヶ月運用したので色々まとめてみた](https://zenn.dev/76hata/articles/tmp-20261222044133)
+
+## Knowledge Assistant
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: 複数のAIが共有できる知識基盤システム。資料やドキュメントを統一的に管理・検索可能にする。
+- 出典: [Knowledge Assistant概要 ‐ RAGシステムを10ヶ月運用したので色々まとめてみた](https://zenn.dev/76hata/articles/tmp-20261222044133)
+
+## LFM3
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: Liquid AIが開発した言語基盤モデル。軽量で高速推論が特徴。
+- 出典: [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 dr](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+
+## DFlash2
+- 初出日: 2026-12-22
+- レベル: 上級
+- 定義: ドラフト生成と投機的デコーディングを組み合わせた推論最適化技術。推論速度を大幅に向上させる。
+- 出典: [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 dr](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+
+## ドラフター
+- 初出日: 2026-12-22
+- レベル: 上級
+- 定義: 投機的デコーディングにおいて、高速な候補生成に用いられる軽量モデル。
+- 出典: [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 dr](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+
+## Muse Network
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: 複数のパーソナルAIエージェント（Muse）を相互接続し、エージェント同士が協調して業務を実行するネットワーク機能。
+- 出典: [Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行](https://www.itmedia.co.jp/news/article/2612/22/2000004273/)
+
+## ローコード開発
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: コード記述を最小限にし、ビジュアル設計やAIによる自動生成を活用してアプリケーションを構築する開発手法。
+- 出典: [第九弾 Bee Admin 開発記録](https://zenn.dev/narasuzume/articles/1c3d9ce5e2030e)
+
+## プロトタイピング
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: 本格的な開発前に、機能や仕様を試験的に実装・検証するプロセス。AIにより高速化が可能。
+- 出典: [第九弾 Bee Admin 開発記録](https://zenn.dev/narasuzume/articles/1c3d9ce5e2030e)
+
+## AI labs
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: AI技術の研究開発を行う企業や組織。大規模言語モデルやジェネレーティブAIを開発する業界プレイヤー。
+- 出典: [Microsoft CEO blasts AI labs for creating a cybersecurity cr](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+
+## サイバーセキュリティ危機
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: AI技術の急速な展開に伴い、セキュリティ脅威が増加している状況。悪意のある利用やシステム侵害のリスク。
+- 出典: [Microsoft CEO blasts AI labs for creating a cybersecurity cr](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+
+## セキュリティモデル
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: 特定の安全・セキュリティ用途に最適化されたAIモデル。攻撃検知やシステム防御などのタスクに対応する。
+- 出典: [OpenAI is loosening restrictions on its models for cybersecu](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+
+## アライメント
+- 初出日: 2026-12-22
+- レベル: 上級
+- 定義: AIモデルの安全制限・ポリシー設定。用途に応じて緩和・強化される使用可能性の制御メカニズム。
+- 出典: [OpenAI is loosening restrictions on its models for cybersecu](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+
+## Plan Mode
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: AIエージェントが実行前に行動計画を明示的に生成・確認するモード。ユーザーの承認を経由する制御パターン。
+- 出典: [AIエージェントの各種モード、実はちゃんと理解していなかったので調べてみた](https://zenn.dev/hybridworks_10x/articles/1db34fd8f44e6f)
+
+## Auto Mode
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: AIエージェントが人間の介入なく自動的に行動を実行するモード。効率性が高いが制御性を低下させる。
+- 出典: [AIエージェントの各種モード、実はちゃんと理解していなかったので調べてみた](https://zenn.dev/hybridworks_10x/articles/1db34fd8f44e6f)
+
+## Permissions
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: AIエージェントが実行可能な操作の権限を制限するアクセス制御機構。セキュリティとガバナンスを強化。
+- 出典: [AIエージェントの各種モード、実はちゃんと理解していなかったので調べてみた](https://zenn.dev/hybridworks_10x/articles/1db34fd8f44e6f)
+
+## Sandbox
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: AIエージェントの実行環境を隔離し、副作用や外部への影響を制限する保護メカニズム。従来の環境概念とは異なる制御層。
+- 出典: [AIエージェントの各種モード、実はちゃんと理解していなかったので調べてみた](https://zenn.dev/hybridworks_10x/articles/1db34fd8f44e6f)
+
+## AIアシスタント
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: ユーザーの質問や指示に対応し、情報提供やタスク実行を支援するAI。
+- 出典: [Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで](https://www.itmedia.co.jp/news/article/2612/22/2000004275/)
+
+## Alexa for Shopping
+- 初出日: 2026-12-22
+- レベル: 中級
+- 定義: AmazonのAlexaプラットフォームに組み込まれた、会話型の買い物支援機能。
+- 出典: [Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで](https://www.itmedia.co.jp/news/article/2612/22/2000004275/)
+
+## AI検索
+- 初出日: 2026-12-22
+- レベル: 初級
+- 定義: AI技術を活用して検索結果の生成や最適化を行う検索サービス。
+- 出典: [Google blames ‘editorial lapse’ for deleted blog post on AI ](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)

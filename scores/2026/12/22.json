@@ -1,0 +1,611 @@
+[
+  {
+    "id": "19279293b22c",
+    "title": "Knowledge Assistant概要 ‐ RAGシステムを10ヶ月運用したので色々まとめてみた",
+    "url": "https://zenn.dev/76hata/articles/tmp-20261222044133",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-21T20:44:41+00:00",
+    "summary_raw": "いわゆるAgentic RAGといわれるものを作成、実務運用を開始してからちょうど10ヶ月経過しました。 その間様々な成功や失敗、機能追加や障害などが発生したので、この場を借りて少しずつその記録をまとめていこうと思います。 第１回目として、まずは現行運用しているこのシステムについて整理してみます。 「通知が毎日から週1回に変わったのは、なぜだろう？」 今の仕様書に「毎週月曜に通知する」としか書かれていなければ、変更の理由まではわかりません。以前の仕様書や、変更を決めたときの議事録も読みたいところです。 KAは、こうした資料をまとめて保存し、複数のAIが検索できるようにする知識基盤です。P...",
+    "fetched_at": "2026-12-22T02:33:00.634151+00:00",
+    "source_type": "rss",
+    "score": 4.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "RAG",
+        "level": "中級",
+        "definition": "Retrieval-Augmented Generation。外部の知識ベースから関連情報を検索し、それを基にLLMが回答を生成する手法。"
+      },
+      {
+        "term": "Agentic RAG",
+        "level": "上級",
+        "definition": "AIエージェントがRAGシステムと連携し、複数ステップで情報検索と推論を行う高度な構成。"
+      },
+      {
+        "term": "Knowledge Assistant",
+        "level": "中級",
+        "definition": "複数のAIが共有できる知識基盤システム。資料やドキュメントを統一的に管理・検索可能にする。"
+      }
+    ],
+    "tags": [
+      "RAG",
+      "Agentic RAG",
+      "Knowledge Assistant",
+      "LLM運用",
+      "実装ノウハウ",
+      "知識基盤"
+    ],
+    "summary_ja": "10ヶ月間のAgentic RAGシステム運用経験をまとめた技術記事。Knowledge Assistant（KA）という知識基盤の構築・運用ノウハウ、成功事例と失敗例、実装上の課題と解決方法を詳述している。",
+    "target_clients": [
+      "SaaS企業",
+      "システムインテグレーター",
+      "コンサルティング会社",
+      "大規模製造業",
+      "金融機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "67626c11204e",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source_name": "Hugging Face Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-21T18:12:39+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-22T02:33:00.453613+00:00",
+    "source_type": "rss",
+    "score": 3.8,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LFM3",
+        "level": "中級",
+        "definition": "Liquid AIが開発した言語基盤モデル。軽量で高速推論が特徴。"
+      },
+      {
+        "term": "DFlash2",
+        "level": "上級",
+        "definition": "ドラフト生成と投機的デコーディングを組み合わせた推論最適化技術。推論速度を大幅に向上させる。"
+      },
+      {
+        "term": "ドラフター",
+        "level": "上級",
+        "definition": "投機的デコーディングにおいて、高速な候補生成に用いられる軽量モデル。"
+      }
+    ],
+    "tags": [
+      "LFM3",
+      "DFlash2",
+      "エッジAI",
+      "推論最適化",
+      "モバイルAI",
+      "Liquid AI"
+    ],
+    "summary_ja": "Liquid AIがLFM3モデルをDFlash2ドラフター技術により最大4.5倍高速化し、ラップトップやスマートフォンで効率的に実行可能にした。推論性能の向上により、エッジデバイスでの生成AI活用が現実的になる。",
+    "target_clients": [
+      "スマートフォンアプリ開発会社",
+      "エッジAI企業",
+      "モバイル検索サービス",
+      "オンデバイスAI活用企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "fea86868abb7",
+    "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+    "source_name": "ITmedia AI",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T01:31:26+00:00",
+    "summary_raw": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+    "fetched_at": "2026-12-22T02:33:01.233854+00:00",
+    "source_type": "rss",
+    "score": 3.65,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を受けて自律的に行動し、特定のタスクを実行するAIシステム。外部ツールやシステムと連携できる。"
+      },
+      {
+        "term": "Muse",
+        "level": "中級",
+        "definition": "Meta が開発したパーソナルAIエージェント。ユーザーの日常業務をサポートし、他のMuseエージェントとの連携が可能。"
+      },
+      {
+        "term": "Muse Network",
+        "level": "中級",
+        "definition": "複数のパーソナルAIエージェント（Muse）を相互接続し、エージェント同士が協調して業務を実行するネットワーク機能。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "Muse",
+      "Meta",
+      "パーソナルAI",
+      "日程調整",
+      "自動化"
+    ],
+    "summary_ja": "Metaが複数のパーソナルAIエージェント「Muse」を相互接続する「Muse Network」を発表。ユーザー間で日程調整や共同作業の代行が可能になり、相手ごとに細かく共有ルールを設定できる。",
+    "target_clients": [
+      "IT企業",
+      "コンサルティング企業",
+      "人事部門",
+      "プロジェクト管理企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "c326b315f146",
+    "title": "第九弾 Bee Admin 開発記録",
+    "url": "https://zenn.dev/narasuzume/articles/1c3d9ce5e2030e",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-21T20:06:53+00:00",
+    "summary_raw": "Bee Adminは、AIを利用した共同制作SYSTEMですが、Bee Adminそのものの開発にもAIを利用しています。 プログラムを書かせるだけではありません。 基本構想、仕様の検討、画面設計、プログラムの実装、動作検証、問題点の分析、仕様変更に至るまで、AIと議論しながら開発を進めています。 従来のSYSTEM開発では、仕様を決め、設計書を作成し、プログラムを実装するという工程が一般的でした。 しかし、AIと一緒に開発していると、この工程の時間的な関係が変わってきます。 構想を伝えると、短時間で試作品が出来上がります。 実際に操作してみると、頭の中で考えていた仕様では気付かなかった...",
+    "fetched_at": "2026-12-22T02:33:00.634194+00:00",
+    "source_type": "rss",
+    "score": 3.45,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を理解し、自律的に複数のタスクを遂行するAIシステム。ここではシステム開発の各工程で開発者と協働する存在。"
+      },
+      {
+        "term": "ローコード開発",
+        "level": "中級",
+        "definition": "コード記述を最小限にし、ビジュアル設計やAIによる自動生成を活用してアプリケーションを構築する開発手法。"
+      },
+      {
+        "term": "プロトタイピング",
+        "level": "初級",
+        "definition": "本格的な開発前に、機能や仕様を試験的に実装・検証するプロセス。AIにより高速化が可能。"
+      }
+    ],
+    "tags": [
+      "AI開発",
+      "ローコード開発",
+      "AIエージェント",
+      "システム開発",
+      "プロトタイピング",
+      "AI協働開発"
+    ],
+    "summary_ja": "AIを活用したシステム開発プラットフォーム「Bee Admin」の開発過程を記録した記事。AIとの協働開発により、従来の要件定義→設計→実装の工程が短縮・並行化される実例を紹介。開発効率化と迅速なプロトタイピングの可能性を示している。",
+    "target_clients": [
+      "IT企業",
+      "SaaS企業",
+      "スタートアップ",
+      "システム開発会社",
+      "デジタル化推進企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d6a857fefe9d",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-21T21:55:48+00:00",
+    "summary_raw": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "fetched_at": "2026-12-22T02:33:01.676964+00:00",
+    "source_type": "rss",
+    "score": 3.42,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI labs",
+        "level": "初級",
+        "definition": "AI技術の研究開発を行う企業や組織。大規模言語モデルやジェネレーティブAIを開発する業界プレイヤー。"
+      },
+      {
+        "term": "サイバーセキュリティ危機",
+        "level": "初級",
+        "definition": "AI技術の急速な展開に伴い、セキュリティ脅威が増加している状況。悪意のある利用やシステム侵害のリスク。"
+      }
+    ],
+    "tags": [
+      "サイバーセキュリティ",
+      "AI倫理",
+      "Microsoft",
+      "Satya Nadella",
+      "AIラボ批判"
+    ],
+    "summary_ja": "MicrosoftのCEO・サティア・ナデラがAIラボ企業を批判し、サイバーセキュリティの危機を招きながらそれを商機に変えていると指摘。AIセキュリティの倫理的課題に関する重要な提言。",
+    "target_clients": [
+      "IT企業",
+      "金融機関",
+      "通信企業",
+      "ソフトウェア開発企業",
+      "情報セキュリティサービス企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "66b63f25964e",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-21T21:35:40+00:00",
+    "summary_raw": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "fetched_at": "2026-12-22T02:33:01.676995+00:00",
+    "source_type": "rss",
+    "score": 3.09,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "セキュリティモデル",
+        "level": "初級",
+        "definition": "特定の安全・セキュリティ用途に最適化されたAIモデル。攻撃検知やシステム防御などのタスクに対応する。"
+      },
+      {
+        "term": "アライメント",
+        "level": "上級",
+        "definition": "AIモデルの安全制限・ポリシー設定。用途に応じて緩和・強化される使用可能性の制御メカニズム。"
+      }
+    ],
+    "tags": [
+      "OpenAI",
+      "cybersecurity",
+      "サイバーセキュリティ",
+      "エンタープライズ",
+      "AI安全性",
+      "脆弱性診断"
+    ],
+    "summary_ja": "OpenAIがエンタープライズ企業からの要望に応え、サイバーセキュリティ専門家向けの新モデルをリリース。システムのパッチ適用を迅速化する目的で、既存の安全制限を緩和。",
+    "target_clients": [
+      "情報セキュリティ企業",
+      "大手IT企業のセキュリティチーム",
+      "ペネトレーションテスト企業",
+      "クラウドサービス提供者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "540d18a7816b",
+    "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+    "source_name": "ITmedia AI",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T01:38:41+00:00",
+    "summary_raw": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。",
+    "fetched_at": "2026-12-22T02:33:01.233835+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を受けて自律的に行動計画を立て、複数のタスクを順序立てて実行するAIシステム。"
+      },
+      {
+        "term": "Muse",
+        "level": "初級",
+        "definition": "Meta社が開発したAIエージェント。外部サービスとの連携により、業務自動化を実現する。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "Meta",
+      "Muse",
+      "業務自動化",
+      "生産性向上"
+    ],
+    "summary_ja": "MetaのAIエージェント「Muse」は、指示のみで情報収集やメール送信、外部サービス操作を自動実行できるツール。SNSで話題となっており、企業での実装可能性が検討されている。",
+    "target_clients": [
+      "人材紹介企業",
+      "コンサルティング会社",
+      "マーケティング代理店",
+      "カスタマーサポート",
+      "事務代行業",
+      "オンライン教育"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "6952f7c80b24",
+    "title": "AIエージェントの各種モード、実はちゃんと理解していなかったので調べてみた",
+    "url": "https://zenn.dev/hybridworks_10x/articles/1db34fd8f44e6f",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-21T20:00:52+00:00",
+    "summary_raw": "現在、AI駆動開発に取り組む中で、AIエージェントのハーネス設計を進めています。設計の精度を高めるためには、エージェントが提供する制御機構をきちんと理解しておく必要があります。 Plan Mode、Auto Mode、Permissions、Sandbox。日常的にClaude Codeを使っているので、それなりに理解しているつもりだったんですね。ところが、それぞれが何を制御し、互いにどう関係しているのかを説明しようとすると、意外と曖昧でした。 特に引っかかったのが、Sandboxという言葉。これまでのシステム開発では、実験や検証を行うための環境というイメージが強くあり、その理解のままで...",
+    "fetched_at": "2026-12-22T02:33:00.634221+00:00",
+    "source_type": "rss",
+    "score": 2.8,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のために自律的に行動を計画・実行し、環境と相互作用するAIシステム。外部ツールやAPIを利用可能。"
+      },
+      {
+        "term": "Plan Mode",
+        "level": "中級",
+        "definition": "AIエージェントが実行前に行動計画を明示的に生成・確認するモード。ユーザーの承認を経由する制御パターン。"
+      },
+      {
+        "term": "Auto Mode",
+        "level": "中級",
+        "definition": "AIエージェントが人間の介入なく自動的に行動を実行するモード。効率性が高いが制御性を低下させる。"
+      },
+      {
+        "term": "Permissions",
+        "level": "中級",
+        "definition": "AIエージェントが実行可能な操作の権限を制限するアクセス制御機構。セキュリティとガバナンスを強化。"
+      },
+      {
+        "term": "Sandbox",
+        "level": "中級",
+        "definition": "AIエージェントの実行環境を隔離し、副作用や外部への影響を制限する保護メカニズム。従来の環境概念とは異なる制御層。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "Claude Code",
+      "制御機構",
+      "ハーネス設計",
+      "開発"
+    ],
+    "summary_ja": "AI エージェント（Claude Code）の制御機構（Plan Mode、Auto Mode、Permissions、Sandbox）について、実装者の視点から各機能の役割と相互関係を整理・解説。システム開発における従来の Sandbox 概念との違いを含めて検討。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "AI導入企業",
+      "システムインテグレーター",
+      "AI研究機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ffb666ad8094",
+    "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T02:14:07+00:00",
+    "summary_raw": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
+    "fetched_at": "2026-12-22T02:33:01.233800+00:00",
+    "source_type": "rss",
+    "score": 2.5,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIアシスタント",
+        "level": "初級",
+        "definition": "ユーザーの質問や指示に対応し、情報提供やタスク実行を支援するAI。"
+      },
+      {
+        "term": "Alexa for Shopping",
+        "level": "中級",
+        "definition": "AmazonのAlexaプラットフォームに組み込まれた、会話型の買い物支援機能。"
+      }
+    ],
+    "tags": [
+      "Amazon",
+      "AIアシスタント",
+      "Alexa for Shopping",
+      "eコマース",
+      "マルチチャネル販売"
+    ],
+    "summary_ja": "Amazonが第三者のAIアシスタント「Instinct」と提携し、iMessageやRCSでの買い物相談に対応。AIが商品提案を行い、決済はAmazonプラットフォームで実行する新しい販売チャネル。",
+    "target_clients": [
+      "eコマース企業",
+      "小売業",
+      "オンラインマーケットプレイス運営者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "8beb6d76e9cf",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-21T20:14:47+00:00",
+    "summary_raw": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "fetched_at": "2026-12-22T02:33:01.677020+00:00",
+    "source_type": "rss",
+    "score": 2.37,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI検索",
+        "level": "初級",
+        "definition": "AI技術を活用して検索結果の生成や最適化を行う検索サービス。"
+      }
+    ],
+    "tags": [
+      "Google",
+      "AI検索",
+      "企業声明",
+      "ブログ削除",
+      "トラフィック"
+    ],
+    "summary_ja": "Googleが削除したブログ記事は「編集上の誤り」だと説明し、AI検索とトラフィック低下について過度に広い枠組みで書かれていたと釈明した。",
+    "target_clients": [
+      "IT企業",
+      "デジタルマーケティング会社",
+      "SEO対策企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": true
+    }
+  }
+]
