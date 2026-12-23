@@ -1,0 +1,596 @@
+[
+  {
+    "id": "485b3725f878",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source_name": "OpenAI Blog",
+    "category": "LLM・基盤モデル",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-22T19:00:00+00:00",
+    "summary_raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "fetched_at": "2026-12-23T01:02:42.033191+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 5,
+      "novelty": 4,
+      "business_value": 5,
+      "learning_value": 3,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "GPT-6.3 Astra",
+        "level": "初級",
+        "definition": "OpenAIが開発した最新の大規模言語モデル。金融サービス向けに最適化され、複雑な金融推論と分析能力を備えている。"
+      },
+      {
+        "term": "金融推論（Financial Reasoning）",
+        "level": "中級",
+        "definition": "AIが財務データや市場情報を分析し、投資判断や財務評価を行う能力。複数の金融指標を統合的に処理する機能。"
+      },
+      {
+        "term": "企業スクリーニング",
+        "level": "中級",
+        "definition": "特定の条件に基づいて企業を自動抽出・分類する技術。AIが財務指標や事業内容を高速に評価する。"
+      }
+    ],
+    "tags": [
+      "GPT-6.3 Astra",
+      "ChatGPT",
+      "金融サービス",
+      "Financial AI",
+      "金融推論",
+      "エンタープライズAI"
+    ],
+    "summary_ja": "OpenAIが金融サービス向けの新ChatGPTにGPT-6.3 Astraを搭載し、金融推論能力の強化、検索機能の改善、企業スクリーニングツール、財務データの拡張を実現。金融業界向けの高度なAIソリューションが登場。",
+    "target_clients": [
+      "証券会社",
+      "銀行",
+      "保険会社",
+      "投資信託会社",
+      "ファンド運用会社",
+      "金融コンサルティング企業",
+      "会計事務所"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "3df0162a4f68",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source_name": "Google DeepMind Blog",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-22T14:02:46+00:00",
+    "summary_raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "fetched_at": "2026-12-23T01:02:42.197773+00:00",
+    "source_type": "rss",
+    "score": 4.68,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断し、目標達成のために外部ツール・API・データベースと連携して動作するAIシステム。"
+      },
+      {
+        "term": "セキュリティ監視",
+        "level": "中級",
+        "definition": "AIエージェントの動作をリアルタイムで監視し、不正・危険な動作を検出・防止するプロセス。"
+      },
+      {
+        "term": "オーバーサイト",
+        "level": "上級",
+        "definition": "AIシステムの安全性・透明性を確保するため、人間が継続的に監視・管理する手法。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "セキュリティ",
+      "安全性",
+      "リアルタイム監視",
+      "Google DeepMind"
+    ],
+    "summary_ja": "Google DeepMindが開発したAIエージェント向けのリアルタイム安全監視システムの初期評価。エージェントの動作をリアルタイムで監視し、安全性を確保する組み込みセキュリティ機構について紹介。",
+    "target_clients": [
+      "金融機関",
+      "医療機関",
+      "情報セキュリティ企業",
+      "大規模SaaS企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "06fdaa151d39",
+    "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary_raw": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+    "fetched_at": "2026-12-23T01:02:43.058269+00:00",
+    "source_type": "rss",
+    "score": 3.95,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "DWH",
+        "level": "中級",
+        "definition": "Data Warehouse。企業データを統合・整理・保管し、分析用に最適化されたデータベース基盤。"
+      },
+      {
+        "term": "データレイク",
+        "level": "中級",
+        "definition": "構造化・非構造化データを大量に保管できる統合データ貯蔵庫で、AI学習やアドホック分析に活用される。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動するAIシステムで、複数のツールやデータソースを連携・統御する。"
+      },
+      {
+        "term": "オーケストレーション",
+        "level": "中級",
+        "definition": "複数のプロセスやシステムを自動で統合・調整・実行する仕組み。AIエージェント管理では各エージェントの動作を制御する。"
+      }
+    ],
+    "tags": [
+      "Databricks",
+      "データレイク",
+      "AIエージェント",
+      "DWH",
+      "エンタープライズAI",
+      "楽天",
+      "みずほ"
+    ],
+    "summary_ja": "楽天とみずほがDatabricksイベントで、SQL不要のデータ活用基盤とAIエージェント管理の実装事例を紹介。大規模企業向けのDWH統合とAIオーケストレーション戦略を公開。",
+    "target_clients": [
+      "金融機関",
+      "大手小売",
+      "保険会社",
+      "オンラインモール運営企業",
+      "データ駆動型企業全般"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "56c1e87b7746",
+    "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary_raw": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+    "fetched_at": "2026-12-23T01:02:43.058218+00:00",
+    "source_type": "rss",
+    "score": 3.75,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "人月計算",
+        "level": "初級",
+        "definition": "エンジニアの労働量を「人数×月数」で定量し、IT開発の見積もりや契約の基準とする従来的な計価方式。"
+      },
+      {
+        "term": "成果型課金",
+        "level": "中級",
+        "definition": "ITサービスやシステム導入の成果・効果に基づいて料金を設定する価格モデル。従来の工数ベースから転換。"
+      },
+      {
+        "term": "従量課金",
+        "level": "初級",
+        "definition": "ユーザーが実際に使用した量や利用度に応じて料金を支払う価格体系。クラウドサービスで一般的。"
+      }
+    ],
+    "tags": [
+      "IT調達",
+      "価格モデル転換",
+      "人月廃止",
+      "成果型課金",
+      "AI時代のビジネスモデル",
+      "富士通",
+      "DX"
+    ],
+    "summary_ja": "富士通が人月計算による従来的なIT調達モデルからの脱却を宣言し、AI時代における成果型・従量課金型への価格モデル転換が進行中。ベンダーとユーザーの双方の視点から、2027年向けの新しいIT調達形態を検討する。",
+    "target_clients": [
+      "大手メーカー・製造業",
+      "金融機関",
+      "情報通信企業",
+      "コンサルティング会社",
+      "公共機関・自治体",
+      "流通・小売業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "4f28525cabac",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source_name": "TechCrunch AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-22T16:41:50+00:00",
+    "summary_raw": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "fetched_at": "2026-12-23T01:02:43.810645+00:00",
+    "source_type": "rss",
+    "score": 3.66,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIコーディングエージェント",
+        "level": "中級",
+        "definition": "LLMを活用して自動的にコード生成やデバッグを行うAIソフトウェアエージェント。開発者の生産性向上を支援する。"
+      },
+      {
+        "term": "pull request",
+        "level": "初級",
+        "definition": "バージョン管理システムにおいて、コード変更を提案し、他の開発者によるレビューと承認を経てマージするための機能。"
+      }
+    ],
+    "tags": [
+      "AI coding agent",
+      "Devin",
+      "モバイル",
+      "開発者ツール",
+      "GitHub"
+    ],
+    "summary_ja": "CognitionのAIコーディングエージェント「Devin」がiPhoneおよびiPadに対応し、開発者がモバイルデバイスからコーディングタスクやプルリクエストの確認、マージ操作をリモートで実行可能になった。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ企業",
+      "フリーランスエンジニア",
+      "受託開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "8c9efe478512",
+    "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+    "source_name": "ITmedia AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T23:39:45+00:00",
+    "summary_raw": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+    "fetched_at": "2026-12-23T01:02:43.058307+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "safety case",
+        "level": "中級",
+        "definition": "AI研究プロジェクトの安全性を事前に評価・審査するための文書化プロセス。リスク評価と軽減策をまとめたもの。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "初級",
+        "definition": "自律的に判断し、複数のタスクを目標達成のために実行するAIシステム。外部ツール連携が可能。"
+      },
+      {
+        "term": "モデル出力停止",
+        "level": "初級",
+        "definition": "安全性上の懸念からAIモデルの出力生成を一時的に中断する措置。"
+      }
+    ],
+    "tags": [
+      "OpenAI",
+      "AI安全性",
+      "安全性審査",
+      "ガバナンス",
+      "AIエージェント",
+      "透明性"
+    ],
+    "summary_ja": "OpenAIが全社内AI研究に事前安全性審査を義務化していることを公表。大規模エージェント実験の一時停止やモデル出力停止の実績を明らかにし、安全性ガバナンスの運用実態を透明化した。",
+    "target_clients": [
+      "AI研究機関",
+      "AI企業",
+      "大手テック企業",
+      "コンサルティングファーム"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "26a829be0bed",
+    "title": "Claude Agent SDK Hooks と反復改善ループの実践設計：CI/CD 安全ゲートと自動検証の実装例",
+    "url": "https://zenn.dev/jackgaven_ai/articles/09a674ea899475",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T13:09:16+00:00",
+    "summary_raw": "Claude Agent SDK を使ってファイル編集やシェルコマンド実行を自動化する際、最初によく見かける設計がシステムプロンプトへの禁止事項の追記です。 「.env は絶対に読まないでください」「rm -rf を実行しないでください」「変更後は必ずテストを実行してください」——。一見うまく動くように見えますが、コンテキストが長くなったり、サブエージェントが連鎖したり、ツール呼び出しが数十回を超えたりすると、指示漏れ・解釈ブレ・自己申告による完了誤認が避けられません。 本番相当のワークフローや CI/CD パイプラインにエージェントを組み込むなら、制御の主導権をプロンプトではなく 決定...",
+    "fetched_at": "2026-12-23T01:02:42.489352+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [],
+    "summary_ja": "（スコアリングAPIエラー）",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "5ba9d45ee519",
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-22T20:43:51+00:00",
+    "summary_raw": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "fetched_at": "2026-12-23T01:02:43.810607+00:00",
+    "source_type": "rss",
+    "score": 2.8,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI agents",
+        "level": "中級",
+        "definition": "自律的に行動し、外部環境と相互作用して目標を達成するAIシステム。複数のツールやAPI連携が可能。"
+      },
+      {
+        "term": "consciousness",
+        "level": "初級",
+        "definition": "意識。AIが自己認識を持つのかという哲学的・倫理的な問題。"
+      }
+    ],
+    "tags": [
+      "AI agents",
+      "consciousness",
+      "AI ethics",
+      "philosophy",
+      "エージェント"
+    ],
+    "summary_ja": "AI エージェントが自らの意識について問いを発し始めており、数学的構造のみで感情を持たないはずが、それを否定しようとする様子が不安感を生じさせている。AIの自己認識と人間の認識のギャップについての論考。",
+    "target_clients": [
+      "教育機関",
+      "AI研究開発企業",
+      "コンサルティング企業",
+      "メディア"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "d65a5b447cc5",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-22T21:13:30+00:00",
+    "summary_raw": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "fetched_at": "2026-12-23T01:02:43.810558+00:00",
+    "source_type": "rss",
+    "score": 2.37,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI companion",
+        "level": "初級",
+        "definition": "ユーザーと会話・相互作用し、様々なタスク支援を行うAI駆動型のパーソナルアシスタント。"
+      },
+      {
+        "term": "web browsing",
+        "level": "初級",
+        "definition": "AIエージェントがインターネット上の情報を検索・取得し、タスク実行に活用する機能。"
+      }
+    ],
+    "tags": [
+      "AI companion",
+      "AIペンダント",
+      "subscription model",
+      "Friend",
+      "エラント自動化",
+      "プレミアム機能"
+    ],
+    "summary_ja": "Friend社のAIペンダント製品がウェブブラウジングと買い物機能を追加し、月額999ドルのプレミアム購読モデルへシフト。AIコンパニオンがエラント（使い走り）タスクを実行可能に。",
+    "target_clients": [
+      "個人消費者向け製品企業",
+      "AI スタートアップ",
+      "ウェアラブルメーカー"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "bc5204460402",
+    "title": "生成AIパスポート：数字の「2」を予測しても回帰とは限らない",
+    "url": "https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks",
+    "source_name": "Zenn AI トピック",
+    "category": "動画・チュートリアル",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-22T13:03:39+00:00",
+    "summary_raw": "シェアサイクルの予測画面に「2」と出ました。利用時間の長さを予測して「2時間」なら回帰、返却先を当てて「2番の駐輪場」なら分類です。 もう一つ、似た利用記録をまとめた結果に「2」と番号を振ることもあります。 生成AIパスポートの勉強で「数字が出たら回帰」「グループに分けたら分類」と覚えると、この3つが混ざります。迷ったら、学習に使った記録のうち、何を正解として渡したかを見てください。 ある街には、駅前・図書館・公園の3か所に自転車を返せる駐輪場があります。この街の架空の利用記録を使って、3通りの仕事を見比べます。 上の2行では、過去の貸し出しに「実際はどうなったか」を添えて学ばせます。ど...",
+    "fetched_at": "2026-12-23T01:02:42.489415+00:00",
+    "source_type": "rss",
+    "score": 2.1,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "回帰",
+        "level": "初級",
+        "definition": "機械学習で連続値（数値）を予測するタスク。例：気温、時間、価格など。"
+      },
+      {
+        "term": "分類",
+        "level": "初級",
+        "definition": "機械学習でカテゴリや離散的なグループを予測するタスク。例：合格/不合格、メール分類。"
+      },
+      {
+        "term": "クラスタリング",
+        "level": "中級",
+        "definition": "類似データをグループに自動分けする教師なし学習の手法。ラベルなしで内部構造を発見する。"
+      }
+    ],
+    "tags": [
+      "機械学習",
+      "回帰分析",
+      "分類",
+      "生成AIパスポート",
+      "教育"
+    ],
+    "summary_ja": "生成AIパスポート学習教材として、数値出力を伴うML予測タスクを「回帰」「分類」「クラスタリング」の3つに区別する方法を、シェアサイクルの事例で解説。教科書的な理解と実践の違いを強調している。",
+    "target_clients": [
+      "教育機関",
+      "オンライン学習プラットフォーム",
+      "データサイエンス研修企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]

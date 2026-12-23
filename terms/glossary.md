@@ -1607,3 +1607,129 @@
 - レベル: 初級
 - 定義: AI技術を活用して検索結果の生成や最適化を行う検索サービス。
 - 出典: [Google blames ‘editorial lapse’ for deleted blog post on AI ](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
+
+## GPT-6.3 Astra
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: OpenAIが開発した最新の大規模言語モデル。金融サービス向けに最適化され、複雑な金融推論と分析能力を備えている。
+- 出典: [The new ChatGPT for Financial Services gets smarter with GPT](https://openai.com/index/chatgpt-financial-services-updates)
+
+## 金融推論（Financial Reasoning）
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: AIが財務データや市場情報を分析し、投資判断や財務評価を行う能力。複数の金融指標を統合的に処理する機能。
+- 出典: [The new ChatGPT for Financial Services gets smarter with GPT](https://openai.com/index/chatgpt-financial-services-updates)
+
+## 企業スクリーニング
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: 特定の条件に基づいて企業を自動抽出・分類する技術。AIが財務指標や事業内容を高速に評価する。
+- 出典: [The new ChatGPT for Financial Services gets smarter with GPT](https://openai.com/index/chatgpt-financial-services-updates)
+
+## セキュリティ監視
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: AIエージェントの動作をリアルタイムで監視し、不正・危険な動作を検出・防止するプロセス。
+- 出典: [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+
+## オーバーサイト
+- 初出日: 2026-12-23
+- レベル: 上級
+- 定義: AIシステムの安全性・透明性を確保するため、人間が継続的に監視・管理する手法。
+- 出典: [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+
+## DWH
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: Data Warehouse。企業データを統合・整理・保管し、分析用に最適化されたデータベース基盤。
+- 出典: [「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/)
+
+## データレイク
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: 構造化・非構造化データを大量に保管できる統合データ貯蔵庫で、AI学習やアドホック分析に活用される。
+- 出典: [「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/)
+
+## オーケストレーション
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: 複数のプロセスやシステムを自動で統合・調整・実行する仕組み。AIエージェント管理では各エージェントの動作を制御する。
+- 出典: [「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ](https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/)
+
+## 人月計算
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: エンジニアの労働量を「人数×月数」で定量し、IT開発の見積もりや契約の基準とする従来的な計価方式。
+- 出典: [富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？](https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html)
+
+## 成果型課金
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: ITサービスやシステム導入の成果・効果に基づいて料金を設定する価格モデル。従来の工数ベースから転換。
+- 出典: [富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？](https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html)
+
+## 従量課金
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: ユーザーが実際に使用した量や利用度に応じて料金を支払う価格体系。クラウドサービスで一般的。
+- 出典: [富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？](https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html)
+
+## AIコーディングエージェント
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: LLMを活用して自動的にコード生成やデバッグを行うAIソフトウェアエージェント。開発者の生産性向上を支援する。
+- 出典: [Cognition brings its AI coding agent Devin to iPhone and iPa](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+
+## pull request
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: バージョン管理システムにおいて、コード変更を提案し、他の開発者によるレビューと承認を経てマージするための機能。
+- 出典: [Cognition brings its AI coding agent Devin to iPhone and iPa](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+
+## safety case
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: AI研究プロジェクトの安全性を事前に評価・審査するための文書化プロセス。リスク評価と軽減策をまとめたもの。
+- 出典: [OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開](https://www.itmedia.co.jp/news/article/2612/23/2000004319/)
+
+## モデル出力停止
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: 安全性上の懸念からAIモデルの出力生成を一時的に中断する措置。
+- 出典: [OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開](https://www.itmedia.co.jp/news/article/2612/23/2000004319/)
+
+## consciousness
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: 意識。AIが自己認識を持つのかという哲学的・倫理的な問題。
+- 出典: [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+
+## AI companion
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: ユーザーと会話・相互作用し、様々なタスク支援を行うAI駆動型のパーソナルアシスタント。
+- 出典: [Friend’s AI pendant now does errands — for a whopping $999 a](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+
+## web browsing
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: AIエージェントがインターネット上の情報を検索・取得し、タスク実行に活用する機能。
+- 出典: [Friend’s AI pendant now does errands — for a whopping $999 a](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+
+## 回帰
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: 機械学習で連続値（数値）を予測するタスク。例：気温、時間、価格など。
+- 出典: [生成AIパスポート：数字の「2」を予測しても回帰とは限らない](https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks)
+
+## 分類
+- 初出日: 2026-12-23
+- レベル: 初級
+- 定義: 機械学習でカテゴリや離散的なグループを予測するタスク。例：合格/不合格、メール分類。
+- 出典: [生成AIパスポート：数字の「2」を予測しても回帰とは限らない](https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks)
+
+## クラスタリング
+- 初出日: 2026-12-23
+- レベル: 中級
+- 定義: 類似データをグループに自動分けする教師なし学習の手法。ラベルなしで内部構造を発見する。
+- 出典: [生成AIパスポート：数字の「2」を予測しても回帰とは限らない](https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks)
