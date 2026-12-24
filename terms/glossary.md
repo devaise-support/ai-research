@@ -1733,3 +1733,117 @@
 - レベル: 中級
 - 定義: 類似データをグループに自動分けする教師なし学習の手法。ラベルなしで内部構造を発見する。
 - 出典: [生成AIパスポート：数字の「2」を予測しても回帰とは限らない](https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks)
+
+## 編集可能アニメーション
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: AI生成後も各フレームやシーン要素を自由に修正・調整できるアニメーション形式。
+- 出典: [Animating worlds](https://openai.com/index/animating-worlds)
+
+## フロンティアモデル
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: AI開発の最前線にある最先端の大規模言語モデル。性能や機能において業界の最高水準を目指すモデル。
+- 出典: [Inside Anthropic, AI agents run the show and humans try to c](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+
+## Autonomous WAF
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: AI技術を用いて通信の異常を自動検知し、防御ルールを動的に生成・提案するWeb Application Firewall。
+- 出典: [Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増](https://www.itmedia.co.jp/news/article/2612/24/2000004362/)
+
+## 異常検知
+- 初出日: 2026-12-24
+- レベル: 初級
+- 定義: 機械学習やAIを用いて通常と異なるパターンを自動的に識別する技術。サイバー攻撃の早期発見に活用される。
+- 出典: [Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増](https://www.itmedia.co.jp/news/article/2612/24/2000004362/)
+
+## 業務コンテキスト層
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: AIエージェントに社内用語・指標計算ルール・業務制約などの業務知識を構造化して提供する基盤層。エージェントが正確で適切な判断を行うための文脈情報。
+- 出典: [AWS・Databricks・Google Cloudの業務コンテキスト層を比較した](https://zenn.dev/ts/articles/business-context-layers-compared)
+
+## 実行制約
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: AIエージェントが実行可能な操作や書き込み権限の範囲を制限・制御する仕組み。業務プロセスのガバナンスを確保するための制限ルール。
+- 出典: [AWS・Databricks・Google Cloudの業務コンテキスト層を比較した](https://zenn.dev/ts/articles/business-context-layers-compared)
+
+## Apache Ossie
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: オープンソース標準化プロジェクト。AIエージェント関連の仕様・プロトコルの標準化を進める団体またはプロジェクト。
+- 出典: [AWS・Databricks・Google Cloudの業務コンテキスト層を比較した](https://zenn.dev/ts/articles/business-context-layers-compared)
+
+## AGI
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: Artificial General Intelligence。汎用人工知能。人間の知的能力全般を備えたAIシステムを指す概念。
+- 出典: [Sam Altman proposes a new federal agency, says AI safety ‘re](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
+## AI-powered hacking tools
+- 初出日: 2026-12-24
+- レベル: 初級
+- 定義: 機械学習・AIを活用して攻撃を自動化・最適化するハッキングツール。脆弱性の発見と悪用を高速化する。
+- 出典: [Cloudflare reports 3,000% jump in cyberattack response calls](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+
+## nation-state attack
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: 国家機関が実施するサイバー攻撃。高度な技術と資源を持つため、民間企業よりも危険性が高い。
+- 出典: [Cloudflare reports 3,000% jump in cyberattack response calls](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+
+## AI活用
+- 初出日: 2026-12-24
+- レベル: 初級
+- 定義: 企業や組織が実務でAI技術を導入・運用し、ビジネス上の成果を生み出すこと。
+- 出典: [「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く](https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html)
+
+## AIソリューション
+- 初出日: 2026-12-24
+- レベル: 初級
+- 定義: 特定のビジネス課題を解決するために設計・提供されるAI技術やシステムの総称。
+- 出典: [「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く](https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html)
+
+## D1
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: Cloudflareが提供するサーバーレスデータベースサービス。SQLiteベースで、低コストでスケーラブルなデータベース運用が可能。
+- 出典: [AndroidエンジニアがMuseでサービスを公開しクラウドの理解が深まった話](https://zenn.dev/tokusan/articles/android-cloud-muse)
+
+## プロンプト最適化
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: AIに効果的な指示を与えるため、プロンプト（入力文）の表現や構造を工夫・改善するプロセス。
+- 出典: [Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」](https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/)
+
+## LoRA
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: Low-Rank Adaptation。大規模モデルを効率的にカスタマイズする手法で、少ないパラメータで学習・適用が可能。
+- 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
+
+## Lazy読み込み
+- 初出日: 2026-12-24
+- レベル: 中級
+- 定義: 必要になるまでリソースの読み込みを遅延させる手法で、メモリ効率とパフォーマンスを向上させる。
+- 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
+
+## GGUF
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: GGML Unified Format。モデルの重みを効率的に保存・読み込むファイル形式。
+- 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
+
+## Cross-World合成
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: 異なる学習環境やモデル間で学習結果を統合・合成する手法。
+- 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
+
+## BiRefNet
+- 初出日: 2026-12-24
+- レベル: 上級
+- 定義: 背景除去や画像分割に用いる深層学習ネットワークアーキテクチャ。
+- 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
