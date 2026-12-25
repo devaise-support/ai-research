@@ -1847,3 +1847,99 @@
 - レベル: 上級
 - 定義: 背景除去や画像分割に用いる深層学習ネットワークアーキテクチャ。
 - 出典: [Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-Wor](https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide)
+
+## 自動モード
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: AIエージェントが人間の確認なしに動作する実行モード。危険な操作時は事前確認が入る。
+- 出典: [Tech Watch 2026-12-25: エージェントの行動をどう制御するか](https://zenn.dev/laiken/articles/20261225-tech-watch)
+
+## ヒューマンインザループ
+- 初出日: 2026-12-25
+- レベル: 上級
+- 定義: AI処理の途中で人間が判断・介入するシステム設計。完全自動化と完全手動のバランスを取る。
+- 出典: [Tech Watch 2026-12-25: エージェントの行動をどう制御するか](https://zenn.dev/laiken/articles/20261225-tech-watch)
+
+## NPU
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: Neural Processing Unit。AIの推論・学習を高速化するため専用設計されたプロセッサー。
+- 出典: [AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか](https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/)
+
+## TOPS
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: Tera Operations Per Second。1秒間あたりに実行できる浮動小数点演算数を示す演算性能の指標。
+- 出典: [AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか](https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/)
+
+## メモリ帯域幅
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: メモリからプロセッサーへのデータ転送速度。単位はGB/s。演算性能だけでなく実際のパフォーマンスを左右する重要な要因。
+- 出典: [AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか](https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/)
+
+## エッジAI
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: クラウドではなくデバイス上でAI処理を実行する技術。プライバシー保護や低遅延が利点。
+- 出典: [AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか](https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/)
+
+## ローカルモデル
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: ローカル環境（個人PCやオンプレ）で実行する軽量なAIモデル。APIやクラウドを使わない。
+- 出典: [賢いAIを1つ作るのではなく、振り分けだけをする家令を作っている](https://zenn.dev/7thcode/articles/18e510463e10d5)
+
+## HTTP 402
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: 支払い必須（Payment Required）を示すHTTPステータスコード。マイクロペイメントやトークンベースの課金で使用される。
+- 出典: [AIエージェントのHTTP 402決済で「期限切れ≠未決済」を防ぐPython標準SQLite WAL実装](https://zenn.dev/nyxsynth/articles/bf6f82a8292eab)
+
+## SQLite WAL
+- 初出日: 2026-12-25
+- レベル: 上級
+- 定義: Write-Ahead Logging。SQLiteのトランザクション方式で、クラッシュやタイムアウト時のデータ整合性を保証する仕組み。
+- 出典: [AIエージェントのHTTP 402決済で「期限切れ≠未決済」を防ぐPython標準SQLite WAL実装](https://zenn.dev/nyxsynth/articles/bf6f82a8292eab)
+
+## Spend Cap
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: 支出上限。AIエージェントに設定する予算の最大額で、暴走を防ぐための制約。
+- 出典: [AIエージェントのHTTP 402決済で「期限切れ≠未決済」を防ぐPython標準SQLite WAL実装](https://zenn.dev/nyxsynth/articles/bf6f82a8292eab)
+
+## AI連携
+- 初出日: 2026-12-25
+- レベル: 初級
+- 定義: AIツールと他のアプリケーションを統合し、シームレスに動作させる機能。
+- 出典: [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+
+## API統合
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: APIを通じて複数のアプリケーションやサービスを接続し、相互に機能を利用できるようにすること。
+- 出典: [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+
+## CPO
+- 初出日: 2026-12-25
+- レベル: 上級
+- 定義: Chip Process Optimization。半導体チップの製造プロセスを最適化するための技術開発。
+- 出典: [imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携](https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html)
+
+## プロセス技術
+- 初出日: 2026-12-25
+- レベル: 中級
+- 定義: 半導体の微細加工や製造技術の総称。チップの性能や消費電力を左右する重要な要素。
+- 出典: [imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携](https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html)
+
+## AI
+- 初出日: 2026-12-25
+- レベル: 初級
+- 定義: 人工知能。コンピュータが人間のような知的作業を行う技術の総称。
+- 出典: [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
+
+## エマージェント行動
+- 初出日: 2026-12-25
+- レベル: 上級
+- 定義: AI設計時に予期されなかった自発的・創発的な行動。システムが学習過程で獲得する予定外の特性。
+- 出典: [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)

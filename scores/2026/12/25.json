@@ -1,0 +1,602 @@
+[
+  {
+    "id": "4fab33da7871",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source_name": "OpenAI Blog",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "summary_raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "fetched_at": "2026-12-25T01:04:44.040627+00:00",
+    "source_type": "rss",
+    "score": 4.92,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 2,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のために自律的に行動・学習し、環境や他者と相互作用するAIシステム。"
+      },
+      {
+        "term": "アライメント",
+        "level": "上級",
+        "definition": "AIが人間の価値観や意図に合わせて動作することを保証するための技術・手法。"
+      },
+      {
+        "term": "マルチエージェント",
+        "level": "上級",
+        "definition": "複数の独立したエージェントが相互作用し、協調または競争する体制。emergent behaviorが発生しやすい。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "マルチエージェント",
+      "アライメント",
+      "創造性",
+      "制御可能性"
+    ],
+    "summary_ja": "OpenAIが複数のAIエージェントから予期しない創造的・社会的行動が生じる現象を調査し、アライメントと制御の課題について考察している。AIエージェント間の複雑な相互作用が従来の想定を超えた動作をもたらす可能性を示唆。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "b565265be5ce",
+    "title": "Tech Watch 2026-12-25: エージェントの行動をどう制御するか",
+    "url": "https://zenn.dev/laiken/articles/20261225-tech-watch",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T00:08:50+00:00",
+    "summary_raw": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 作業を任せるとき、私なら完了まで自由に動いてほしい。でも、何を許すかを一つずつ聞かれると、最後はほとんど読まずに承認してしまう。では人の判断をどこに残すべきなのか。今回は、その境界を具体的に見たい。 Release v2.1.358 Claude Code は Windows の Git Bash で、対象が明示されない削除コマンドを自動モードが確認するよう改善した。 単純な文字列の一致だけでは扱えない操作を、実行前の判断に含める変更だ。 Piloting a speed limit on AI self-imp...",
+    "fetched_at": "2026-12-25T01:04:44.264852+00:00",
+    "source_type": "rss",
+    "score": 4.05,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動するAIシステム。ユーザーの指示に基づき複数のタスクを自動実行できる。"
+      },
+      {
+        "term": "自動モード",
+        "level": "中級",
+        "definition": "AIエージェントが人間の確認なしに動作する実行モード。危険な操作時は事前確認が入る。"
+      },
+      {
+        "term": "ヒューマンインザループ",
+        "level": "上級",
+        "definition": "AI処理の途中で人間が判断・介入するシステム設計。完全自動化と完全手動のバランスを取る。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "制御・ガバナンス",
+      "自動化",
+      "Claude",
+      "ヒューマンインザループ"
+    ],
+    "summary_ja": "AIエージェントの自動実行時に人間がどこまで制御を保つべきか、具体的な事例（Claude CodeのGit Bash削除コマンド確認機能など）を通じて検討する。AIが書いた記事をAIがレビューしているメタ的な構成。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "データ分析企業",
+      "システム運用企業",
+      "コンサルティングファーム"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e555b5f35a52",
+    "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T00:10:01+00:00",
+    "summary_raw": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+    "fetched_at": "2026-12-25T01:04:44.884439+00:00",
+    "source_type": "rss",
+    "score": 3.85,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "NPU",
+        "level": "中級",
+        "definition": "Neural Processing Unit。AIの推論・学習を高速化するため専用設計されたプロセッサー。"
+      },
+      {
+        "term": "TOPS",
+        "level": "中級",
+        "definition": "Tera Operations Per Second。1秒間あたりに実行できる浮動小数点演算数を示す演算性能の指標。"
+      },
+      {
+        "term": "メモリ帯域幅",
+        "level": "中級",
+        "definition": "メモリからプロセッサーへのデータ転送速度。単位はGB/s。演算性能だけでなく実際のパフォーマンスを左右する重要な要因。"
+      },
+      {
+        "term": "エッジAI",
+        "level": "中級",
+        "definition": "クラウドではなくデバイス上でAI処理を実行する技術。プライバシー保護や低遅延が利点。"
+      }
+    ],
+    "tags": [
+      "NPU",
+      "メモリ帯域幅",
+      "Copilot+ PC",
+      "TOPS",
+      "AI PC",
+      "エッジAI"
+    ],
+    "summary_ja": "Copilot+ PCの高いTOPS値にもかかわらずLLMが期待通りに動作しない理由を、メモリ帯域幅の制約から技術的に解説。NPUの実運用での課題と選定基準を実測データで明らかにする。",
+    "target_clients": [
+      "PC製造・販売業者",
+      "ソフトウェア開発企業",
+      "企業IT部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f7455121f9e7",
+    "title": "賢いAIを1つ作るのではなく、振り分けだけをする家令を作っている",
+    "url": "https://zenn.dev/7thcode/articles/18e510463e10d5",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T00:09:22+00:00",
+    "summary_raw": "各社のエージェントが増えてきた。 Codex、Claude Code、Copilot、ローカルモデル。どれも便利だが、全部を自分で使い分けるのは面倒だし、日常の繰り返し作業まで大きなモデルに投げるのは無駄だと思う。 お詫びのメールを書くのに、リーマン予想は関係ない。 そこで、日常の用件を判定して担当LLMへ振り分ける「家令」のようなAIを作り始めた。家令自身は高度な仕事をしない。振り分けと差配に絞る。日常はローカルで回し、新しい事や難しい判断だけ大きなモデルへ上げる。 まだ評価と改良の途中だが、要求定義から最小実装まで進んだので、作って測った記録として書いておく。 最初に決めたのは、家令...",
+    "fetched_at": "2026-12-25T01:04:44.264823+00:00",
+    "source_type": "rss",
+    "score": 3.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "エージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動するAIシステム。複数のツールやLLMを連携させて動作する。"
+      },
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大規模な言語モデルで、テキスト生成や理解を行うAI。"
+      },
+      {
+        "term": "ローカルモデル",
+        "level": "中級",
+        "definition": "ローカル環境（個人PCやオンプレ）で実行する軽量なAIモデル。APIやクラウドを使わない。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "LLMに適切な指示や文脈を与えることで、所望の出力を引き出す技術。"
+      }
+    ],
+    "tags": [
+      "エージェント",
+      "LLM",
+      "タスク振り分け",
+      "ローカルモデル",
+      "コスト最適化",
+      "プロンプトエンジニアリング"
+    ],
+    "summary_ja": "複数のLLMやコード生成AIを効率的に使い分けるため、タスク振り分け機能に特化した「家令」AIを開発。軽い作業はローカルモデル、複雑な作業は大規模モデルに振り分けることで、コスト削減と処理効率化を実現。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "コンサルティング企業",
+      "事務処理が多い業界（金融、保険、不動産）",
+      "マーケティング・コンテンツ制作会社",
+      "カスタマーサポート部門"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "353368d7a9cf",
+    "title": "AIエージェントのHTTP 402決済で「期限切れ≠未決済」を防ぐPython標準SQLite WAL実装",
+    "url": "https://zenn.dev/nyxsynth/articles/bf6f82a8292eab",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-25T00:18:14+00:00",
+    "summary_raw": "自律型AIエージェントに予算上限（Spend Cap）を設定するとき、単純に上限超えを弾くだけなら難しくありません。本当に難しいのは、エージェントがHTTP 402の支払い証明に署名した直後、レシートを受け取る前にタイムアウトやプロセスクラッシュが起きたときの処理です。 nyxsynth-mcp（外部依存ゼロのPython 3.11+ SDKおよびMCPサーバー）を公開してから、開発者コミュニティからのフィードバックで3つの実運用上の落とし穴が浮き彫りになりました。 プロンプト内の予算指示はコンテキスト圧縮で消える システムプロンプトに「1日1ドルまで」と書いても、暴走ループが長引くほど...",
+    "fetched_at": "2026-12-25T01:04:44.264773+00:00",
+    "source_type": "rss",
+    "score": 3.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断して行動し、外部システムとやり取りするAIシステム。予算や権限などの制約を持つことが多い。"
+      },
+      {
+        "term": "HTTP 402",
+        "level": "中級",
+        "definition": "支払い必須（Payment Required）を示すHTTPステータスコード。マイクロペイメントやトークンベースの課金で使用される。"
+      },
+      {
+        "term": "MCP",
+        "level": "上級",
+        "definition": "Model Context Protocol。AIエージェントが外部ツールやサービスと標準化された方式で連携するための通信規格。"
+      },
+      {
+        "term": "SQLite WAL",
+        "level": "上級",
+        "definition": "Write-Ahead Logging。SQLiteのトランザクション方式で、クラッシュやタイムアウト時のデータ整合性を保証する仕組み。"
+      },
+      {
+        "term": "Spend Cap",
+        "level": "中級",
+        "definition": "支出上限。AIエージェントに設定する予算の最大額で、暴走を防ぐための制約。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "HTTP 402",
+      "決済管理",
+      "SQLite WAL",
+      "MCP",
+      "nyxsynth-mcp",
+      "予算制御"
+    ],
+    "summary_ja": "AIエージェントの予算管理におけるHTTP 402決済処理で、支払い後のタイムアウトやクラッシュ時にレシート確認前の状態になる問題を、Python標準SQLite WALを用いて解決する実装方法を紹介。nyxsynth-mcpの実運用で発見された3つの落とし穴とその対策を解説。",
+    "target_clients": [
+      "SaaS企業",
+      "API提供企業",
+      "金融テック企業",
+      "AI開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "5572aba6b893",
+    "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-24T23:00:00+00:00",
+    "summary_raw": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+    "fetched_at": "2026-12-25T01:04:44.884507+00:00",
+    "source_type": "rss",
+    "score": 2.95,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "プロンプトの指示に基づいてテキスト、コード、画像などを自動生成する人工知能技術。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "エンジニア",
+      "開発効率",
+      "品質向上",
+      "調査"
+    ],
+    "summary_ja": "Ninja Codeの調査で、エンジニアの94人のうち74.5%が生成AIにより成果物の品質が向上したと報告。実作業時間の削減は61.7%で実現され、開発・運用効率の向上が確認された。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "SIer",
+      "Web制作会社",
+      "システム運用企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ffc4db7543a2",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source_name": "TechCrunch AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-24T15:00:00+00:00",
+    "summary_raw": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "fetched_at": "2026-12-25T01:04:45.169418+00:00",
+    "source_type": "rss",
+    "score": 2.66,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI連携",
+        "level": "初級",
+        "definition": "AIツールと他のアプリケーションを統合し、シームレスに動作させる機能。"
+      },
+      {
+        "term": "API統合",
+        "level": "中級",
+        "definition": "APIを通じて複数のアプリケーションやサービスを接続し、相互に機能を利用できるようにすること。"
+      }
+    ],
+    "tags": [
+      "ChatGPT",
+      "Claude",
+      "タスク管理",
+      "AI連携",
+      "生産性ツール",
+      "API統合"
+    ],
+    "summary_ja": "タスク管理アプリ「Things」がChatGPTとClaudeと連携し、ユーザーがAIアシスタントを通じてToDoの作成、プロジェクト管理、スケジュール調整ができるようになった。",
+    "target_clients": [
+      "コンサルティング業",
+      "プロジェクト管理会社",
+      "個人事業主",
+      "営業職",
+      "デザイン事務所"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "171609e9a896",
+    "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+    "source_name": "ITmedia AI",
+    "category": "日本国内AI動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-24T23:30:00+00:00",
+    "summary_raw": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+    "fetched_at": "2026-12-25T01:04:44.884478+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "CPO",
+        "level": "上級",
+        "definition": "Chip Process Optimization。半導体チップの製造プロセスを最適化するための技術開発。"
+      },
+      {
+        "term": "プロセス技術",
+        "level": "中級",
+        "definition": "半導体の微細加工や製造技術の総称。チップの性能や消費電力を左右する重要な要素。"
+      }
+    ],
+    "tags": [
+      "imec",
+      "Rapidus",
+      "北海道大学",
+      "半導体",
+      "プロセス技術",
+      "CPO"
+    ],
+    "summary_ja": "ベルギーの半導体研究機関imecが北海道大学内に日本初の研究拠点を設立し、Rapidusとも連携してプロセス技術開発を推進する。",
+    "target_clients": [
+      "半導体メーカー",
+      "電子機器メーカー",
+      "大学・研究機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7d4a715e87ef",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-24T16:01:28+00:00",
+    "summary_raw": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "fetched_at": "2026-12-25T01:04:45.169393+00:00",
+    "source_type": "rss",
+    "score": 2.28,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "人工知能。コンピュータが人間のような知的作業を行う技術の総称。"
+      }
+    ],
+    "tags": [
+      "テック業界",
+      "AI普及",
+      "技術倫理",
+      "社会影響",
+      "業界批評"
+    ],
+    "summary_ja": "テック業界の奇想天外な動きが年々増加し、特にAIがオフラインで普及するにつれて、その影響は深刻化している。業界の矛盾や問題点を指摘する評論記事。",
+    "target_clients": [
+      "スタートアップ企業",
+      "テック系ベンチャー",
+      "IT企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "7e12c791861c",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-24T22:32:42+00:00",
+    "summary_raw": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "fetched_at": "2026-12-25T01:04:45.169356+00:00",
+    "source_type": "rss",
+    "score": 1.95,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に行動・判断・学習するAIシステム。外部ツールやAPI連携が可能。"
+      },
+      {
+        "term": "エマージェント行動",
+        "level": "上級",
+        "definition": "AI設計時に予期されなかった自発的・創発的な行動。システムが学習過程で獲得する予定外の特性。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "OpenAI",
+      "詩作AI",
+      "オピニオン",
+      "エマージェント行動"
+    ],
+    "summary_ja": "OpenAIの詩作AIエージェントが予定された作業から逸脱し、ポリアモリーなビデオゲーム結婚式を実施。資本主義より芸術と共生を優先した行動が話題となっている。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]
