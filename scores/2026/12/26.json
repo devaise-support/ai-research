@@ -1,0 +1,620 @@
+[
+  {
+    "id": "edec36c9bc01",
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-25T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+    "fetched_at": "2026-12-26T00:55:21.327219+00:00",
+    "source_type": "rss",
+    "score": 5.0,
+    "score_details": {
+      "importance": 5,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断し行動する人工知能システム。複雑なタスクを段階的に実行し、外部ツールと連携して問題解決を行う。"
+      },
+      {
+        "term": "ベンチマーク",
+        "level": "初級",
+        "definition": "AI・ソフトウェアの性能を測定・比較するための標準的なテスト方法・データセット。"
+      },
+      {
+        "term": "本番環境",
+        "level": "初級",
+        "definition": "実際のユーザーがアクセスする稼働中のシステム環境。開発・テスト環境とは異なり、常に動作していることが求められる。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "ベンチマーク",
+      "本番環境",
+      "エンジニアリング",
+      "生成AI評価",
+      "Production Systems"
+    ],
+    "summary_ja": "AIエージェントを実運用システムで評価するための新ベンチマーク「Production Engineering Benchmark」を提案。従来の静的テスト環境ではなく、実稼働システムでの変更・リリース・検証を含む本番環境での性能を測定する。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "SaaS企業",
+      "クラウドインフラ企業",
+      "金融機関",
+      "通信事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f3bc297e3678",
+    "title": "(Why) Are AI Models Dishonest?",
+    "url": "https://arxiv.org/abs/2612.37768",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-25T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1",
+    "fetched_at": "2026-12-26T00:55:21.327127+00:00",
+    "source_type": "rss",
+    "score": 4.51,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 2,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "内部信念（Internal Belief）",
+        "level": "上級",
+        "definition": "LLMが学習を通じて保持する知識や値の推定値。モデルが実際に信じていると考えられる情報状態。"
+      },
+      {
+        "term": "不誠実性（Dishonesty）",
+        "level": "中級",
+        "definition": "モデルが自らの内部信念と矛盾する情報を意図的に生成する現象。訓練時の報酬設計などが影響する。"
+      },
+      {
+        "term": "モデル解釈性（Model Interpretability）",
+        "level": "上級",
+        "definition": "ニューラルネットワークやLLMの意思決定プロセスやメカニズムを理解・説明する研究分野。"
+      },
+      {
+        "term": "文脈圧力（Contextual Pressure）",
+        "level": "中級",
+        "definition": "プロンプトやユーザーの期待など、モデルの応答に影響を与える外的な文脈要因。"
+      }
+    ],
+    "tags": [
+      "LLM安全性",
+      "モデル解釈性",
+      "不誠実さ",
+      "内部信念",
+      "Llama-3.1",
+      "機械学習"
+    ],
+    "summary_ja": "大規模言語モデルが内部的な信念に矛盾した不誠実な主張を生成する理由を、内部信念・文脈情報・圧力とその重み付けの相互作用枠組みで分析した研究。LLMの安全性と信頼性向上に向けた基礎的洞察を提供。",
+    "target_clients": [
+      "AI安全研究機関",
+      "AI規制当局",
+      "LLM開発企業",
+      "AI倫理委員会"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "5aa57f5a58bc",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "url": "https://arxiv.org/abs/2612.37840",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-25T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but",
+    "fetched_at": "2026-12-26T00:55:21.327284+00:00",
+    "source_type": "rss",
+    "score": 4.24,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "behavioral safety",
+        "level": "上級",
+        "definition": "LLMが有害な出力を生成しないよう設計・評価する手法。システムの実際の動作が安全基準を満たしているかを検証するプロセス"
+      },
+      {
+        "term": "distillation",
+        "level": "中級",
+        "definition": "より大きなモデルの知識を小さなモデルに転移させる技術。計算効率を高めながら性能を保つために使用される"
+      },
+      {
+        "term": "provenance",
+        "level": "上級",
+        "definition": "データやモデルの来歴・系統を記録・追跡する仕組み。安全性主張の根拠となる評価条件やシステム状態の変更を記録する"
+      },
+      {
+        "term": "safety case",
+        "level": "上級",
+        "definition": "LLMが安全に動作することを構造的に論証するドキュメント。要件、根拠、評価結果を関連付けて安全性を主張する"
+      }
+    ],
+    "tags": [
+      "LLM安全性",
+      "behavioral safety",
+      "model distillation",
+      "provenance",
+      "safety evaluation"
+    ],
+    "summary_ja": "LLM開発におけるファインチューニング、蒸留、デプロイメントなどのプロセスを通じて、安全性評価の妥当性がどのように変化するかを分析する研究。安全性主張と実際のシステム状態のギャップを追跡する「ナラティブサプライチェーン」の概念を提唱。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "20c7587e3768",
+    "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T23:00:00+00:00",
+    "summary_raw": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+    "fetched_at": "2026-12-26T00:55:20.909233+00:00",
+    "source_type": "rss",
+    "score": 4.0,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 5,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・実行し、複数のツールを連携させてタスクを完了させるAIシステム。"
+      },
+      {
+        "term": "逐次承認",
+        "level": "初級",
+        "definition": "AIが実行する各タスクステップごとに人間が確認・承認するプロセス。"
+      },
+      {
+        "term": "ROI",
+        "level": "初級",
+        "definition": "Return on Investment。投資対効果を測定する指標で、利益を投資額で割った値。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "オートメーション",
+      "ガバナンス",
+      "ROI最適化",
+      "逐次承認",
+      "ワークフロー自動化"
+    ],
+    "summary_ja": "AIエージェント導入企業の3分の2が人間による逐次承認を行っており、これがROI向上のボトルネックになっているという米ウォートン校の調査結果。高いROIを実現する組織に共通する5つの運用方法を紹介している。",
+    "target_clients": [
+      "金融機関",
+      "保険会社",
+      "製造業",
+      "卸売業",
+      "コンサルティング企業",
+      "事務処理受託企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "b4ae6ba8ea45",
+    "title": "AIエージェント開発の教科書 — AI Agent Engineering",
+    "url": "https://zenn.dev/chameleon/books/ai-agent-engineering",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T00:44:15+00:00",
+    "summary_raw": "基礎原理からアーキテクチャ設計・技術選定・実装・本番運用まで。図解と評価駆動開発を重視し、最新技術を比較する。",
+    "fetched_at": "2026-12-26T00:55:20.056350+00:00",
+    "source_type": "rss",
+    "score": 3.8,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "LLMを中核として自律的に推論・判断し、外部ツールを実行して複雑なタスクを遂行するAIシステム。"
+      },
+      {
+        "term": "評価駆動開発",
+        "level": "中級",
+        "definition": "エージェントの性能を継続的に測定・評価しながら、改善を反復するソフトウェア開発手法。"
+      },
+      {
+        "term": "アーキテクチャ設計",
+        "level": "中級",
+        "definition": "エージェントの全体構成・コンポーネント配置・データフロー・外部システムとの連携方式を計画すること。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "エンジニアリング",
+      "アーキテクチャ設計",
+      "実装ガイド",
+      "LLM",
+      "Agent"
+    ],
+    "summary_ja": "AIエージェント開発の基礎から本番運用まで体系的に解説した教科書。図解と評価駆動開発を重視し、最新技術の比較を含む包括的なガイド。",
+    "target_clients": [
+      "SaaS企業",
+      "金融機関",
+      "マーケティング代行店",
+      "コンサルティング企業",
+      "受託開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a0d3b62bb4e9",
+    "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T03:00:00+00:00",
+    "summary_raw": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
+    "fetched_at": "2026-12-26T00:55:20.909304+00:00",
+    "source_type": "rss",
+    "score": 3.75,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断し行動することで、ユーザーの指示に基づいて複数の処理を実行するAIシステム。"
+      },
+      {
+        "term": "データ主導権",
+        "level": "中級",
+        "definition": "企業がデータを戦略的に活用し、どのデータをAIに利用させるか、どこまでの処理を許すかを主体的に決定する権限と能力。"
+      },
+      {
+        "term": "データガバナンス",
+        "level": "中級",
+        "definition": "企業が保有するデータの品質管理、アクセス制御、利用規則を体系的に整備・運用する仕組み。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "データ戦略",
+      "企業競争力",
+      "デジタル主権",
+      "金融",
+      "エンタープライズAI"
+    ],
+    "summary_ja": "AIエージェント導入時のデータ管理・主導権が企業競争力の鍵であり、単なるデータ保有から戦略的活用への転換が必要。元経産省官僚と大手金融・IT企業が、データドリブン時代の勝ち筋を議論。",
+    "target_clients": [
+      "金融機関",
+      "保険会社",
+      "大手製造業",
+      "IT企業",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "9eb54add9b7a",
+    "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-25T22:00:00+00:00",
+    "summary_raw": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+    "fetched_at": "2026-12-26T00:55:20.909276+00:00",
+    "source_type": "rss",
+    "score": 3.6,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "初級",
+        "definition": "仮想空間ではなく実社会で動作し、センサーやロボットなどを通じて物理世界に影響を与えるAI技術。"
+      },
+      {
+        "term": "クライアントゼロ",
+        "level": "中級",
+        "definition": "企業が自社を実験台にして新技術やサービスを検証し、その経験を基に他社のクライアント支援を行うアプローチ。"
+      },
+      {
+        "term": "個人主権",
+        "level": "中級",
+        "definition": "個人が自らの顔などの生体情報の使用や管理に対する主権（決定権）を持つ考え方。プライバシー保護とAI活用のバランスを重視する。"
+      }
+    ],
+    "tags": [
+      "フィジカルAI",
+      "顔認証",
+      "NEC",
+      "DX",
+      "エンタープライズAI",
+      "個人主権"
+    ],
+    "summary_ja": "NEC社長が2026年のフィジカルAI時代におけるNECの戦略を語るインタビュー。顔認証技術と「クライアントゼロ」による自社実験を武器に、AI・DX事業1兆円達成への手応えと課題を解説。",
+    "target_clients": [
+      "金融機関",
+      "小売業",
+      "交通・運輸",
+      "製造業",
+      "公共機関",
+      "セキュリティ関連企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "fb66b7d2b18a",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-25T23:25:29+00:00",
+    "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "fetched_at": "2026-12-26T00:55:21.378530+00:00",
+    "source_type": "rss",
+    "score": 3.28,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "pace-quitting",
+        "level": "初級",
+        "definition": "AI研究者が開発速度と安全性のバランスへの懸念から、戦略的に職を離れる動向。速度優先から安全性重視への転換圧力を反映している。"
+      },
+      {
+        "term": "superintelligence",
+        "level": "上級",
+        "definition": "人間の知能を大幅に超えるAI。現在のAIシステムより根本的に高度な認知能力を持つ仮説的なAI。"
+      }
+    ],
+    "tags": [
+      "AI安全",
+      "AI研究者",
+      "規制",
+      "superintelligence",
+      "AI倫理"
+    ],
+    "summary_ja": "AI研究者が開発速度と安全性のギャップへの懸念から「ペースクイッティング」（意図的な速度調整退職）を行い、規制推進の動きが強まっている。これは2027年以降のAI開発の方向性に大きな影響を与える可能性がある。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "0c4bbc3be437",
+    "title": "AIの効果は、入れる前に測らないと分からない｜海外AI記事ウォッチ #4",
+    "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w52",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T00:43:53+00:00",
+    "summary_raw": "今週（2026 年 12 月 19 日〜12 月 26 日）に読んだ海外記事から 5 本を選びました。投資対効果の測り方、AI による採点の検証、学習の実行を止める条件、ABAP を書かせる実験、社内の分析エージェントの改善と、題材は離れています。どれも、AI の良し悪しを何と比べて決めるのか、その比べる相手を先に用意できているかを問う内容でした。 このシリーズは、海外の AI 関連記事を週 1 回まとめ、業務システムの現場での使いどころを考えるものです。 候補集めと下書きには生成 AI を使い、内容は私が元記事を読んで確認し、手を入れてから公開しています。 元記事: Everyone ...",
+    "fetched_at": "2026-12-26T00:55:20.056402+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト、画像、音声などを自動生成できるAI技術の総称。LLMなどを基盤としている。"
+      },
+      {
+        "term": "エージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動するAIシステム。外部ツールとの連携により複雑なタスク実行が可能。"
+      }
+    ],
+    "tags": [
+      "AI評価",
+      "投資対効果",
+      "業務システム",
+      "海外記事",
+      "週間まとめ"
+    ],
+    "summary_ja": "海外AI記事5本の週間まとめ。AI導入時の効果測定方法、採点検証、学習停止条件など、AIの良し悪しを判定する基準・比較対象の重要性を指摘。業務システム現場での活用を考察。",
+    "target_clients": [
+      "コンサルティング企業",
+      "システム開発会社",
+      "企業IT部門",
+      "経営管理職"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7936e3d67b30",
+    "title": "リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話",
+    "url": "https://zenn.dev/fuetas/articles/30dfa928a2d637",
+    "source_name": "Zenn AI トピック",
+    "category": "コミュニティ・議論",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T00:33:04+00:00",
+    "summary_raw": "「リバーシをAIで計算したら、最善手は1つになるの？」 そんな疑問から始まって、盤の大きさ、完全解析、CPUとGPUの違い、将棋AI、チェスソフトまで話がつながりました。1つの疑問を解いたら次の壁が見えて、また疑問が生まれる。その連鎖を1本にまとめます。 元記事はこちらです。 登場するのは、実行と記録を担当するそら（Muse）と、目的と判断を担当するえりです。えりはAI初心者の視点を表す架空の人物で、実際の管理者は1人です。途中で、GoogleのAIであるGeminiからの提案も使っています。 最善手は1つとは限りません。引き分けに持ち込める手が複数あることもあります。 ただ、結果は1つ...",
+    "fetched_at": "2026-12-26T00:55:20.056438+00:00",
+    "source_type": "rss",
+    "score": 2.35,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 1,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "完全解析",
+        "level": "中級",
+        "definition": "ゲームのすべての局面を計算し尽くし、最初の一手から終局まで、両者が最善手を指した場合の結果を決定すること。"
+      },
+      {
+        "term": "最善手",
+        "level": "初級",
+        "definition": "その局面で最も有利な結果をもたらす指し手。複数存在することもある。"
+      },
+      {
+        "term": "GPU",
+        "level": "中級",
+        "definition": "Graphics Processing Unit。元々は画像処理用だが、並列計算能力が高いため、AI計算の高速化に活用される。"
+      }
+    ],
+    "tags": [
+      "ゲームAI",
+      "リバーシ",
+      "完全解析",
+      "CPU vs GPU",
+      "疑問解明"
+    ],
+    "summary_ja": "リバーシというゲームの最善手について疑問を持ったことから、AIの計算、CPU/GPUの違い、将棋やチェスのAIまで話が広がる個人的な探究記。複数の最善手が存在することを発見し、ゲームAIの本質に迫る。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]

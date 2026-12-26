@@ -1943,3 +1943,129 @@
 - レベル: 上級
 - 定義: AI設計時に予期されなかった自発的・創発的な行動。システムが学習過程で獲得する予定外の特性。
 - 出典: [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+
+## 本番環境
+- 初出日: 2026-12-26
+- レベル: 初級
+- 定義: 実際のユーザーがアクセスする稼働中のシステム環境。開発・テスト環境とは異なり、常に動作していることが求められる。
+- 出典: [Production Engineering Benchmark (PEB): Grading AI Agents on](https://arxiv.org/abs/2612.37838)
+
+## 内部信念（Internal Belief）
+- 初出日: 2026-12-26
+- レベル: 上級
+- 定義: LLMが学習を通じて保持する知識や値の推定値。モデルが実際に信じていると考えられる情報状態。
+- 出典: [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
+
+## 不誠実性（Dishonesty）
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: モデルが自らの内部信念と矛盾する情報を意図的に生成する現象。訓練時の報酬設計などが影響する。
+- 出典: [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
+
+## モデル解釈性（Model Interpretability）
+- 初出日: 2026-12-26
+- レベル: 上級
+- 定義: ニューラルネットワークやLLMの意思決定プロセスやメカニズムを理解・説明する研究分野。
+- 出典: [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
+
+## 文脈圧力（Contextual Pressure）
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: プロンプトやユーザーの期待など、モデルの応答に影響を与える外的な文脈要因。
+- 出典: [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
+
+## behavioral safety
+- 初出日: 2026-12-26
+- レベル: 上級
+- 定義: LLMが有害な出力を生成しないよう設計・評価する手法。システムの実際の動作が安全基準を満たしているかを検証するプロセス
+- 出典: [The Narrative Supply Chain: Scoping Behavioral Safety Eviden](https://arxiv.org/abs/2612.37840)
+
+## distillation
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: より大きなモデルの知識を小さなモデルに転移させる技術。計算効率を高めながら性能を保つために使用される
+- 出典: [The Narrative Supply Chain: Scoping Behavioral Safety Eviden](https://arxiv.org/abs/2612.37840)
+
+## provenance
+- 初出日: 2026-12-26
+- レベル: 上級
+- 定義: データやモデルの来歴・系統を記録・追跡する仕組み。安全性主張の根拠となる評価条件やシステム状態の変更を記録する
+- 出典: [The Narrative Supply Chain: Scoping Behavioral Safety Eviden](https://arxiv.org/abs/2612.37840)
+
+## 逐次承認
+- 初出日: 2026-12-26
+- レベル: 初級
+- 定義: AIが実行する各タスクステップごとに人間が確認・承認するプロセス。
+- 出典: [人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由](https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html)
+
+## ROI
+- 初出日: 2026-12-26
+- レベル: 初級
+- 定義: Return on Investment。投資対効果を測定する指標で、利益を投資額で割った値。
+- 出典: [人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由](https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html)
+
+## 評価駆動開発
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: エージェントの性能を継続的に測定・評価しながら、改善を反復するソフトウェア開発手法。
+- 出典: [AIエージェント開発の教科書 — AI Agent Engineering](https://zenn.dev/chameleon/books/ai-agent-engineering)
+
+## アーキテクチャ設計
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: エージェントの全体構成・コンポーネント配置・データフロー・外部システムとの連携方式を計画すること。
+- 出典: [AIエージェント開発の教科書 — AI Agent Engineering](https://zenn.dev/chameleon/books/ai-agent-engineering)
+
+## データ主導権
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: 企業がデータを戦略的に活用し、どのデータをAIに利用させるか、どこまでの処理を許すかを主体的に決定する権限と能力。
+- 出典: [「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋](https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html)
+
+## データガバナンス
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: 企業が保有するデータの品質管理、アクセス制御、利用規則を体系的に整備・運用する仕組み。
+- 出典: [「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋](https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html)
+
+## クライアントゼロ
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: 企業が自社を実験台にして新技術やサービスを検証し、その経験を基に他社のクライアント支援を行うアプローチ。
+- 出典: [NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？](https://www.itmedia.co.jp/business/articles/2612/26/news007.html)
+
+## 個人主権
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: 個人が自らの顔などの生体情報の使用や管理に対する主権（決定権）を持つ考え方。プライバシー保護とAI活用のバランスを重視する。
+- 出典: [NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？](https://www.itmedia.co.jp/business/articles/2612/26/news007.html)
+
+## pace-quitting
+- 初出日: 2026-12-26
+- レベル: 初級
+- 定義: AI研究者が開発速度と安全性のバランスへの懸念から、戦略的に職を離れる動向。速度優先から安全性重視への転換圧力を反映している。
+- 出典: [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+
+## superintelligence
+- 初出日: 2026-12-26
+- レベル: 上級
+- 定義: 人間の知能を大幅に超えるAI。現在のAIシステムより根本的に高度な認知能力を持つ仮説的なAI。
+- 出典: [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+
+## 完全解析
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: ゲームのすべての局面を計算し尽くし、最初の一手から終局まで、両者が最善手を指した場合の結果を決定すること。
+- 出典: [リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話](https://zenn.dev/fuetas/articles/30dfa928a2d637)
+
+## 最善手
+- 初出日: 2026-12-26
+- レベル: 初級
+- 定義: その局面で最も有利な結果をもたらす指し手。複数存在することもある。
+- 出典: [リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話](https://zenn.dev/fuetas/articles/30dfa928a2d637)
+
+## GPU
+- 初出日: 2026-12-26
+- レベル: 中級
+- 定義: Graphics Processing Unit。元々は画像処理用だが、並列計算能力が高いため、AI計算の高速化に活用される。
+- 出典: [リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話](https://zenn.dev/fuetas/articles/30dfa928a2d637)
