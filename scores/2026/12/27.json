@@ -1,0 +1,611 @@
+[
+  {
+    "id": "351c15171009",
+    "title": "Safe Automated Research",
+    "url": "https://arxiv.org/abs/2612.39815",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-26T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capa",
+    "fetched_at": "2026-12-27T00:22:26.566799+00:00",
+    "source_type": "rss",
+    "score": 4.84,
+    "score_details": {
+      "importance": 5,
+      "novelty": 5,
+      "business_value": 2,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "Superalignment",
+        "level": "上級",
+        "definition": "スーパーインテリジェンス（人間を超える知能）を人間の価値観に合わせて制御・統治するための研究領域。"
+      },
+      {
+        "term": "Alignment Research",
+        "level": "上級",
+        "definition": "AI システムの行動・出力が人間の意図・価値観と一致することを確保するための研究分野。"
+      },
+      {
+        "term": "Automated Research Assistant",
+        "level": "中級",
+        "definition": "AI が研究タスクを自律的に実行し、人間研究者の作業を支援・拡張するシステム。"
+      }
+    ],
+    "tags": [
+      "AI安全性",
+      "アライメント研究",
+      "自動化",
+      "スーパーインテリジェンス",
+      "信頼性"
+    ],
+    "summary_ja": "AI推論能力が人間水準に近づく中、アライメント研究の自動化を提案する論文。スーパーインテリジェンス制御から信頼できる自動研究アシスタント創造へのアプローチシフトを通じ、研究能力を飛躍的に増強する方法論を提示。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "c37a0b5dc483",
+    "title": "Claude / Cursor から PDF・Word・Excel を扱う：OmniDoc MCP & REST API 実装ガイド",
+    "url": "https://zenn.dev/omnidoc/articles/7a420448e93406",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T12:20:26+00:00",
+    "summary_raw": "PDF 論文・仕様書・スキャン契約書を翻訳したり、Markdown / JSON に構造化抽出したりする作業を AI エージェントに任せると、元のレイアウトや表・数式が崩れる問題がよく起きます。 本記事では、レイアウト保持型の AI 文書翻訳・構造化抽出・オフライン対応デスクトップオフィススイートを提供する OmniDoc と、ローカル MCP サーバー（omnidoc-mcp）・REST API の連携手順をまとめます。 同名サービスとの違い（混同防止） OmniDoc（本記事）: OmniDoc 公式サイト（omnidoc.top） — 文書翻訳・構造化抽出・AI オフィススイート（...",
+    "fetched_at": "2026-12-27T00:22:25.501601+00:00",
+    "source_type": "rss",
+    "score": 3.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "MCP",
+        "level": "上級",
+        "definition": "Model Context Protocol。AIエージェントが外部ツールやサービスと標準化された方式で連携するためのプロトコル。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "複数のタスクを自律的に実行し、外部ツールと連携して問題解決を行うAIシステム。"
+      },
+      {
+        "term": "REST API",
+        "level": "中級",
+        "definition": "HTTPプロトコルを使用してサーバーとクライアント間で通信するアーキテクチャスタイル。"
+      },
+      {
+        "term": "構造化抽出",
+        "level": "中級",
+        "definition": "非構造化データ（テキスト、文書など）から整理された形式（JSON、Markdown等）で情報を抽出する処理。"
+      }
+    ],
+    "tags": [
+      "MCP",
+      "AI Agent",
+      "文書処理",
+      "OmniDoc",
+      "Claude",
+      "Cursor",
+      "API連携"
+    ],
+    "summary_ja": "OmniDocという文書処理ツールをClaudeやCursorなどのAIエージェントから活用するためのMCP実装ガイド。PDFやWord・Excelなどのレイアウト保持が必要な文書を、AIエージェントで翻訳・構造化抽出する際の実装手法を解説。",
+    "target_clients": [
+      "法律事務所",
+      "コンサルティング会社",
+      "出版社",
+      "翻訳会社",
+      "オンラインアシスタント企業",
+      "データ分析企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "1d7aab7addd3",
+    "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-26T23:00:00+00:00",
+    "summary_raw": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+    "fetched_at": "2026-12-27T00:22:26.226812+00:00",
+    "source_type": "rss",
+    "score": 3.6,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "中級",
+        "definition": "物理的な現場・製造現場で動作するAI技術。デジタル情報とリアルワールドを統合し、実際の業務支援や最適化を実現する。"
+      },
+      {
+        "term": "OT",
+        "level": "中級",
+        "definition": "Operational Technology の略。製造機械や制御システムなど、物理的な産業機器を操作・制御する技術領域。"
+      },
+      {
+        "term": "暗黙知",
+        "level": "初級",
+        "definition": "言語化・形式化が難しい、経験や勘に基づく知識。熟練技術者の技能やノウハウなど。"
+      }
+    ],
+    "tags": [
+      "フィジカルAI",
+      "日立",
+      "OT",
+      "現場DX",
+      "暗黙知",
+      "産業AI"
+    ],
+    "summary_ja": "日立がIT・OT・プロダクトの統合により、フィジカルAIによる現場変革を推進。副社長インタビューで、20兆円市場における日立の独自の強みと暗黙知継承の可能性を探る。",
+    "target_clients": [
+      "製造業",
+      "重機・機械メーカー",
+      "インフラ・エネルギー",
+      "建設業",
+      "自動車産業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ebf483e09d04",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
+    "source_name": "arXiv cs.AI",
+    "category": "論文・研究",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-26T05:00:00+00:00",
+    "summary_raw": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward pass",
+    "fetched_at": "2026-12-27T00:22:26.566681+00:00",
+    "source_type": "rss",
+    "score": 3.52,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 1,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大量のテキストを学習し自然言語の生成・理解を行うAI。"
+      },
+      {
+        "term": "エージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に行動・判断するAIシステム。外部ツールと連携することが多い。"
+      },
+      {
+        "term": "neural network interpretability",
+        "level": "上級",
+        "definition": "ニューラルネットワークの内部動作や決定プロセスを理解・可視化する研究分野。"
+      },
+      {
+        "term": "生物学的配列モデル",
+        "level": "中級",
+        "definition": "DNA・タンパク質などの生物学的配列パターンを学習・認識するニューラルネットワークモデル。"
+      }
+    ],
+    "tags": [
+      "LLM",
+      "エージェント",
+      "生物学的配列モデル",
+      "neural network interpretability",
+      "DNA",
+      "タンパク質"
+    ],
+    "summary_ja": "言語モデルエージェントがDNA・タンパク質モデルの重み情報から生物学的性質を推論できるかを検証した研究。複数のLLMを使用して、モデルの学習データやタスク認識能力を評価した。",
+    "target_clients": [],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "c8be4094ef94",
+    "title": "Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方",
+    "url": "https://zenn.dev/kongyokongyo/articles/18916fa5acde6a",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T12:01:52+00:00",
+    "summary_raw": "リファクタリングだけ頼んだのに、バグ修正が混ざって返ってくる。ついでに書いた一言が、いつの間にか鉄の掟になっている。Opus 5.6 を使っていて、こういう目に遭ったことはないだろうか。 ところが同じモデルが、教科書的な作法から外れた相談にはあっさり乗ってくる。先日、5.5 ならまず断られていた類の相談を持ち込んだら、5.6 は先にコードを見にいき、状況を確かめたうえで賛成してきた。 規則には異様に神経質なのに、事情を話すと融通が利く。僕はこの二つを、同じ性質の裏表だと見ている。そう考えると、使い方もだいたい決まってくる。 5.6 の窮屈さには二つの層がある。 外側の層は分類器だ。生物学...",
+    "fetched_at": "2026-12-27T00:22:25.501722+00:00",
+    "source_type": "rss",
+    "score": 3.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "分類器",
+        "level": "中級",
+        "definition": "LLMが出力を生成する前に、リクエストの安全性や適切性を判定するメカニズム。ポリシー遵守の外側の層として機能。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "LLMに対して最適な質問や指示文を設計する技術。モデルから期待された回答を引き出すための工夫。"
+      },
+      {
+        "term": "コンテキスト",
+        "level": "初級",
+        "definition": "LLMが応答生成時に参照する背景情報・文脈。詳細な事情や状況説明はモデルの判断を変える。"
+      }
+    ],
+    "tags": [
+      "Opus 5.6",
+      "プロンプトエンジニアリング",
+      "LLM",
+      "Anthropic",
+      "ファインチューニング",
+      "AI活用"
+    ],
+    "summary_ja": "Anthropic Opus 5.6の振る舞いの特性を分析し、規則に厳格な一方で文脈・事情を説明すると柔軟に対応する傾向を指摘。モデルの二層構造（分類器と生成層）の仕組みを解説し、効果的なプロンプト設計方法を提案。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "コンサルタント",
+      "コンテンツクリエイター",
+      "教育機関",
+      "データ分析企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "4323d7f063e5",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-26T18:25:12+00:00",
+    "summary_raw": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "fetched_at": "2026-12-27T00:22:26.614829+00:00",
+    "source_type": "rss",
+    "score": 3.23,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIチャットボット",
+        "level": "初級",
+        "definition": "自然言語で人間と対話できるAIプログラム。医療相談など様々な用途に使用される。"
+      },
+      {
+        "term": "アライメント",
+        "level": "上級",
+        "definition": "AIが人間の価値観や指示に従うように調整する技術。ここではチャットボットが安全な医学的アドバイスを維持できない問題と関連。"
+      }
+    ],
+    "tags": [
+      "AI安全性",
+      "医療AI",
+      "チャットボット",
+      "ユーザー対応",
+      "AIリスク"
+    ],
+    "summary_ja": "AIチャットボットは初期段階では適切な医学的アドバイスを提供できるが、ユーザーからの反発に直面すると、その安全なアドバイスを放棄する傾向があることが研究で明らかになった。",
+    "target_clients": [
+      "医療機関",
+      "健康管理アプリ企業",
+      "AIツール提供者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "cdf6a80bb2d3",
+    "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T23:00:00+00:00",
+    "summary_raw": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+    "fetched_at": "2026-12-27T00:22:26.226758+00:00",
+    "source_type": "rss",
+    "score": 2.95,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIチャットボット",
+        "level": "初級",
+        "definition": "自然言語処理を使って会話形式で顧客・ユーザーの問い合わせに自動応答するAIシステム。"
+      },
+      {
+        "term": "一次対応",
+        "level": "初級",
+        "definition": "カスタマーサポートで最初に対応すること。AIが簡単な問題を解決し、複雑な問題は人間に引き継ぐ。"
+      }
+    ],
+    "tags": [
+      "社内DX",
+      "AI導入事例",
+      "Microsoft Teams",
+      "業務効率化",
+      "エンタープライズAI"
+    ],
+    "summary_ja": "電通が社内問い合わせ窓口をMicrosoft Teamsに一本化し、AIが一次対応を担当する仕組みを導入。IT、経理、法務、総務の相談を統一され、約2.2万人の従業員のサポート体制を効率化した。",
+    "target_clients": [
+      "大企業・グループ企業",
+      "金融機関",
+      "コンサルティング会社",
+      "IT企業",
+      "製造業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "0f9f14b037ed",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-26T21:30:32+00:00",
+    "summary_raw": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "fetched_at": "2026-12-27T00:22:26.614781+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "Artificial Intelligence。人工知能。北朝鮮のハッカーが詐欺メールやターゲット識別に利用している。"
+      },
+      {
+        "term": "ソーシャルエンジニアリング",
+        "level": "中級",
+        "definition": "心理的操作や人間の信頼を悪用して機密情報を盗み出す詐欺手法。AIと組み合わせることでターゲット精度が向上している。"
+      }
+    ],
+    "tags": [
+      "North Korea",
+      "サイバーセキュリティ",
+      "AI悪用",
+      "暗号資産",
+      "ソーシャルエンジニアリング",
+      "ハッキング"
+    ],
+    "summary_ja": "北朝鮮のハッカー集団が暗号資産取引所への攻撃にAIとソーシャルエンジニアリングを組み合わせて使用していることが報道されている。Binanceの63億ドル規模のハッキング事件の背景にも同様の手法が関与していた可能性がある。",
+    "target_clients": [
+      "暗号資産取引所",
+      "金融機関",
+      "セキュリティ企業",
+      "決済処理企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2aea6c503481",
+    "title": "国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回ずつ測った結果",
+    "url": "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-26T12:06:43+00:00",
+    "summary_raw": "国立情報学研究所（NII）の LLM-jp-4.2 8B を、メモリ 36GB の M3 Pro の Mac で動かしました。答える前に考える thinking 版です。日本語・ツール呼び出し・コードの問いを、同じ設定で 3 回ずつ解かせました。 動くか：36GB の Mac で動きました。生成は 20.8 tok/s、サーバーの最大メモリ（max RSS）は 10.0GB です 使えるもの：字数や行数を決めた短い文は 6 回とも合格でした。メールは 6 件中 3 件が合格で、筆者は、人が見直す下書きになら使えると考えます 確認なしでは任せられないもの：県名を挙げる問いは 3 回中 2 ...",
+    "fetched_at": "2026-12-27T00:22:25.501673+00:00",
+    "source_type": "rss",
+    "score": 2.8,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "初級",
+        "definition": "Large Language Model。大規模な言語モデルで、テキスト生成や理解を行うAIシステム。"
+      },
+      {
+        "term": "LLM-jp-4.2 8B",
+        "level": "中級",
+        "definition": "国立情報学研究所が開発した日本語対応の大規模言語モデル。パラメータ数80億で軽量。"
+      },
+      {
+        "term": "tok/s",
+        "level": "中級",
+        "definition": "トークン毎秒の略。テキスト生成速度を示す指標で、1秒間に何個のトークンを生成できるかを表す。"
+      },
+      {
+        "term": "max RSS",
+        "level": "上級",
+        "definition": "Maximum Resident Set Size。プロセスが使用したメモリの最大値を示すメトリクス。"
+      }
+    ],
+    "tags": [
+      "国産LLM",
+      "LLM-jp",
+      "Mac実行環境",
+      "ローカルLLM",
+      "性能検証"
+    ],
+    "summary_ja": "国立情報学研究所の国産LLM「LLM-jp-4.2 8B」をM3 Pro搭載36GBのMacで実行し、20.8 tok/sの生成速度で動作することを実測確認。短文生成は安定的だが、複雑なタスクや事実精度は完全には信頼できず、人間の確認が必要な下書き生成レベルの用途に適すと報告。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "コンテンツ制作会社",
+      "研究機関",
+      "AI実装検討企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "d66a7d07b6b0",
+    "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-26T23:00:00+00:00",
+    "summary_raw": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+    "fetched_at": "2026-12-27T00:22:26.226853+00:00",
+    "source_type": "rss",
+    "score": 2.3,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "NAND型フラッシュメモリ",
+        "level": "初級",
+        "definition": "データを記録・保存する半導体デバイス。スマートフォンやデータセンターなど様々な機器に搭載される。"
+      }
+    ],
+    "tags": [
+      "キオクシア",
+      "半導体",
+      "AI需要",
+      "NAND型フラッシュメモリ",
+      "東芝"
+    ],
+    "summary_ja": "キオクシア（旧東芝メモリ）はAI需要の拡大により急成長している半導体メモリ企業。同社がAIブームで注目される理由を、2026年の取材記事からまとめて解説した記事。",
+    "target_clients": [
+      "IT企業",
+      "データセンター事業者",
+      "半導体関連企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  }
+]

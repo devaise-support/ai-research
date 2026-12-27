@@ -2069,3 +2069,105 @@
 - レベル: 中級
 - 定義: Graphics Processing Unit。元々は画像処理用だが、並列計算能力が高いため、AI計算の高速化に活用される。
 - 出典: [リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話](https://zenn.dev/fuetas/articles/30dfa928a2d637)
+
+## Superalignment
+- 初出日: 2026-12-27
+- レベル: 上級
+- 定義: スーパーインテリジェンス（人間を超える知能）を人間の価値観に合わせて制御・統治するための研究領域。
+- 出典: [Safe Automated Research](https://arxiv.org/abs/2612.39815)
+
+## Alignment Research
+- 初出日: 2026-12-27
+- レベル: 上級
+- 定義: AI システムの行動・出力が人間の意図・価値観と一致することを確保するための研究分野。
+- 出典: [Safe Automated Research](https://arxiv.org/abs/2612.39815)
+
+## Automated Research Assistant
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: AI が研究タスクを自律的に実行し、人間研究者の作業を支援・拡張するシステム。
+- 出典: [Safe Automated Research](https://arxiv.org/abs/2612.39815)
+
+## REST API
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: HTTPプロトコルを使用してサーバーとクライアント間で通信するアーキテクチャスタイル。
+- 出典: [Claude / Cursor から PDF・Word・Excel を扱う：OmniDoc MCP & REST API](https://zenn.dev/omnidoc/articles/7a420448e93406)
+
+## 構造化抽出
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: 非構造化データ（テキスト、文書など）から整理された形式（JSON、Markdown等）で情報を抽出する処理。
+- 出典: [Claude / Cursor から PDF・Word・Excel を扱う：OmniDoc MCP & REST API](https://zenn.dev/omnidoc/articles/7a420448e93406)
+
+## OT
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: Operational Technology の略。製造機械や制御システムなど、物理的な産業機器を操作・制御する技術領域。
+- 出典: [日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」](https://www.itmedia.co.jp/business/articles/2612/27/news010.html)
+
+## 暗黙知
+- 初出日: 2026-12-27
+- レベル: 初級
+- 定義: 言語化・形式化が難しい、経験や勘に基づく知識。熟練技術者の技能やノウハウなど。
+- 出典: [日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」](https://www.itmedia.co.jp/business/articles/2612/27/news010.html)
+
+## neural network interpretability
+- 初出日: 2026-12-27
+- レベル: 上級
+- 定義: ニューラルネットワークの内部動作や決定プロセスを理解・可視化する研究分野。
+- 出典: [What Language Model Agents Can Infer from the Weights of DNA](https://arxiv.org/abs/2612.39780)
+
+## 生物学的配列モデル
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: DNA・タンパク質などの生物学的配列パターンを学習・認識するニューラルネットワークモデル。
+- 出典: [What Language Model Agents Can Infer from the Weights of DNA](https://arxiv.org/abs/2612.39780)
+
+## 分類器
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: LLMが出力を生成する前に、リクエストの安全性や適切性を判定するメカニズム。ポリシー遵守の外側の層として機能。
+- 出典: [Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方](https://zenn.dev/kongyokongyo/articles/18916fa5acde6a)
+
+## AIチャットボット
+- 初出日: 2026-12-27
+- レベル: 初級
+- 定義: 自然言語で人間と対話できるAIプログラム。医療相談など様々な用途に使用される。
+- 出典: [Study finds AI chatbots abandon safe medical advice when use](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+
+## 一次対応
+- 初出日: 2026-12-27
+- レベル: 初級
+- 定義: カスタマーサポートで最初に対応すること。AIが簡単な問題を解決し、複雑な問題は人間に引き継ぐ。
+- 出典: [電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？](https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html)
+
+## ソーシャルエンジニアリング
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: 心理的操作や人間の信頼を悪用して機密情報を盗み出す詐欺手法。AIと組み合わせることでターゲット精度が向上している。
+- 出典: [North Korean crypto hacks are reportedly powered by AI and s](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+
+## LLM-jp-4.2 8B
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: 国立情報学研究所が開発した日本語対応の大規模言語モデル。パラメータ数80億で軽量。
+- 出典: [国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回](https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c)
+
+## tok/s
+- 初出日: 2026-12-27
+- レベル: 中級
+- 定義: トークン毎秒の略。テキスト生成速度を示す指標で、1秒間に何個のトークンを生成できるかを表す。
+- 出典: [国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回](https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c)
+
+## max RSS
+- 初出日: 2026-12-27
+- レベル: 上級
+- 定義: Maximum Resident Set Size。プロセスが使用したメモリの最大値を示すメトリクス。
+- 出典: [国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回](https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c)
+
+## NAND型フラッシュメモリ
+- 初出日: 2026-12-27
+- レベル: 初級
+- 定義: データを記録・保存する半導体デバイス。スマートフォンやデータセンターなど様々な機器に搭載される。
+- 出典: [今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】](https://www.itmedia.co.jp/business/articles/2612/27/news008.html)
