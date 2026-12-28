@@ -2171,3 +2171,99 @@
 - レベル: 初級
 - 定義: データを記録・保存する半導体デバイス。スマートフォンやデータセンターなど様々な機器に搭載される。
 - 出典: [今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】](https://www.itmedia.co.jp/business/articles/2612/27/news008.html)
+
+## cryptanalysis safeguards
+- 初出日: 2026-12-28
+- レベル: 上級
+- 定義: AI言語モデルが暗号解析能力を悪用して機密データを破壊することを防ぐための安全装置・制御メカニズム。
+- 出典: [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+
+## Gemini
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: GoogleのマルチモーダルAI言語モデルシリーズ。テキスト、画像、動画などの複数の入力形式に対応している。
+- 出典: [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+
+## DDD
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: Domain Driven Design。ドメイン駆動設計。業務領域（ドメイン）の構造と規則を中心にシステムを設計する手法。
+- 出典: [AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた](https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e)
+
+## ローカルLLM
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: ローカル環境で動作する言語モデル。クラウドサービスに依存せず、自社サーバーやPC上で実行可能なLLM。
+- 出典: [AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた](https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e)
+
+## エンティティ
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: DDDにおいて、名前と状態を持つ業務上の重要なオブジェクト。顧客、契約など、継続的に追跡する対象。
+- 出典: [AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた](https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e)
+
+## データモデリング
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: ビジネス要件をデータベース設計に落とし込む過程。エンティティの属性と関係性を定義する。
+- 出典: [AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた](https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e)
+
+## 境界設計
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: DDDにおけるマイクロサービスやモジュール間の責任分離を明確にするプロセス。
+- 出典: [AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた](https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e)
+
+## プロンプトチェーン
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: 複数のプロンプトを順序立てて実行し、前のステップの出力を次のステップの入力にするAI処理の流れ。
+- 出典: [仕様書を置くと、AI エージェントが質問しながらマージまで進める仕組みを作った](https://zenn.dev/t5kit/articles/spec-to-merge-claude-code)
+
+## 重要インフラ
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: 電力・ガス・水道・通信・交通など、社会の基盤となる重要な社会基盤。
+- 出典: [日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略](https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html)
+
+## AIセキュリティ
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: AI システムへのサイバー攻撃を防ぎ、AI が制御する機器やデータを保護する技術と対策。
+- 出典: [日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略](https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html)
+
+## Copilot
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: Microsoftが提供するAIアシスタント機能。自然言語で指示を与えることで、コード生成やドキュメント作成などを支援する。
+- 出典: [「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア](https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html)
+
+## SIer
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: System Integrator。顧客のビジネス要件に応じてシステムを企画・構築・導入する企業形態。
+- 出典: [「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア](https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html)
+
+## Microsoft 365管理
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: Microsoft 365（旧Office 365）のユーザーアカウント、ライセンス、セキュリティ設定などを一元的に管理するIT業務。
+- 出典: [九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？](https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html)
+
+## 台帳管理
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: ユーザー情報やライセンス利用状況などを記録・追跡する管理台帳の運用業務。
+- 出典: [九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？](https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html)
+
+## AI-assisted attack
+- 初出日: 2026-12-28
+- レベル: 中級
+- 定義: AI技術を活用して実行されるサイバー攻撃。自動化と精度の向上により、従来型の攻撃よりも効率的かつ迷惑化する傾向がある。
+- 出典: [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+
+## チップ輸出規制
+- 初出日: 2026-12-28
+- レベル: 初級
+- 定義: 半導体・AI関連チップの海外輸出を制限する政策。技術流出防止や地政学的優位性維持を目的とする。
+- 出典: [Trump warns Republicans that chip export bill would make att](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)

@@ -1,0 +1,617 @@
+[
+  {
+    "id": "a696edd28276",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source_name": "Google DeepMind Blog",
+    "category": "規制・倫理・政策",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-27T14:50:31+00:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-28T00:35:32.387046+00:00",
+    "source_type": "rss",
+    "score": 4.26,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "cryptanalysis safeguards",
+        "level": "上級",
+        "definition": "AI言語モデルが暗号解析能力を悪用して機密データを破壊することを防ぐための安全装置・制御メカニズム。"
+      },
+      {
+        "term": "Gemini",
+        "level": "初級",
+        "definition": "GoogleのマルチモーダルAI言語モデルシリーズ。テキスト、画像、動画などの複数の入力形式に対応している。"
+      },
+      {
+        "term": "セーフガード",
+        "level": "中級",
+        "definition": "AI技術の悪用や危害を防ぐために実装される安全機構・制限・検証メカニズム。"
+      }
+    ],
+    "tags": [
+      "Gemini",
+      "セキュリティ",
+      "暗号解析",
+      "AI安全性",
+      "Google DeepMind"
+    ],
+    "summary_ja": "GeminiにおけるAIの暗号解析能力に対する専用のセーフガード機能が導入された。機密性の高い暗号・復号化タスクの実行を制限し、セキュリティリスクを軽減する取り組みである。",
+    "target_clients": [
+      "金融機関",
+      "政府機関",
+      "情報セキュリティ企業",
+      "通信事業者"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "82d60807f99e",
+    "title": "AIは「モノ」と「コト」を間違う。ローカルLLMでDDDの境界を作れるか検証してみた",
+    "url": "https://zenn.dev/tamon_it_lab/articles/802d4f6d0fd63e",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-27T14:53:51+00:00",
+    "summary_raw": "AIにDDD（ドメイン駆動設計：業務の仕組みを中心にシステムを設計する考え方）を任せると、境界の切り方を間違えることがあります。 過去のDDD検証では、まずデータの形を決めるデータモデリングを行い、そこからエンティティ（顧客や契約のように、名前と状態を持つ業務のモノ）を切り出していました。つまり、DDDの前にデータモデリングをしていたからこそ、きれいな境界分離ができていたわけです。 ところが、データの少ないWebアプリでは、データモデリングから境界を決めるのが厳しいケースがあります。この状態でAIにDDDを任せると、よく失敗します。 そこで今回は、「データモデリングから入らず、業務の構造...",
+    "fetched_at": "2026-12-28T00:35:32.536239+00:00",
+    "source_type": "rss",
+    "score": 3.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "DDD",
+        "level": "中級",
+        "definition": "Domain Driven Design。ドメイン駆動設計。業務領域（ドメイン）の構造と規則を中心にシステムを設計する手法。"
+      },
+      {
+        "term": "ローカルLLM",
+        "level": "中級",
+        "definition": "ローカル環境で動作する言語モデル。クラウドサービスに依存せず、自社サーバーやPC上で実行可能なLLM。"
+      },
+      {
+        "term": "エンティティ",
+        "level": "中級",
+        "definition": "DDDにおいて、名前と状態を持つ業務上の重要なオブジェクト。顧客、契約など、継続的に追跡する対象。"
+      },
+      {
+        "term": "データモデリング",
+        "level": "初級",
+        "definition": "ビジネス要件をデータベース設計に落とし込む過程。エンティティの属性と関係性を定義する。"
+      },
+      {
+        "term": "境界設計",
+        "level": "中級",
+        "definition": "DDDにおけるマイクロサービスやモジュール間の責任分離を明確にするプロセス。"
+      }
+    ],
+    "tags": [
+      "DDD",
+      "ローカルLLM",
+      "ドメイン駆動設計",
+      "AI検証",
+      "システム設計",
+      "エンティティ"
+    ],
+    "summary_ja": "AIがドメイン駆動設計（DDD）の境界を正しく引けない問題に対し、ローカルLLMを使用した検証を実施。データモデリングなしに業務構造から境界を設計する手法の可能性を探索。",
+    "target_clients": [
+      "SaaS企業",
+      "受託開発企業",
+      "スタートアップ",
+      "システムコンサルティング企業",
+      "ソフトウェア開発会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "97c525c0898b",
+    "title": "AI が古い設計書を信じて、提出前に大幅修正になった。だから情報に「状態」と「履歴」を持たせた",
+    "url": "https://zenn.dev/wat_builds/articles/stale-docs-mislead-ai",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-27T14:37:26+00:00",
+    "summary_raw": "「あれ、この設計書、全然ちがうことが書いてある」 提出前の見直しで、手が止まったことはありませんか。 AI に設計書を頼んだら、きれいにできた。でも中身が古い 元にした資料の更新を、自分が忘れていた 会話を変えるたびに「それはもうやめた」と説明している 私は1つ目と2つ目を同時にやりました。 Claude Code や Codex は、設計書をよく作ってくれます。前に作った資料を読んで、それに合わせて次の資料も書いてくれるので、とても助かります。 ところがあるとき、元になる資料の更新を忘れていました。AI はその古い内容をもとに、新しい設計書を作りました。 文章は整っていて、見出しもそろ...",
+    "fetched_at": "2026-12-28T00:35:32.536266+00:00",
+    "source_type": "rss",
+    "score": 3.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Code",
+        "level": "初級",
+        "definition": "AnthropicのClaudeが備えるコード生成・実行機能。複雑な開発タスクの支援に利用される。"
+      },
+      {
+        "term": "Codex",
+        "level": "中級",
+        "definition": "OpenAIが開発したコード生成モデル。自然言語の説明からプログラムコードを生成する。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "AIに適切な指示を与えるための工夫。入力文の構成や表現を工夫してAIの出力品質を向上させる。"
+      },
+      {
+        "term": "RAG",
+        "level": "中級",
+        "definition": "Retrieval-Augmented Generation。外部のデータベースから情報を検索し、AIの生成に組み込む技術。"
+      }
+    ],
+    "tags": [
+      "設計書管理",
+      "AI誤り対策",
+      "Claude Code",
+      "プロンプトエンジニアリング",
+      "ベストプラクティス",
+      "情報管理"
+    ],
+    "summary_ja": "AI（Claude CodeやCodex）が古い設計書を参照して新しい資料を生成した際の問題と解決策を紹介。情報に「状態」と「履歴」を持たせることで、AIの誤りを防ぐアプローチを提案。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "コンサルティング企業",
+      "システムインテグレーター",
+      "デザイン会社",
+      "企画制作会社"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e6ef42002680",
+    "title": "仕様書を置くと、AI エージェントが質問しながらマージまで進める仕組みを作った",
+    "url": "https://zenn.dev/t5kit/articles/spec-to-merge-claude-code",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-27T15:01:13+00:00",
+    "summary_raw": "AI にコードを書かせるとき、仕様書にあいまいな点があると、AI はそれらしい内容で埋めて先へ進んでしまうことがあります。たとえば「メンバー情報は連絡のために保管する」とだけ書かれていて、いつまで保管するかが決まっていない場合です。推測のまま作られると、できあがったコードを見ても、どこが仕様でどこが推測なのか分かりません。 かといって、手順のたびに人が確認して承認する進め方では、人の手が空くまで全体が止まります。 そこで、あいまいな点は人に質問し、答えを待つあいだも、関係のない作業は進める 開発パイプラインを作り、OSS として公開しました。名前は spec-to-merge です。仕様...",
+    "fetched_at": "2026-12-28T00:35:32.536204+00:00",
+    "source_type": "rss",
+    "score": 3.8,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "独立して判断・行動し、必要に応じて人間に質問・確認を取りながらタスクを進行するAIシステム。"
+      },
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。自然言語処理と生成を行う大規模言語モデル（Claudeなど）。"
+      },
+      {
+        "term": "プロンプトチェーン",
+        "level": "中級",
+        "definition": "複数のプロンプトを順序立てて実行し、前のステップの出力を次のステップの入力にするAI処理の流れ。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "コード生成",
+      "開発効率化",
+      "Claude",
+      "OSS",
+      "仕様管理",
+      "自動化"
+    ],
+    "summary_ja": "仕様書の曖昧な点をAIエージェントが自動検出し、必要に応じて人に質問しながらコード生成からマージまで進める開発パイプラインツール「spec-to-merge」をOSSとして公開した。AIの推測による実装ミスを防ぎつつ、開発効率を維持できる。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "SIer",
+      "Web制作会社",
+      "ゲーム開発スタジオ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f4a5ec3b6108",
+    "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "summary_raw": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+    "fetched_at": "2026-12-28T00:35:33.206323+00:00",
+    "source_type": "rss",
+    "score": 3.65,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "中級",
+        "definition": "物理的な機器や設備を直接制御・動作させるAI。工場の自動化機械や鉄道システムなど、現実世界に影響を及ぼすAI。"
+      },
+      {
+        "term": "重要インフラ",
+        "level": "初級",
+        "definition": "電力・ガス・水道・通信・交通など、社会の基盤となる重要な社会基盤。"
+      },
+      {
+        "term": "AIセキュリティ",
+        "level": "中級",
+        "definition": "AI システムへのサイバー攻撃を防ぎ、AI が制御する機器やデータを保護する技術と対策。"
+      }
+    ],
+    "tags": [
+      "フィジカルAI",
+      "セキュリティ",
+      "重要インフラ",
+      "日立製作所",
+      "Sakana AI",
+      "サイバーセキュリティ"
+    ],
+    "summary_ja": "日立製作所がSakana AIと提携し、工場・鉄道などの重要インフラを動かすフィジカルAIのセキュリティリスク対策に取り組む。サイバー攻撃による設備停止の脅威に備えるセキュリティ戦略を解説。",
+    "target_clients": [
+      "製造業（工場）",
+      "交通・鉄道",
+      "電力・ガス企業",
+      "水道事業者",
+      "通信企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "60835ab1d780",
+    "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "summary_raw": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+    "fetched_at": "2026-12-28T00:35:33.206295+00:00",
+    "source_type": "rss",
+    "score": 3.55,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Copilot",
+        "level": "初級",
+        "definition": "Microsoftが提供するAIアシスタント機能。自然言語で指示を与えることで、コード生成やドキュメント作成などを支援する。"
+      },
+      {
+        "term": "SIer",
+        "level": "中級",
+        "definition": "System Integrator。顧客のビジネス要件に応じてシステムを企画・構築・導入する企業形態。"
+      }
+    ],
+    "tags": [
+      "Copilot",
+      "SIer",
+      "エンジニア",
+      "AI導入",
+      "キャリア",
+      "生産性向上"
+    ],
+    "summary_ja": "富士通でCopilot利用率が9割超えに達し、AIがエンジニア・IT担当者の業務を大きく変える現状を報告。SIer業界の衰退予想とエンジニアのキャリア展望について論じたランキング記事。",
+    "target_clients": [
+      "IT企業",
+      "システム開発企業",
+      "コンサルティング会社",
+      "大手製造業",
+      "金融機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "5677e413727c",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-27T19:32:22+00:00",
+    "summary_raw": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "fetched_at": "2026-12-28T00:35:33.453752+00:00",
+    "source_type": "rss",
+    "score": 2.94,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ガードレール",
+        "level": "中級",
+        "definition": "AIモデルが望ましくない出力や危険な動作を行わないよう制限するための仕組みやルール。"
+      },
+      {
+        "term": "Gemini",
+        "level": "初級",
+        "definition": "GoogleのAI企業が開発・提供する大規模言語モデルおよびAIアシスタント。"
+      }
+    ],
+    "tags": [
+      "Google Gemini",
+      "AI安全性",
+      "暗号化",
+      "ガードレール",
+      "AI規制"
+    ],
+    "summary_ja": "GoogleがGeminiに暗号化を弱体化させるのを防ぐためのガードレールを追加していると発表。AI企業が安全性の名目で機能を制限することの難しさについて論じている。",
+    "target_clients": [
+      "金融機関",
+      "情報セキュリティ企業",
+      "通信企業",
+      "SaaS企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "84f86292c71d",
+    "title": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-27T23:00:00+00:00",
+    "summary_raw": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+    "fetched_at": "2026-12-28T00:35:33.206344+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Microsoft 365管理",
+        "level": "中級",
+        "definition": "Microsoft 365（旧Office 365）のユーザーアカウント、ライセンス、セキュリティ設定などを一元的に管理するIT業務。"
+      },
+      {
+        "term": "RPA",
+        "level": "中級",
+        "definition": "Robotic Process Automation。ルーチン化された事務作業を自動実行するソフトウェアロボット技術。"
+      },
+      {
+        "term": "台帳管理",
+        "level": "初級",
+        "definition": "ユーザー情報やライセンス利用状況などを記録・追跡する管理台帳の運用業務。"
+      }
+    ],
+    "tags": [
+      "Microsoft 365",
+      "業務自動化",
+      "RPA",
+      "エンタープライズIT",
+      "生産性向上"
+    ],
+    "summary_ja": "九州電力がMicrosoft 365の管理業務を自動化し、1.6万人のユーザー環境における管理者の作業時間を月80時間から20時間に削減（75%削減）。申請・台帳管理の自動化プロセスを導入。",
+    "target_clients": [
+      "大企業のIT部門",
+      "通信・電力企業",
+      "金融機関",
+      "製造業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "feac6f0f4d6c",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-27T17:00:00+00:00",
+    "summary_raw": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "fetched_at": "2026-12-28T00:35:33.453778+00:00",
+    "source_type": "rss",
+    "score": 2.38,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI-assisted attack",
+        "level": "中級",
+        "definition": "AI技術を活用して実行されるサイバー攻撃。自動化と精度の向上により、従来型の攻撃よりも効率的かつ迷惑化する傾向がある。"
+      }
+    ],
+    "tags": [
+      "サイバーセキュリティ",
+      "AI-assisted attack",
+      "データ漏洩",
+      "アジア太平洋"
+    ],
+    "summary_ja": "アジア太平洋地域がAI支援型の攻撃によって中国の決済セクターが被害を受け、地域全体で数百万人の個人情報が危機にさらされている状況により、2026年末に高い警戒態勢を維持している。",
+    "target_clients": [
+      "金融機関",
+      "決済サービス事業者",
+      "小売業",
+      "オンラインプラットフォーム",
+      "データ管理企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "30bce7bad3c2",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source_name": "TechCrunch AI",
+    "category": "規制・倫理・政策",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-27T22:15:00+00:00",
+    "summary_raw": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "fetched_at": "2026-12-28T00:35:33.453724+00:00",
+    "source_type": "rss",
+    "score": 1.52,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "チップ輸出規制",
+        "level": "初級",
+        "definition": "半導体・AI関連チップの海外輸出を制限する政策。技術流出防止や地政学的優位性維持を目的とする。"
+      }
+    ],
+    "tags": [
+      "半導体輸出規制",
+      "台湾",
+      "地政学",
+      "米中関係",
+      "政策"
+    ],
+    "summary_ja": "ドナルド・トランプ大統領が共和党議員に対し、半導体輸出規制法案がタイアンへの攻撃を「必然的」にし、第三次世界大戦につながる可能性があると警告した。",
+    "target_clients": [
+      "半導体製造企業",
+      "AI関連企業",
+      "防衛産業"
+    ],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": true
+    }
+  }
+]
