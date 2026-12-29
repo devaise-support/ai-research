@@ -2267,3 +2267,135 @@
 - レベル: 初級
 - 定義: 半導体・AI関連チップの海外輸出を制限する政策。技術流出防止や地政学的優位性維持を目的とする。
 - 出典: [Trump warns Republicans that chip export bill would make att](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+
+## ビジネスシミュレーション
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: 現実のビジネス環境を仮想的に再現し、AIモデルやエージェントの実務的な判断能力を評価する実験環境。
+- 出典: [AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も](https://www.itmedia.co.jp/news/article/2612/29/2000004459/)
+
+## AI半導体
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: 機械学習や深層学習を高速処理するために設計された専用チップ。GPUやTPU、カスタム設計チップなどを含む。
+- 出典: [「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか](https://www.itmedia.co.jp/business/articles/2612/29/news014.html)
+
+## Tenstorrent
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: AI推論・学習向けのプロセッサを開発するスタートアップ企業。NVIDIA以外の新興AI半導体メーカー。
+- 出典: [「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか](https://www.itmedia.co.jp/business/articles/2612/29/news014.html)
+
+## チップ調達
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: AI企業やサービス提供者が必要な処理能力のため、半導体チップを市場から確保・購入するプロセス。
+- 出典: [「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか](https://www.itmedia.co.jp/business/articles/2612/29/news014.html)
+
+## AIスタートアップ
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: 生成AI・機械学習技術をコア事業とする初期段階の起業企業。
+- 出典: [When OpenAI ships your roadmap: 5 lessons for AI founders in](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+
+## ロードマップ競争
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: 大手AI企業が発表する開発予定・機能拡張計画に対し、スタートアップが独自の差別化戦略で対抗すること。
+- 出典: [When OpenAI ships your roadmap: 5 lessons for AI founders in](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+
+## API利用枠
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: APIサービスで提供者が設定した時間あたりの呼び出し上限。超過するとリクエストが処理されない。
+- 出典: [Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器](https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency)
+
+## 並行実行
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: 複数のプロセスやタスクを同時に実行すること。メモリやリソースの制限とは別にAPI制限がある。
+- 出典: [Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器](https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency)
+
+## Perplexity
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: 言語モデルがテキストを予測する難しさを数値化する評価指標。値が低いほどモデルの性能が高い。
+- 出典: [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+
+## AI能力評価
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: AIモデルの性能や限界を測定・検証するプロセス。安全性とパフォーマンスの両面を含む。
+- 出典: [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+
+## デスクトップアプリ
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: ユーザーのパソコンにインストールして実行するアプリケーション。ブラウザベースではなくローカル環境で動作する。
+- 出典: [「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
+
+## 不正利用防止テスト
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: AIサービスの不正な使用を検出・防止するための検証プログラム。ユーザー行動や端末情報の監視を含む。
+- 出典: [「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
+
+## テレメトリー
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: ソフトウェアの使用状況・端末情報などを自動収集する機能。セキュリティやUI改善目的で使われることが多い。
+- 出典: [「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
+
+## セキュリティ脆弱性
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: ソフトウェアやシステムの弱点で、サイバー攻撃や不正アクセスのリスクとなるもの。
+- 出典: [AI’s gift to workers in 2027 could be more security holes to](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+
+## Tagless Final
+- 初出日: 2026-12-29
+- レベル: 上級
+- 定義: 副作用をドメインから分離するDSL（ドメイン特化言語）の実装パターン。型クラスを用いてアルゴリズムを表現する手法。
+- 出典: [Tagless Final の由来を圏論と Lean 4 で検証してみた](https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra)
+
+## Initial代数
+- 初出日: 2026-12-29
+- レベル: 上級
+- 定義: 圏論における代数構造の一種で、任意の他の代数へ一意の準同型が存在する普遍的な性質を持つ。
+- 出典: [Tagless Final の由来を圏論と Lean 4 で検証してみた](https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra)
+
+## Final代数
+- 初出日: 2026-12-29
+- レベル: 上級
+- 定義: 圏論における双対概念で、すべての代数から一意の準同型が存在する性質を持つ。Tagless Finalの理論的基礎。
+- 出典: [Tagless Final の由来を圏論と Lean 4 で検証してみた](https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra)
+
+## 圏論
+- 初出日: 2026-12-29
+- レベル: 上級
+- 定義: オブジェクトと射の関係を抽象的に扱う数学の分野。プログラミング言語設計の理論的基礎として用いられる。
+- 出典: [Tagless Final の由来を圏論と Lean 4 で検証してみた](https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra)
+
+## DSL
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: Domain Specific Language。特定の問題領域に特化した小規模なプログラミング言語。
+- 出典: [Tagless Final の由来を圏論と Lean 4 で検証してみた](https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra)
+
+## ST言語
+- 初出日: 2026-12-29
+- レベル: 初級
+- 定義: Structured Text（ST）。産業制御システムで使用されるプログラミング言語。IEC 61131-3標準に基づいている。
+- 出典: [Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭](https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check)
+
+## 型付きリテラル
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: 数値リテラルに対して明示的に型を指定する記法。例えば数値の前に型名を付けて書く。
+- 出典: [Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭](https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check)
+
+## 接頭辞記法
+- 初出日: 2026-12-29
+- レベル: 中級
+- 定義: 変数名の先頭に型を示す接頭辞を付ける命名規約。例えば整数型なら 'i' など。
+- 出典: [Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭](https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check)
