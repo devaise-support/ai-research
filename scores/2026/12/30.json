@@ -1,0 +1,489 @@
+[
+  {
+    "id": "9aa176180a7b",
+    "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "summary_raw": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+    "fetched_at": "2026-12-30T01:46:06.260963+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フィジカルAI",
+        "level": "中級",
+        "definition": "ロボット、自動運転車、産業機械などの物理的エージェントに組み込まれ、実世界環境を認知・理解して動作するAI。"
+      },
+      {
+        "term": "空間理解",
+        "level": "中級",
+        "definition": "AIが周囲の環境・物体・人間の配置や関係性を認識・解釈する能力。コンピュータビジョンや3D認識などで実現される。"
+      }
+    ],
+    "tags": [
+      "フィジカルAI",
+      "ロボット",
+      "富士通",
+      "空間理解",
+      "実世界AI"
+    ],
+    "summary_ja": "富士通が、ロボットや車両に組み込まれ現実世界で動作する「フィジカルAI」の実現に注力している。人間の行動や環境を理解し、状況に応じて適切に振る舞うAIの技術開発と、あらゆる産業への展開がポイント。",
+    "target_clients": [
+      "製造業",
+      "物流・倉庫業",
+      "建設業",
+      "小売業",
+      "医療・介護施設"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "aedbdae572fd",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-29T20:15:00+00:00",
+    "summary_raw": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "fetched_at": "2026-12-30T01:46:06.406425+00:00",
+    "source_type": "rss",
+    "score": 3.42,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "humanoid robots",
+        "level": "初級",
+        "definition": "人間の形態や動作を模した二足歩行のロボット。製造業から生活支援まで幅広い応用が期待されている。"
+      },
+      {
+        "term": "robotics",
+        "level": "初級",
+        "definition": "ロボット工学。ハードウェアとソフトウェアを統合し、自律的または遠隔操作で動作するシステムの設計・製造技術。"
+      }
+    ],
+    "tags": [
+      "humanoid robots",
+      "XPeng",
+      "robotics",
+      "autonomous vehicles",
+      "ロボティクス産業",
+      "中国EV企業"
+    ],
+    "summary_ja": "XPengのCEO何小鵬氏がTechCrunchに対し、同社のヒューマノイドロボット事業が3～4年以内に自動車事業よりも利益性が高くなると予想した。ロボティクス分野への戦略的シフトを示唆。",
+    "target_clients": [
+      "製造業",
+      "物流・倉庫業",
+      "介護施設",
+      "病院",
+      "小売店"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "db0327b36d2f",
+    "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "summary_raw": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+    "fetched_at": "2026-12-30T01:46:06.260927+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "データセンター",
+        "level": "初級",
+        "definition": "AI学習・推論用の膨大なコンピュータリソースを集約管理する施設。"
+      },
+      {
+        "term": "半導体供給チェーン",
+        "level": "中級",
+        "definition": "AI時代におけるGPU・プロセッサの製造・流通における逼迫状況と最適化戦略。"
+      }
+    ],
+    "tags": [
+      "半導体",
+      "AI需要",
+      "データセンター",
+      "東京エレクトロン",
+      "富士通",
+      "ビジネス戦略"
+    ],
+    "summary_ja": "AIブームに対応する半導体企業の戦略動向を、主要企業のキーマンインタビューを通じて紹介。供給不足やデータセンター投資減速の懸念材料を踏まえた経営方針を解説。",
+    "target_clients": [
+      "データセンター運営事業者",
+      "AI企業",
+      "エンタープライズIT企業",
+      "コンサルティングファーム"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ee2c8f138a30",
+    "title": "Claude CodeのCLAUDE.mdを分類しながら作る：書く場所と操作を制限する方法の選び方",
+    "url": "https://zenn.dev/ryo_papa_eng/articles/a6175ee6a1d245",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-29T22:32:05+00:00",
+    "summary_raw": "Claude Codeを使い始めた開発者や、チームのリポジトリに指示ファイルを追加しようとしている人に向けて、新しいプロジェクトで CLAUDE.md を作る手順を説明します。伝えたい内容を、共有する相手と目的に応じてどこに書くか、また操作を制限したいときは何を使うかを順に決めます。 CLAUDE.md は、Claude Codeにプロジェクトの決まりや作業上の前提を伝えるMarkdownファイルです。Claudeが同じ間違いを2回したり、「テストはこのコマンドで」と同じ説明をもう一度したりしたら、書き始める目安と考えてください。 Claude Codeで /init を実行すると、コー...",
+    "fetched_at": "2026-12-30T01:46:05.809484+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Code",
+        "level": "初級",
+        "definition": "AnthropicのClaudeを統合した開発支援ツール。プロジェクトルールをCLAUDE.mdで管理できる。"
+      },
+      {
+        "term": "CLAUDE.md",
+        "level": "初級",
+        "definition": "Claude Codeがプロジェクトのルールや前提条件を理解するためのMarkdownファイル。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "AIに適切な指示を与えるための効果的な質問や命令の設計方法。"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "CLAUDE.md",
+      "AI開発",
+      "プロンプトエンジニアリング",
+      "開発効率"
+    ],
+    "summary_ja": "Claude CodeでCLAUDE.mdファイルを作成する手順と、プロジェクトルールを効果的に伝えるための書き方を解説。操作制限の方法を目的別に選択するフレームワークを提示。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "フリーランスエンジニア",
+      "受託開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "10a881070f16",
+    "title": "統治型GraphRAG基盤 Ariadne 技術ホワイトペーパー v23.0",
+    "url": "https://zenn.dev/ariadne_rag/books/ariadne-whitepaper-v23",
+    "source_name": "Zenn AI トピック",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-29T22:55:09+00:00",
+    "summary_raw": "「消さない・混ざらない・説明できる」時間軸GraphRAG、夜間18タスク自律監査（Night Crawler）、ゼロトラスト三層物理遮断、Docker隔離サンドボックス＆動的MCP連携までを完全網羅したAriadne公式技術書（v23.0公開決定版・無料）。",
+    "fetched_at": "2026-12-30T01:46:05.809440+00:00",
+    "source_type": "rss",
+    "score": 3.0,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [],
+    "tags": [],
+    "summary_ja": "（スコアリングAPIエラー）",
+    "target_clients": [],
+    "content_potential": {
+      "blog": false,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  },
+  {
+    "id": "202c0eedb5a8",
+    "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-30T00:00:20+00:00",
+    "summary_raw": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+    "fetched_at": "2026-12-30T01:46:06.260878+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "初級",
+        "definition": "Large Language Model。大規模言語モデルで、テキスト生成・理解を行うAI。"
+      }
+    ],
+    "tags": [
+      "セキュリティ",
+      "Gemini 4",
+      "コード流出",
+      "クラウドセキュリティ",
+      "Google"
+    ],
+    "summary_ja": "GoogleのGemini 4モデル（HydrogenとCarbon）のコードがクラウドテスト環境への不正侵入により外部流出。セキュリティインシデントとしての重要性は高いが、詳細な技術情報は限定的。",
+    "target_clients": [
+      "AI開発企業",
+      "クラウドサービス提供者",
+      "エンタープライズIT"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "6786eb116754",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-30T00:02:26+00:00",
+    "summary_raw": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "fetched_at": "2026-12-30T01:46:06.406324+00:00",
+    "source_type": "rss",
+    "score": 2.71,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI責任者",
+        "level": "初級",
+        "definition": "企業のAI戦略と開発方針を統括する幹部。Chief AI Officerとも呼ばれる。"
+      }
+    ],
+    "tags": [
+      "Meta",
+      "AI責任者",
+      "企業戦略",
+      "情報漏洩",
+      "AI産業"
+    ],
+    "summary_ja": "MetaのAI責任者が私的場面で、公開発表と異なるAI開発の課題について言及したとされ、企業のパブリックメッセージと現実のギャップが浮き彫りになった。個人情報の流出が社会課題であることを示唆している。",
+    "target_clients": [
+      "IT企業",
+      "テクノロジー関連企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "79f0e124fac8",
+    "title": "Claude Code に事業を任せて 1 週間の使用量を測ったら、自動で動く分は 8% だった",
+    "url": "https://zenn.dev/showgo/articles/max-spare-capacity-no-extra-review",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-29T23:00:05+00:00",
+    "summary_raw": "Claude Code を MAX プランで使っていて、余った分の使い道や、何が使用量の枠を使っているのかが気になる個人開発者向けの記録です。個人の事業を Claude Code に任せている僕の、1 週間の使用量の内訳と、余力で任せた 3 つの作業の 1 か月後を載せます。同じ内訳を自分の Mac で出すコードも付けました。 12/20〜12/27 の 1 週間の使用量を測ると、自動で動く定期の作業は 8% でした（API の単価で重みづけした目安です）。残りの 9 割は、僕との対話と、対話から呼んだサブエージェントです。 11/22 に余力の使い道として決めた 3 つは、12/27 ...",
+    "fetched_at": "2026-12-30T01:46:05.809382+00:00",
+    "source_type": "rss",
+    "score": 2.55,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Claude Code",
+        "level": "初級",
+        "definition": "Anthropic社のClaudeが統合されたコード開発支援ツール。複雑なプログラミングタスク自動化に対応。"
+      },
+      {
+        "term": "サブエージェント",
+        "level": "中級",
+        "definition": "メインのAIエージェントから呼び出されて特定タスクを実行する従属的なAIエージェント。"
+      },
+      {
+        "term": "API単価加重",
+        "level": "中級",
+        "definition": "異なるAPIコール（入力トークン・出力トークン等）をコスト換算して統一的に使用量を測定する手法。"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "AIエージェント",
+      "コスト測定",
+      "個人開発",
+      "実運用レポート"
+    ],
+    "summary_ja": "個人開発者がClaude Code MAXプランを1週間実運用したレポート。自動実行タスクは使用量の8%に留まり、残り92%は対話とサブエージェント呼び出しが占めていることが判明。実装コード付きで追跡可能。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "フリーランスエンジニア",
+      "受託開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2db4cf3b9fa8",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-29T23:23:56+00:00",
+    "summary_raw": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "fetched_at": "2026-12-30T01:46:06.406376+00:00",
+    "source_type": "rss",
+    "score": 2.37,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "人工知能。機械学習やディープラーニングなどの技術を用いて、人間のような知的作業を自動化する技術。"
+      }
+    ],
+    "tags": [
+      "TechCrunch",
+      "2026年総括",
+      "AI動向",
+      "ニュースキュレーション",
+      "業界レビュー"
+    ],
+    "summary_ja": "TechCrunchが2026年に報道した主要なニュースをまとめた年間ベストスクープ記事。サイバーセキュリティ、AI、EV、VC、クリーンテックなど複数分野をカバー。",
+    "target_clients": [
+      "IT企業",
+      "スタートアップ",
+      "テック系メディア",
+      "ベンチャーキャピタル"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  }
+]

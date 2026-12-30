@@ -2399,3 +2399,51 @@
 - レベル: 中級
 - 定義: 変数名の先頭に型を示す接頭辞を付ける命名規約。例えば整数型なら 'i' など。
 - 出典: [Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭](https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check)
+
+## 空間理解
+- 初出日: 2026-12-30
+- レベル: 中級
+- 定義: AIが周囲の環境・物体・人間の配置や関係性を認識・解釈する能力。コンピュータビジョンや3D認識などで実現される。
+- 出典: [ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体](https://www.itmedia.co.jp/business/articles/2612/30/news007.html)
+
+## humanoid robots
+- 初出日: 2026-12-30
+- レベル: 初級
+- 定義: 人間の形態や動作を模した二足歩行のロボット。製造業から生活支援まで幅広い応用が期待されている。
+- 出典: [XPeng CEO says humanoid robots could become more profitable ](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+
+## robotics
+- 初出日: 2026-12-30
+- レベル: 初級
+- 定義: ロボット工学。ハードウェアとソフトウェアを統合し、自律的または遠隔操作で動作するシステムの設計・製造技術。
+- 出典: [XPeng CEO says humanoid robots could become more profitable ](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+
+## 半導体供給チェーン
+- 初出日: 2026-12-30
+- レベル: 中級
+- 定義: AI時代におけるGPU・プロセッサの製造・流通における逼迫状況と最適化戦略。
+- 出典: [半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒッ](https://www.itmedia.co.jp/business/articles/2612/30/news017.html)
+
+## CLAUDE.md
+- 初出日: 2026-12-30
+- レベル: 初級
+- 定義: Claude Codeがプロジェクトのルールや前提条件を理解するためのMarkdownファイル。
+- 出典: [Claude CodeのCLAUDE.mdを分類しながら作る：書く場所と操作を制限する方法の選び方](https://zenn.dev/ryo_papa_eng/articles/a6175ee6a1d245)
+
+## AI責任者
+- 初出日: 2026-12-30
+- レベル: 初級
+- 定義: 企業のAI戦略と開発方針を統括する幹部。Chief AI Officerとも呼ばれる。
+- 出典: [Meta has been selling a sunny story about AI, but in private](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+
+## サブエージェント
+- 初出日: 2026-12-30
+- レベル: 中級
+- 定義: メインのAIエージェントから呼び出されて特定タスクを実行する従属的なAIエージェント。
+- 出典: [Claude Code に事業を任せて 1 週間の使用量を測ったら、自動で動く分は 8% だった](https://zenn.dev/showgo/articles/max-spare-capacity-no-extra-review)
+
+## API単価加重
+- 初出日: 2026-12-30
+- レベル: 中級
+- 定義: 異なるAPIコール（入力トークン・出力トークン等）をコスト換算して統一的に使用量を測定する手法。
+- 出典: [Claude Code に事業を任せて 1 週間の使用量を測ったら、自動で動く分は 8% だった](https://zenn.dev/showgo/articles/max-spare-capacity-no-extra-review)
