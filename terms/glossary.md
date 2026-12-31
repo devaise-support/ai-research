@@ -2447,3 +2447,69 @@
 - レベル: 中級
 - 定義: 異なるAPIコール（入力トークン・出力トークン等）をコスト換算して統一的に使用量を測定する手法。
 - 出典: [Claude Code に事業を任せて 1 週間の使用量を測ったら、自動で動く分は 8% だった](https://zenn.dev/showgo/articles/max-spare-capacity-no-extra-review)
+
+## MCP Events
+- 初出日: 2026-12-31
+- レベル: 上級
+- 定義: MCPの拡張規格で、AIエージェントがイベント駆動型で動作し、能動的に外部からの通知に応答できるようにする仕様（Beta段階）。
+- 出典: [MCP Eventsを知らしめたい](https://zenn.dev/mojamoja/articles/mcp-events-waiting)
+
+## 常駐型エージェント
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: バックグラウンドで常に実行されており、外部イベントや定期的なトリガーに応答するAIエージェント。
+- 出典: [MCP Eventsを知らしめたい](https://zenn.dev/mojamoja/articles/mcp-events-waiting)
+
+## イベント駆動型
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: 特定の出来事（イベント）が発生したときに初めて処理を実行する設計パターン。ポーリングではなくプッシュ型で効率的。
+- 出典: [MCP Eventsを知らしめたい](https://zenn.dev/mojamoja/articles/mcp-events-waiting)
+
+## インフラ統合
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: 複数のAIサービスやプラットフォームが同一のクラウド基盤に統一され、効率化される動向。
+- 出典: [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+
+## 長期記憶
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: AIが会話履歴から超えて、継続的にユーザー情報やプロジェクト詳細などを保持・参照できる機能。
+- 出典: [AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした](https://zenn.dev/kurikinton/articles/80471288f9381c)
+
+## 音声入力
+- 初出日: 2026-12-31
+- レベル: 初級
+- 定義: 話した内容をテキスト化またはコマンドとして入力する機能。
+- 出典: [PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す](https://www.itmedia.co.jp/news/article/2612/31/2000004474/)
+
+## モデル
+- 初出日: 2026-12-31
+- レベル: 初級
+- 定義: 機械学習で学習された重みを持つ神経回路網。生成AIの中核となる計算エンジン。
+- 出典: [生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み](https://www.itmedia.co.jp/business/articles/2612/31/news004.html)
+
+## ハーネス
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: モデルを実行・管理するためのフレームワークやランタイム環境。入力処理、推論実行、出力処理を担当。
+- 出典: [生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み](https://www.itmedia.co.jp/business/articles/2612/31/news004.html)
+
+## bellSalesAI
+- 初出日: 2026-12-31
+- レベル: 初級
+- 定義: 営業活動の効率化と顧客データの自動収集を支援するAIソリューション。入力負荷を減らしながら営業データを蓄積する。
+- 出典: [池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは](https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/)
+
+## Salesforce連携
+- 初出日: 2026-12-31
+- レベル: 中級
+- 定義: CRM（顧客関係管理）プラットフォームのSalesforceと他システムを統合し、顧客データを一元管理すること。
+- 出典: [池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは](https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/)
+
+## HTML
+- 初出日: 2026-12-31
+- レベル: 初級
+- 定義: HyperText Markup Language。ウェブページの構造を定義するマークアップ言語。シングルファイルアプリケーション構築に使用。
+- 出典: [資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで](https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare)

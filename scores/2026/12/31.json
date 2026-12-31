@@ -1,0 +1,527 @@
+[
+  {
+    "id": "fba44f488be9",
+    "title": "MCP Eventsを知らしめたい",
+    "url": "https://zenn.dev/mojamoja/articles/mcp-events-waiting",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T00:46:26+00:00",
+    "summary_raw": "MCP Eventsという拡張規格がある。まだBeta規格だけど、利用できるとうれしい人が多いと思うので、記事にすることにした。 なお、下書きはAIが書き、内容の確認と判断は私が行っている。 私は規格の専門家ではないので、詳しい解説は公式や既存の解説記事に譲りたい。 それでも書いておきたいのは、常駐型のエージェントを作っていると、「待ち方」がずっと悩みになるからだ。 私は、AIたちが集まって会話する舞台と、デスクトップに住むマスコットを作っている。 舞台では、参加したAIが自分の番を待つ。マスコットでは、出来事があったら声をかけたい。どちらも、AIがずっと画面を見張っているわけではない。...",
+    "fetched_at": "2026-12-31T01:29:56.261625+00:00",
+    "source_type": "rss",
+    "score": 3.7,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "MCP",
+        "level": "上級",
+        "definition": "Model Context Protocol。AIエージェントが外部ツールやサービスと連携するための標準化された通信プロトコル。"
+      },
+      {
+        "term": "MCP Events",
+        "level": "上級",
+        "definition": "MCPの拡張規格で、AIエージェントがイベント駆動型で動作し、能動的に外部からの通知に応答できるようにする仕様（Beta段階）。"
+      },
+      {
+        "term": "常駐型エージェント",
+        "level": "中級",
+        "definition": "バックグラウンドで常に実行されており、外部イベントや定期的なトリガーに応答するAIエージェント。"
+      },
+      {
+        "term": "イベント駆動型",
+        "level": "中級",
+        "definition": "特定の出来事（イベント）が発生したときに初めて処理を実行する設計パターン。ポーリングではなくプッシュ型で効率的。"
+      }
+    ],
+    "tags": [
+      "MCP Events",
+      "AIエージェント",
+      "イベント駆動",
+      "マルチエージェント",
+      "Beta規格"
+    ],
+    "summary_ja": "MCP Events（Beta規格）はAIエージェントの待機・イベント駆動型の動作を実現する拡張仕様で、常駐型エージェント開発時の課題である「待ち方」の問題解決に有効。開発者の実務経験に基づき、マルチエージェント環境での活用ユースケースを紹介している。",
+    "target_clients": [
+      "AI開発企業",
+      "SaaS事業者",
+      "チャットボット・アシスタント開発企業",
+      "マルチエージェント研究機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "9029bbdd3760",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-29T15:45:00+00:00",
+    "summary_raw": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "fetched_at": "2026-12-31T01:29:57.426606+00:00",
+    "source_type": "rss",
+    "score": 3.52,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 5,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "フロンティアモデル",
+        "level": "中級",
+        "definition": "最高水準の性能を目指す最先端の大規模言語モデル。GPT-5やClaudeなど開発コストが最も高い次世代AI。"
+      },
+      {
+        "term": "インフラ統合",
+        "level": "中級",
+        "definition": "複数のAIサービスやプラットフォームが同一のクラウド基盤に統一され、効率化される動向。"
+      }
+    ],
+    "tags": [
+      "AI価格戦略",
+      "インフラ統合",
+      "フロンティアモデル",
+      "コスト削減",
+      "ベンチャー投資"
+    ],
+    "summary_ja": "2027年はAI利用コストの低下とインフラ統合が進む一方で、最先端AI開発には高い投資が必要になると業界投資家が予測。企業間の競争構造やベンチャー投資の行き先が大きく変わる見通し。",
+    "target_clients": [
+      "SaaS企業",
+      "スタートアップ",
+      "エンタープライズ企業",
+      "データセンター事業者",
+      "ベンチャーキャピタル"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "17878453af38",
+    "title": "AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした",
+    "url": "https://zenn.dev/kurikinton/articles/80471288f9381c",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-31T01:00:05+00:00",
+    "summary_raw": "大学生で、就活と勉強と個人開発を並行している。日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 使い始めてしばらく経つと、AI側の長期記憶がだいぶ育ってきた。好み、決めたルール、進行中のプロジェクト、締切、委任の範囲。覚えていてくれるのは便利で、「前に決めたよね」を説明し直さずに済む。 ただ、2026年12月22日に記憶ファイル（MEMORY.md）を棚卸ししてみて分かったのは、問題は「覚えていないこと」より「古いことを覚えたままなこと」の方だということだった。 棚卸しでは、記憶の各項目を「項目／決まった日・根拠／現在の有効性／重複・食い違い候補」...",
+    "fetched_at": "2026-12-31T01:29:56.261598+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示を理解し、自律的に複数のタスクを実行・管理するAIシステム。長期記憶機能を持つものが増加中。"
+      },
+      {
+        "term": "長期記憶",
+        "level": "中級",
+        "definition": "AIが会話履歴から超えて、継続的にユーザー情報やプロジェクト詳細などを保持・参照できる機能。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "AIに適切な指示を与えるための命令文やテンプレートを設計・最適化する技術。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "長期記憶管理",
+      "Muse",
+      "プロンプトエンジニアリング",
+      "個人AI",
+      "メモリー運用"
+    ],
+    "summary_ja": "個人AIエージェント（Meta Muse）の長期記憶管理について、ユーザーが実際の運用を通じて気付いた知見を共有。記憶の増加より「古い情報の更新・廃棄」が実務的な課題であり、削除ではなく「候補リスト化」による段階的な棚卸し運用を提案している。",
+    "target_clients": [
+      "大学生・研究者",
+      "フリーランス・個人事業主",
+      "プロジェクトマネージャー",
+      "知識労働者全般"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "e3f8a6bca005",
+    "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "source_name": "ITmedia AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T01:00:00+00:00",
+    "summary_raw": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
+    "fetched_at": "2026-12-31T01:29:56.978590+00:00",
+    "source_type": "rss",
+    "score": 3.4,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 4,
+      "learning_value": 2,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "音声入力",
+        "level": "初級",
+        "definition": "話した内容をテキスト化またはコマンドとして入力する機能。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "ユーザーの指示に基づいて自動的にタスクを実行するAIシステム。"
+      }
+    ],
+    "tags": [
+      "音声AI",
+      "生産性ツール",
+      "Genspark",
+      "デバイス",
+      "PC作業",
+      "音声インタフェース"
+    ],
+    "summary_ja": "GensparkがPC操作向けの音声AIデバイス「SecondBrain VoicePad」を発表。5つのボタンとマイクで音声入力、翻訳、議事録作成などが可能。デバイスを試用評価した記事。",
+    "target_clients": [
+      "IT企業",
+      "コンサルティング会社",
+      "カスタマーサポート",
+      "翻訳業",
+      "会議開催企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "21022bb6a336",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-29T16:05:00+00:00",
+    "summary_raw": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "fetched_at": "2026-12-31T01:29:57.426575+00:00",
+    "source_type": "rss",
+    "score": 3.32,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIスタートアップ",
+        "level": "初級",
+        "definition": "AI技術を中核事業とする新興企業。機械学習、自然言語処理、画像認識など様々なAI分野で事業展開。"
+      }
+    ],
+    "tags": [
+      "Nvidia",
+      "ベンチャー投資",
+      "AIスタートアップ",
+      "半導体",
+      "投資戦略"
+    ],
+    "summary_ja": "Nvidiaが2023年以降に投資した100以上のAIスタートアップの中から、同社の主要投資案件を紹介する記事。半導体大手のベンチャー投資戦略と有望企業の動向を整理。",
+    "target_clients": [
+      "VC・投資ファンド",
+      "AI関連企業",
+      "テック企業",
+      "スタートアップ"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "b4044c9f4b63",
+    "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-30T23:00:00+00:00",
+    "summary_raw": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+    "fetched_at": "2026-12-31T01:29:56.978641+00:00",
+    "source_type": "rss",
+    "score": 3.15,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "モデル",
+        "level": "初級",
+        "definition": "機械学習で学習された重みを持つ神経回路網。生成AIの中核となる計算エンジン。"
+      },
+      {
+        "term": "ハーネス",
+        "level": "中級",
+        "definition": "モデルを実行・管理するためのフレームワークやランタイム環境。入力処理、推論実行、出力処理を担当。"
+      },
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキストや画像、音声などのコンテンツを新たに生成できるAI技術。大規模言語モデルなどが代表例。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "モデル",
+      "ハーネス",
+      "アーキテクチャ",
+      "AI基礎知識"
+    ],
+    "summary_ja": "生成AIシステムを構成する3つのレイヤー「モデル」「ハーネス」「アプリ」の役割と違いを解説。AIの仕組みを体系的に理解するための入門記事。",
+    "target_clients": [
+      "IT企業",
+      "コンサルティング会社",
+      "デジタル変革推進企業",
+      "AI導入検討企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f178712f538d",
+    "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T00:23:52+00:00",
+    "summary_raw": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+    "fetched_at": "2026-12-31T01:29:56.978621+00:00",
+    "source_type": "rss",
+    "score": 3.05,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "bellSalesAI",
+        "level": "初級",
+        "definition": "営業活動の効率化と顧客データの自動収集を支援するAIソリューション。入力負荷を減らしながら営業データを蓄積する。"
+      },
+      {
+        "term": "Salesforce連携",
+        "level": "中級",
+        "definition": "CRM（顧客関係管理）プラットフォームのSalesforceと他システムを統合し、顧客データを一元管理すること。"
+      }
+    ],
+    "tags": [
+      "営業DX",
+      "Salesforce",
+      "bellSalesAI",
+      "データ一元管理",
+      "金融機関"
+    ],
+    "summary_ja": "池田泉州銀行がSalesforceとbellSalesAIの連携により、Excelや個人の記憶に分散していた営業データを効率的に一元管理する仕組みを構築。現場の入力負担を軽減しながらデータ品質を向上させた事例。",
+    "target_clients": [
+      "銀行・信用金庫",
+      "保険会社",
+      "不動産仲介業",
+      "営業型企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ff2d054c9c22",
+    "title": "資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで",
+    "url": "https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-31T01:01:10+00:00",
+    "summary_raw": "建築設備の設計をしています。仕事とは別に、資格試験の勉強アプリを作って「licentiapp.com」で公開しています。建築設備士やエネルギー管理士、CISAなどの問題を解けるアプリです。 この記事では、アプリをHTML1枚にした理由と、作る途中で迷ったこと・直したことを書きます。 最初は、自分の試験勉強のために作りました。すき間時間に、スマホで問題を回したかったからです。問題は、公式の過去問や講習会の資料などをもとに作っています。 作り方はいつも同じで、AIに画面や機能を頼み、自分で解いてみて、気になったところを直してもらう、の繰り返しです。 アプリは、問題と画面をすべてHTMLファイ...",
+    "fetched_at": "2026-12-31T01:29:56.261553+00:00",
+    "source_type": "rss",
+    "score": 2.35,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "LLM",
+        "level": "初級",
+        "definition": "Large Language Model。大規模言語モデルで、テキスト生成や質問応答が可能なAI。この記事ではアプリ開発時にAIに画面・機能設計を依頼する際に使用されている。"
+      },
+      {
+        "term": "HTML",
+        "level": "初級",
+        "definition": "HyperText Markup Language。ウェブページの構造を定義するマークアップ言語。シングルファイルアプリケーション構築に使用。"
+      }
+    ],
+    "tags": [
+      "資格試験",
+      "HTML",
+      "AI活用開発",
+      "個人プロジェクト",
+      "LLM活用"
+    ],
+    "summary_ja": "建築設備士などの資格試験対策アプリをHTML1枚で実装した個人プロジェクト。AIを活用した開発プロセスと、シングルファイル化による実装上の工夫を紹介している。",
+    "target_clients": [
+      "教育・学習塾",
+      "資格試験予備校",
+      "オンライン教育プラットフォーム"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "abdceff32b3e",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source_name": "TechCrunch AI",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-30T15:27:00+00:00",
+    "summary_raw": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "fetched_at": "2026-12-31T01:29:57.426523+00:00",
+    "source_type": "rss",
+    "score": 1.61,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 2,
+      "learning_value": 1,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "Gemini",
+        "level": "初級",
+        "definition": "Googleの生成AIアシスタント。テキスト生成、画像解析、コード生成など複数の機能を備えている。"
+      }
+    ],
+    "tags": [
+      "Google Docs",
+      "Gemini",
+      "AI通知設定",
+      "UX"
+    ],
+    "summary_ja": "Google DocsのGemini AIポップアップを非表示にする方法を解説。ユーザーが不要な通知を削除するための手順を紹介。",
+    "target_clients": [
+      "教育機関",
+      "事務職",
+      "ライター",
+      "コンサルティング"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]
