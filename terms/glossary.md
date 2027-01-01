@@ -2513,3 +2513,75 @@
 - レベル: 初級
 - 定義: HyperText Markup Language。ウェブページの構造を定義するマークアップ言語。シングルファイルアプリケーション構築に使用。
 - 出典: [資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで](https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare)
+
+## Resource Discovery
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: AIが必要なデータやツール、APIなどの外部リソースを自動で検出・利用する技術。
+- 出典: [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents](https://huggingface.co/blog/agentic-resource-discovery)
+
+## Banyan
+- 初出日: 2027-01-01
+- レベル: 上級
+- 定義: Hugging Faceが開発した、AIエージェントがオープンデータセットやAPI、外部サービスを自動接続するためのプラットフォーム・フレームワーク。
+- 出典: [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents](https://huggingface.co/blog/agentic-resource-discovery)
+
+## 創発
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: 複数の要素が相互作用することで、個々の要素には予測できない新しい現象や性質が生まれること。AIが学習データにない新概念を生成する現象を指す。
+- 出典: [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+
+## 自律的思考
+- 初出日: 2027-01-01
+- レベル: 初級
+- 定義: AIが外部の指示に頼らず、独立して推論や問題解決を行うこと。
+- 出典: [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+
+## 脆弱性検出
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: ソースコード内のセキュリティ上の問題や潜在的な攻撃経路を特定するプロセス。
+- 出典: [最上位LLMが見逃す2つの罠（.resolve()とallow_reuse_address）—Clean-Room監査検](https://zenn.dev/phi_proto_lab/articles/5a07362d02530f)
+
+## Clean-Room監査
+- 初出日: 2027-01-01
+- レベル: 上級
+- 定義: LLMがコード検証を行う際、構造化されたアプローチを用いて独立した複数のフェーズで検査する監査方法。
+- 出典: [最上位LLMが見逃す2つの罠（.resolve()とallow_reuse_address）—Clean-Room監査検](https://zenn.dev/phi_proto_lab/articles/5a07362d02530f)
+
+## レイアウト保持翻訳
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: 元文書の段組・図表・数式などの視覚的構造を保ったまま翻訳する技術。
+- 出典: [【2027年】DeepL無料代替＆AI文書翻訳を実測比較：レイアウト保持PDF・259言語・Markdown抽出・MCP](https://zenn.dev/omnidoc/articles/eae5fc80c1be82)
+
+## 文書エージェント
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: 複数のAIツール・APIを組み合わせて、翻訳・抽出・変換などの文書処理タスクを自動実行するシステム。
+- 出典: [【2027年】DeepL無料代替＆AI文書翻訳を実測比較：レイアウト保持PDF・259言語・Markdown抽出・MCP](https://zenn.dev/omnidoc/articles/eae5fc80c1be82)
+
+## トランスフォーマー
+- 初出日: 2027-01-01
+- レベル: 中級
+- 定義: 2017年に提案された深層学習アーキテクチャ。注意機構（Attention）を使用して、文脈を考慮した効果的な自然言語処理を実現する。
+- 出典: [生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます](https://www.itmedia.co.jp/business/articles/2612/31/news003.html)
+
+## 自然言語処理
+- 初出日: 2027-01-01
+- レベル: 初級
+- 定義: NLP。人間の言語を機械が理解・生成する技術分野。テキスト解析、機械翻訳、質問応答など多くの応用がある。
+- 出典: [生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます](https://www.itmedia.co.jp/business/articles/2612/31/news003.html)
+
+## AI変革
+- 初出日: 2027-01-01
+- レベル: 初級
+- 定義: AIを活用してビジネスプロセスや組織全体を根本的に改革すること。DXよりもAI導入に特化した取り組み。
+- 出典: [図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック](https://www.itmedia.co.jp/business/articles/2701/01/news005.html)
+
+## DX
+- 初出日: 2027-01-01
+- レベル: 初級
+- 定義: Digital Transformation。デジタル技術を活用して業務やビジネスモデルを変革する取り組み。
+- 出典: [図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック](https://www.itmedia.co.jp/business/articles/2701/01/news005.html)

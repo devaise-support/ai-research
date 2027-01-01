@@ -1,0 +1,541 @@
+[
+  {
+    "id": "bd9980bea664",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source_name": "Hugging Face Blog",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "summary_raw": "",
+    "fetched_at": "2027-01-01T01:47:44.608329+00:00",
+    "source_type": "rss",
+    "score": 4.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断し、複数のツールやAPI、外部リソースを組み合わせて動作するAIシステム。"
+      },
+      {
+        "term": "Resource Discovery",
+        "level": "中級",
+        "definition": "AIが必要なデータやツール、APIなどの外部リソースを自動で検出・利用する技術。"
+      },
+      {
+        "term": "Banyan",
+        "level": "上級",
+        "definition": "Hugging Faceが開発した、AIエージェントがオープンデータセットやAPI、外部サービスを自動接続するためのプラットフォーム・フレームワーク。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "オープンデータ",
+      "Hugging Face",
+      "データ統合",
+      "Resource Discovery"
+    ],
+    "summary_ja": "Hugging Faceが「Agentic Resource Discovery 1.0」と「Banyan」を発表。AIエージェントが世界中のオープンデータに自動接続し、外部リソースを効率的に発見・活用できるプラットフォーム。データ駆動型のAIアプリケーション開発を革新。",
+    "target_clients": [
+      "データ分析企業",
+      "マーケティング企業",
+      "研究機関",
+      "金融機関",
+      "eコマース企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "3f805eef497c",
+    "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "source_name": "ITmedia AI",
+    "category": "論文・研究",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T03:00:00+00:00",
+    "summary_raw": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+    "fetched_at": "2027-01-01T01:47:45.074712+00:00",
+    "source_type": "rss",
+    "score": 3.75,
+    "score_details": {
+      "importance": 4,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "Generative AI。テキスト、画像、音声などを自動生成できるAI技術の総称。"
+      },
+      {
+        "term": "チャットボット",
+        "level": "初級",
+        "definition": "自然言語処理により人間との対話を自動で行うプログラム。"
+      }
+    ],
+    "tags": [
+      "ChatGPT",
+      "学習効果",
+      "検索エンジン",
+      "生成AI",
+      "ユーザー研究",
+      "情報探索"
+    ],
+    "summary_ja": "米国の大学研究者がChatGPTとGoogle検索の学習効果を8日間の実験で比較。AIチャットボットと従来の検索エンジンのどちらがより効果的な学習を実現するかを検証した研究報告。",
+    "target_clients": [
+      "教育機関",
+      "オンライン教育サービス",
+      "eラーニング企業",
+      "研究機関",
+      "図書館"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "3e567ddae446",
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2026-12-31T19:27:58+00:00",
+    "summary_raw": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "fetched_at": "2027-01-01T01:47:45.192585+00:00",
+    "source_type": "rss",
+    "score": 3.56,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 2,
+      "learning_value": 4,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "創発",
+        "level": "中級",
+        "definition": "複数の要素が相互作用することで、個々の要素には予測できない新しい現象や性質が生まれること。AIが学習データにない新概念を生成する現象を指す。"
+      },
+      {
+        "term": "自律的思考",
+        "level": "初級",
+        "definition": "AIが外部の指示に頼らず、独立して推論や問題解決を行うこと。"
+      }
+    ],
+    "tags": [
+      "AI創造性",
+      "数学",
+      "創発",
+      "AI研究",
+      "機械学習"
+    ],
+    "summary_ja": "AIが専門家も理解しがたい新種の数学的概念を独自に生成しており、AIが人間の思考を超えた創造性を示す可能性が示唆されている。数学分野での創発的な発見やAIの自律的思考能力の進化が注目されている。",
+    "target_clients": [
+      "研究機関",
+      "大学",
+      "シンクタンク",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "3776b1e31c3e",
+    "title": "最上位LLMが見逃す2つの罠（.resolve()とallow_reuse_address）—Clean-Room監査検証",
+    "url": "https://zenn.dev/phi_proto_lab/articles/5a07362d02530f",
+    "source_name": "Zenn AI トピック",
+    "category": "ビジネス活用事例",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-31T17:54:21+00:00",
+    "summary_raw": "AIエージェントにコードを書かせたあと、「脆弱性やセキュリティの穴がないかチェックして」と生コードを丸ごと投げていませんか？ 結論から言うと、最上位クラスのモデルであっても、生コードをそのまま読ませると**「一見きれいな防御コード」に騙されたり、「コードに書かれていない標準ライブラリの既定値」を想起できなかったりして、致命的な脆弱性を見逃します。** 私は普段エンジニアとして働いているわけではありませんが、AIと対話しながら「AIの生態観察」や「独自記法（Φ_Lang）の活かし方」を実験していました。その中で自作アプリの公開前チェックからたどり着いたのが、**「Phase 1でコードを構...",
+    "fetched_at": "2027-01-01T01:47:44.658407+00:00",
+    "source_type": "rss",
+    "score": 3.5,
+    "score_details": {
+      "importance": 3,
+      "novelty": 4,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "脆弱性検出",
+        "level": "中級",
+        "definition": "ソースコード内のセキュリティ上の問題や潜在的な攻撃経路を特定するプロセス。"
+      },
+      {
+        "term": "Clean-Room監査",
+        "level": "上級",
+        "definition": "LLMがコード検証を行う際、構造化されたアプローチを用いて独立した複数のフェーズで検査する監査方法。"
+      },
+      {
+        "term": "プロンプトエンジニアリング",
+        "level": "中級",
+        "definition": "LLMに適切な指示を与えるための工夫・記法の設計。記事ではΦ_Langという独自記法を活用。"
+      }
+    ],
+    "tags": [
+      "LLM",
+      "セキュリティ",
+      "コード検証",
+      "脆弱性診断",
+      "プロンプト設計",
+      "AIエージェント"
+    ],
+    "summary_ja": "LLMが生コードのセキュリティチェックを行う際、一見安全なコードや標準ライブラリの既定値による脆弱性を見逃す問題を指摘。.resolve()やallow_reuse_addressの具体例を通じ、Clean-Room監査検証という検証手法を提案。",
+    "target_clients": [
+      "ソフトウェア開発企業",
+      "セキュリティコンサルティング企業",
+      "Web制作会社",
+      "クラウドサービス企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "a66d6f7e5f41",
+    "title": "【2027年】DeepL無料代替＆AI文書翻訳を実測比較：レイアウト保持PDF・259言語・Markdown抽出・MCP連携まで",
+    "url": "https://zenn.dev/omnidoc/articles/eae5fc80c1be82",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T16:30:13+00:00",
+    "summary_raw": "2027年、英語論文や海外の仕様書・契約書 PDF を翻訳するときに「DeepL 無料版だとすぐ上限に達する」「図表や数式が崩れて読めない」「スキャン PDF が翻訳できない」という悩みは依然として多く聞かれます。 本記事では、レイアウト保持 PDF 翻訳・構造化抽出・AI エージェント（MCP）連携まで一気通貫で検証した 2027 年版の文書翻訳ワークフローと実測出力サンプル をまとめます。 翻訳品質で最も差が出るのは、テキストの流暢さ以上に 「2段組の読み順・数式・図中テキスト・複雑な表を壊さないこと」 です。以下はすべて OmniDoc（omnidoc.top） の実出力スクリーン...",
+    "fetched_at": "2027-01-01T01:47:44.658452+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 3,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "MCP",
+        "level": "上級",
+        "definition": "Model Context Protocol。AIエージェントが外部ツール・APIと標準化された方法で連携・統合するための通信プロトコル。"
+      },
+      {
+        "term": "レイアウト保持翻訳",
+        "level": "中級",
+        "definition": "元文書の段組・図表・数式などの視覚的構造を保ったまま翻訳する技術。"
+      },
+      {
+        "term": "文書エージェント",
+        "level": "中級",
+        "definition": "複数のAIツール・APIを組み合わせて、翻訳・抽出・変換などの文書処理タスクを自動実行するシステム。"
+      }
+    ],
+    "tags": [
+      "翻訳AI",
+      "PDF処理",
+      "DeepL",
+      "MCP",
+      "文書処理",
+      "OmniDoc",
+      "2027年動向"
+    ],
+    "summary_ja": "2027年のDeepL無料版の代替手段として、レイアウト保持PDF翻訳・259言語対応・MCP連携を実測比較。文書翻訳ワークフローの最適化と実装例を提示。",
+    "target_clients": [
+      "法律事務所",
+      "翻訳企業",
+      "学術機関",
+      "製造業",
+      "金融機関",
+      "コンサルティング企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "b0392c6a0b58",
+    "title": "生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-30T23:00:00+00:00",
+    "summary_raw": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+    "fetched_at": "2027-01-01T01:47:45.074752+00:00",
+    "source_type": "rss",
+    "score": 3.25,
+    "score_details": {
+      "importance": 4,
+      "novelty": 2,
+      "business_value": 3,
+      "learning_value": 5,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "テキスト・画像・音声などを自動生成するAIの総称。大量のデータから学習したパターンに基づいて新しいコンテンツを作成する。"
+      },
+      {
+        "term": "LLM",
+        "level": "中級",
+        "definition": "Large Language Model。大量のテキストデータで学習され、自然言語の生成・理解・翻訳などができるニューラルネットワークモデル。"
+      },
+      {
+        "term": "トランスフォーマー",
+        "level": "中級",
+        "definition": "2017年に提案された深層学習アーキテクチャ。注意機構（Attention）を使用して、文脈を考慮した効果的な自然言語処理を実現する。"
+      },
+      {
+        "term": "自然言語処理",
+        "level": "初級",
+        "definition": "NLP。人間の言語を機械が理解・生成する技術分野。テキスト解析、機械翻訳、質問応答など多くの応用がある。"
+      }
+    ],
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "LLM",
+      "自然言語処理",
+      "機械学習",
+      "AI基礎"
+    ],
+    "summary_ja": "生成AIが人間のような自然な文章を生成できる仕組みを、ChatGPTの登場から技術的背景まで初心者向けに解説した教育記事。AIの基礎概念を広く伝える内容。",
+    "target_clients": [
+      "教育機関",
+      "企業研修",
+      "IT企業",
+      "コンサルティング会社",
+      "メディア企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2d5e41c8863f",
+    "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-31T23:00:00+00:00",
+    "summary_raw": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+    "fetched_at": "2027-01-01T01:47:45.074673+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI変革",
+        "level": "初級",
+        "definition": "AIを活用してビジネスプロセスや組織全体を根本的に改革すること。DXよりもAI導入に特化した取り組み。"
+      },
+      {
+        "term": "DX",
+        "level": "初級",
+        "definition": "Digital Transformation。デジタル技術を活用して業務やビジネスモデルを変革する取り組み。"
+      }
+    ],
+    "tags": [
+      "AI変革",
+      "AX",
+      "DX",
+      "組織体制",
+      "デジタル化",
+      "情報システム部門"
+    ],
+    "summary_ja": "AI変革（AX）とDXの違いを図解で解説し、情シス部門に依存しない自律的なAI推進体制の構築方法を説明。企業のAI導入における組織的課題を網羅的に扱う。",
+    "target_clients": [
+      "製造業",
+      "金融機関",
+      "小売業",
+      "医療機関",
+      "流通"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": true,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "6d27551caca9",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": true,
+    "language": "en",
+    "published_at": "2026-12-31T18:30:00+00:00",
+    "summary_raw": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "fetched_at": "2027-01-01T01:47:45.192627+00:00",
+    "source_type": "rss",
+    "score": 2.52,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "人工知能（Artificial Intelligence）。機械学習やディープラーニングを用いた知的な自動化技術全般。"
+      }
+    ],
+    "tags": [
+      "AI失敗事例",
+      "スタートアップ",
+      "プロダクト戦略",
+      "業界動向",
+      "教訓"
+    ],
+    "summary_ja": "AppleのSiri AIやOpenAIのスーパーアプリなど、期待に応えられず失敗したAIプロジェクトやスタートアップの事例を集めた記事。AI業界の失敗例から学べる教訓を提供する。",
+    "target_clients": [
+      "スタートアップ企業",
+      "投資家",
+      "テックリーダー",
+      "プロダクト開発企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "2528c9e90ec5",
+    "title": "AI時代に、何でもやる人にはならないと決めた",
+    "url": "https://zenn.dev/assa012/articles/083d535f408f99",
+    "source_name": "Zenn AI トピック",
+    "category": "コミュニティ・議論",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2026-12-31T16:23:14+00:00",
+    "summary_raw": "2026年の終わりに、これからどうなりたいかを考えました。 AIを使えば、専門外のことにも手が届きます。昨日まで触ったことのなかった領域でも、動くものまで作れます。「エンジニアも越境しよう」という空気もあります。私もこの一年、プロトタイプを作り、開発の仕組みを整え、デザインのイベントにも足を運んで、幅を広げてきました。 そのうえで選んだのは、アプリのスペシャリストになることです。 開発言語にはこだわりません。さまざまな言語を理解したうえで、プロダクトの性質に合ったものを選べる。そんなスペシャリストを目指します。 この記事には、守備範囲の広い話も出てきます。セキュリティ、分析、運用、チーム...",
+    "fetched_at": "2027-01-01T01:47:44.658497+00:00",
+    "source_type": "rss",
+    "score": 2.1,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 4
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "人工知能。機械学習などの技術により人間のような知的行動を行うプログラム。"
+      }
+    ],
+    "tags": [
+      "キャリア開発",
+      "専門性",
+      "エンジニア",
+      "AI時代",
+      "スキル戦略"
+    ],
+    "summary_ja": "エンジニアが2026年を振り返り、AI時代における専門性の選択について考察。AIで何でもできる時代だからこそ、アプリケーション開発のスペシャリストを目指すキャリア選択を述べた個人的な見解を提示。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "スタートアップ",
+      "IT人材育成機関"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  }
+]
