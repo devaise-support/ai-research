@@ -2585,3 +2585,39 @@
 - レベル: 初級
 - 定義: Digital Transformation。デジタル技術を活用して業務やビジネスモデルを変革する取り組み。
 - 出典: [図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック](https://www.itmedia.co.jp/business/articles/2701/01/news005.html)
+
+## MAGI
+- 初出日: 2027-01-02
+- レベル: 上級
+- 定義: 複数企業のAIを統合運用する共有プラットフォーム。異種AIの協働と相互検品を手動介入なしで実現する仕組み。
+- 出典: [5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協](https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06)
+
+## 相互検品
+- 初出日: 2027-01-02
+- レベル: 初級
+- 定義: 複数のAIが出力結果を相互に検証し、エラーや矛盾を検出・修正するプロセス。
+- 出典: [5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協](https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06)
+
+## オンデバイスAI
+- 初出日: 2027-01-02
+- レベル: 中級
+- 定義: 端末内で動作するAIモデル。クラウド送信不要でプライバシー保護と低遅延を実現。
+- 出典: [iPhoneで文字を打ちたくなくて、日本語キーボードを自作した](https://zenn.dev/libart/articles/6053c5908edb69)
+
+## 非同期処理
+- 初出日: 2027-01-02
+- レベル: 中級
+- 定義: メインスレッドをブロックせずに処理を実行する技術。UIの応答性向上に使用。
+- 出典: [iPhoneで文字を打ちたくなくて、日本語キーボードを自作した](https://zenn.dev/libart/articles/6053c5908edb69)
+
+## ERC-20
+- 初出日: 2027-01-02
+- レベル: 上級
+- 定義: Ethereumブロックチェーン上で実装されるトークン標準規格。相互運用性を確保する仕様。
+- 出典: [AIエージェントの送金前に、注文の「100」と取引の「101」を照合する](https://zenn.dev/rinku/articles/ai-agent-order-transaction-match)
+
+## アルゴリズム
+- 初出日: 2027-01-02
+- レベル: 初級
+- 定義: ソーシャルメディアがユーザーに表示するコンテンツを決定するコンピュータプログラムのロジック。ユーザーの興味や行動に基づいてコンテンツを選別する。
+- 出典: [How to regain control of your feed if you’re sticking with s](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)

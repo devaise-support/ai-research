@@ -1,0 +1,412 @@
+[
+  {
+    "id": "f59598c46ec5",
+    "title": "5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協働の実験報告（6）",
+    "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2027-01-01T12:39:28+00:00",
+    "summary_raw": "NEXDOOR Works の荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第6回です。 前回（第5回）はこちら：「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5） 姉妹記事（note・研究日誌＆制作裏話編）：NEXDOOR Works / 荒井龍起 note これまで第1回〜第5回では、異なる企業のAIを1つの共有空間（MAGI）で協働させ、人間の手動中継ゼロで相互検品まで回す仕組みをテキストと図で報告してきました。 2026年12月31日〜2027年1月1日にかけて、ついにその実機動作を 2本の動画 として公開しました。 日本語・...",
+    "fetched_at": "2027-01-02T01:49:16.227252+00:00",
+    "source_type": "rss",
+    "score": 4.5,
+    "score_details": {
+      "importance": 4,
+      "novelty": 5,
+      "business_value": 4,
+      "learning_value": 5,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": true,
+    "is_monthly_candidate": true,
+    "is_content_candidate": true,
+    "is_x_post_candidate": true,
+    "new_terms": [
+      {
+        "term": "マルチエージェント",
+        "level": "中級",
+        "definition": "複数の独立したAIエージェントが協調して動作するシステム。各エージェントが異なる役割を担い、相互に検証・補完を行う。"
+      },
+      {
+        "term": "MAGI",
+        "level": "上級",
+        "definition": "複数企業のAIを統合運用する共有プラットフォーム。異種AIの協働と相互検品を手動介入なしで実現する仕組み。"
+      },
+      {
+        "term": "AIガバナンス",
+        "level": "中級",
+        "definition": "複数のAIシステムを安全かつ効率的に管理・統制するための仕組みと指標。相互検品や品質保証を含む。"
+      },
+      {
+        "term": "相互検品",
+        "level": "初級",
+        "definition": "複数のAIが出力結果を相互に検証し、エラーや矛盾を検出・修正するプロセス。"
+      }
+    ],
+    "tags": [
+      "マルチエージェント",
+      "異種AI協働",
+      "MAGI",
+      "AI検証",
+      "Python",
+      "SQLite",
+      "ガバナンス"
+    ],
+    "summary_ja": "複数企業のAIを同一プラットフォーム（MAGI）で協働させ、人間の手動中継ゼロで相互検品を実現するシステムの実機デモと技術検証結果を報告。Python+SQLiteによる実装で9個の課題をv2.2で23個の検証項目へ拡張し、異種AI協働の実用化を実証。",
+    "target_clients": [
+      "ソフトウェア開発会社",
+      "データ分析企業",
+      "品質管理部門を持つ製造業",
+      "法務・コンプライアンス部門",
+      "大規模クラウド提供企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "f89dda7f4ad3",
+    "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2027-01-01T20:00:00+00:00",
+    "summary_raw": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+    "fetched_at": "2027-01-02T01:49:16.775851+00:00",
+    "source_type": "rss",
+    "score": 3.4,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "生成AI",
+        "level": "初級",
+        "definition": "プロンプトによってテキスト、画像、音声など様々なコンテンツを自動生成するAI技術の総称。"
+      },
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "目標達成のため自律的に判断・行動し、外部ツールやシステムと連携して複雑なタスクを実行するAI。"
+      }
+    ],
+    "tags": [
+      "AI実装",
+      "生成AI",
+      "AIエージェント",
+      "2027年展望",
+      "ビジネス課題"
+    ],
+    "summary_ja": "2026年の生成AIやAIエージェント浸透に伴う課題を踏まえ、2027年の「AI実装元年」実現のための課題と方向性を整理。期待と懸念が交錯する中でのAI導入の重要性を議論する記事。",
+    "target_clients": [
+      "IT企業",
+      "製造業",
+      "金融機関",
+      "小売業",
+      "サービス業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "51189141e9dc",
+    "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "source_name": "ITmedia AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2026-12-29T23:00:00+00:00",
+    "summary_raw": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+    "fetched_at": "2027-01-02T01:49:16.775930+00:00",
+    "source_type": "rss",
+    "score": 3.35,
+    "score_details": {
+      "importance": 4,
+      "novelty": 3,
+      "business_value": 3,
+      "learning_value": 4,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AI",
+        "level": "初級",
+        "definition": "Artificial Intelligence。人工知能。機械学習などを通じて人間のような知識や判断能力を持つシステム。"
+      }
+    ],
+    "tags": [
+      "2027年トレンド予測",
+      "半導体",
+      "防衛技術",
+      "宇宙産業",
+      "投資家視点",
+      "日本の競争力"
+    ],
+    "summary_ja": "OpenAIやSpaceXに出資した米投資家が、2027年の技術トレンド10選を解説。半導体、防衛、宇宙など複数分野において日本の競争力について言及している。",
+    "target_clients": [
+      "IT企業",
+      "半導体メーカー",
+      "防衛関連企業",
+      "宇宙関連企業",
+      "投資ファンド"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "ee4eb8685995",
+    "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+    "source_name": "ITmedia AI",
+    "category": "ビジネス活用事例",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2027-01-01T23:00:00+00:00",
+    "summary_raw": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+    "fetched_at": "2027-01-02T01:49:16.775813+00:00",
+    "source_type": "rss",
+    "score": 2.85,
+    "score_details": {
+      "importance": 3,
+      "novelty": 2,
+      "business_value": 4,
+      "learning_value": 3,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "ROI",
+        "level": "初級",
+        "definition": "Return on Investment。投資に対する返収益の割合。AI導入による効果測定の指標として用いられる。"
+      }
+    ],
+    "tags": [
+      "AI投資",
+      "ROI評価",
+      "コスト管理",
+      "意思決定",
+      "ビジネス戦略"
+    ],
+    "summary_ja": "AI投資の判断基準を「4つの問い」で体系化し、企業がAIへの支出効果を正しく評価するためのフレームワークを提示。AI導入時のコスト管理と価値検証の重要性を強調。",
+    "target_clients": [
+      "コンサルティング業",
+      "製造業",
+      "金融機関",
+      "小売業",
+      "サービス業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": true
+    }
+  },
+  {
+    "id": "7356d87706dc",
+    "title": "iPhoneで文字を打ちたくなくて、日本語キーボードを自作した",
+    "url": "https://zenn.dev/libart/articles/6053c5908edb69",
+    "source_name": "Zenn AI トピック",
+    "category": "ツール・サービス",
+    "is_primary_source": true,
+    "language": "ja",
+    "published_at": "2027-01-01T12:42:58+00:00",
+    "summary_raw": "iPhoneで文字を打ちたくない。 そう思っていたはずなのに、気づけば日本語キーボードを自作していました。最近直しているのは、空白キーの非同期処理です。 MacではメールもメモもAIへの指示も、声で書くことが増えました。iPhoneでも同じように使いたかったんですが、いくつか音声入力アプリを試してみると、録音のために別の画面を開いて戻る操作が気になりました。 欲しかったのは、今書いている画面で話して、その場所に文章が入り、間違えた一文字だけ手で直せるもの。それを端末内のAIで動かしたい。 そこで、Mac向けに作っていたローカルAI音声入力アプリ「Orqnote」のiOS版を作り始めました...",
+    "fetched_at": "2027-01-02T01:49:16.227218+00:00",
+    "source_type": "rss",
+    "score": 2.7,
+    "score_details": {
+      "importance": 2,
+      "novelty": 3,
+      "business_value": 2,
+      "learning_value": 3,
+      "primary_source_score": 5
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "オンデバイスAI",
+        "level": "中級",
+        "definition": "端末内で動作するAIモデル。クラウド送信不要でプライバシー保護と低遅延を実現。"
+      },
+      {
+        "term": "音声入力",
+        "level": "初級",
+        "definition": "音声を認識してテキストに変換する機能。音声-テキスト変換（STT）とも呼ばれる。"
+      },
+      {
+        "term": "非同期処理",
+        "level": "中級",
+        "definition": "メインスレッドをブロックせずに処理を実行する技術。UIの応答性向上に使用。"
+      }
+    ],
+    "tags": [
+      "音声入力",
+      "オンデバイスAI",
+      "iOS開発",
+      "日本語処理",
+      "音声UI"
+    ],
+    "summary_ja": "開発者がiPhoneで文字入力を避けたいという課題から、ローカルAIを活用した日本語音声入力キーボードを自作した。Mac版「Orqnote」のiOS版を開発中で、画面遷移なしに音声で直接入力できる実装を進めている。",
+    "target_clients": [
+      "医療従事者",
+      "営業職",
+      "ジャーナリスト",
+      "ライター",
+      "障害者支援施設"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "7bc047cd653c",
+    "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+    "url": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+    "source_name": "Zenn AI トピック",
+    "category": "AIエージェント",
+    "is_primary_source": false,
+    "language": "ja",
+    "published_at": "2027-01-01T13:36:16+00:00",
+    "summary_raw": "AIエージェントが送金を組み立てるとき、「実行できるか」に加えて確認したいのが、依頼された送金と同じかです。 たとえば注文額が100なのに、作られた取引は101。残高が十分で、送金上限が200なら、実行の検査と上限チェックを両方通る可能性があります。それでも、その注文を履行する取引としては不一致です。 この記事では、単純なERC-20送金を題材に、署名前の照合で何を比較するかを整理します。数値と判定はすべて説明用の合成例です。実RPCでのsimulation、実機ウォレット、本番送金、照合した内容への署名の拘束は検証していません。特定製品の実装済み機能や動作実績を示すものでもありません。...",
+    "fetched_at": "2027-01-02T01:49:16.227163+00:00",
+    "source_type": "rss",
+    "score": 2.05,
+    "score_details": {
+      "importance": 2,
+      "novelty": 2,
+      "business_value": 1,
+      "learning_value": 3,
+      "primary_source_score": 3
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "AIエージェント",
+        "level": "中級",
+        "definition": "自律的に判断・行動し、タスクを実行するAIシステム。外部ツールやAPIと連携して複雑な処理を遂行する。"
+      },
+      {
+        "term": "ERC-20",
+        "level": "上級",
+        "definition": "Ethereumブロックチェーン上で実装されるトークン標準規格。相互運用性を確保する仕様。"
+      },
+      {
+        "term": "シミュレーション",
+        "level": "中級",
+        "definition": "実際の実行前に処理結果を予測・検証するプロセス。ブロックチェーン上ではトランザクション実行を模擬して動作を確認する。"
+      }
+    ],
+    "tags": [
+      "AIエージェント",
+      "ブロックチェーン",
+      "ERC-20",
+      "送金検証",
+      "スマートコントラクト"
+    ],
+    "summary_ja": "AIエージェントが送金を実行する際、注文額と取引額の不一致を事前に検出する照合メカニズムの重要性を説明。ERC-20送金を例に、署名前の検証ポイントを整理した技術解説記事。",
+    "target_clients": [
+      "FinTech企業",
+      "仮想通貨取引所",
+      "決済サービス",
+      "Web3企業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": true,
+      "client_report": false
+    }
+  },
+  {
+    "id": "e6b9c48d9144",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source_name": "TechCrunch AI",
+    "category": "ニュース・動向",
+    "is_primary_source": false,
+    "language": "en",
+    "published_at": "2027-01-01T18:00:00+00:00",
+    "summary_raw": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "fetched_at": "2027-01-02T01:49:17.048451+00:00",
+    "source_type": "rss",
+    "score": 1.47,
+    "score_details": {
+      "importance": 2,
+      "novelty": 1,
+      "business_value": 1,
+      "learning_value": 2,
+      "primary_source_score": 2
+    },
+    "is_weekly_candidate": false,
+    "is_monthly_candidate": false,
+    "is_content_candidate": false,
+    "is_x_post_candidate": false,
+    "new_terms": [
+      {
+        "term": "アルゴリズム",
+        "level": "初級",
+        "definition": "ソーシャルメディアがユーザーに表示するコンテンツを決定するコンピュータプログラムのロジック。ユーザーの興味や行動に基づいてコンテンツを選別する。"
+      }
+    ],
+    "tags": [
+      "ソーシャルメディア",
+      "フィード",
+      "ユーザーコントロール",
+      "アルゴリズム"
+    ],
+    "summary_ja": "ソーシャルメディアを完全に辞めずに、フィードを自分でコントロールして使いやすくする方法を紹介。既存のSNS利用者向けに、フィードのカスタマイズやアルゴリズムのコントロール方法を解説している。",
+    "target_clients": [
+      "マーケティング企業",
+      "メディア企業",
+      "SNS運用代行業"
+    ],
+    "content_potential": {
+      "blog": true,
+      "instagram": false,
+      "youtube": false,
+      "client_report": false
+    }
+  }
+]
